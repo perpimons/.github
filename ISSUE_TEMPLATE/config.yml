@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/perpimons/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, never in a public issue.
+  - name: Questions about the game
+    url: https://perpimons.com
+    about: For the game itself rather than the code. You can also email hello@perpimons.com.

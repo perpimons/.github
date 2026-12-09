@@ -1,0 +1,16 @@
+name: Question
+description: Ask how to use the contracts or the SDK.
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried? Include code if it helps.
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository and commit
+      placeholder: e.g. sdk at 3f2c1ab
