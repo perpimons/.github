@@ -15,9 +15,10 @@ liquidated and it goes down, leaving a soulbound relic on-chain. A new egg can h
 
 ## How it works
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/perpimons/.github/main/profile/architecture.jpg" alt="Your account trades on Hyperliquid through the Perpimons builder code. Perpimons reads public account data, settles daily points, has attesters sign the results and posts them to the contracts on Elysium, where you hatch your pet and claim rewards. If you enable medicine, Perpimons places protective stops on Hyperliquid." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/perpimons/.github/main/profile/architecture-dark.png">
+  <img src="https://raw.githubusercontent.com/perpimons/.github/main/profile/architecture-light.png" alt="Your account trades on Hyperliquid through the Perpimons builder code. Perpimons reads public account data, settles daily points, has attesters sign the results and posts them to the contracts on Elysium, where you hatch your pet and claim rewards. If you enable medicine, Perpimons places protective stops on Hyperliquid." width="100%">
+</picture>
 
 - **Trade through Perpimons.** Orders go to Hyperliquid from the Perpimons app or SDK with the Perpimons builder code,
   a tag that adds a fee you approve once: planned at 0.03% on perp trades and spot sales, with none on spot buys. Your
