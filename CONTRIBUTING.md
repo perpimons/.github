@@ -33,7 +33,7 @@ Each repository's README lists its requirements and the commands to build and te
 Write commit messages in the imperative mood ("Fix claim deadline check"), with a short subject line and a body when
 the reason is not obvious.
 
-A maintainer reviews every pull request. Changes are squash-merged once CI passes and a maintainer approves.
+Every change goes through a pull request and must pass CI before it is squash-merged. A maintainer reviews every outside contribution.
 
 ## License
 
