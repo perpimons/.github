@@ -1,4 +1,4 @@
-# Perpimons
+# ![Perpimons](https://raw.githubusercontent.com/perpimons/.github/main/profile/perpimons-wordmark.webp)
 
 Hatch a pet in the Night Hatchery and try a simulated trade at its desk.
 
