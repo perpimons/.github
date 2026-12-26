@@ -6,6 +6,6 @@
 - **Have a question about the code?** Open an issue with the question form.
 - **Have a question about the game?** See [perpimons.com](https://perpimons.com) or email hello@perpimons.com.
 
-Check [launch status](https://perpimons.com/verify) and the [Solana mint](https://perpimons.com/#token)
+Check [game status](https://perpimons.com/stats#fees) and the [Solana mint](https://perpimons.com/token#mint)
 before relying on any token listing.
 The public contracts and SDK cover the previous implementation. Practice play earns no tokens.
