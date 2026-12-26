@@ -48,14 +48,19 @@ These hashes cover the listed files only.
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
 and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
-The game program still needs deployment and independent review. There is no funded reward pool.
+The game has no funded reward pool. Trading and claims remain closed.
 
-### Solana build candidate · 26 December 2026
+### Solana mainnet · 26 December 2026
 
-We built the same 436,336-byte SBPF v3 file on arm64 macOS and x86-64 Linux. Both builds used
-Agave 3.1.13, platform tools v1.58 and the same pinned target libraries. We compared the entire
-file. These hashes identify the private build inputs and output. They cannot establish an external
-audit or an on-chain deployment. The source archive is still private.
+The [game program](https://explorer.solana.com/address/5ofHgNGZEDosxkvUYfbnZnMJVpzPyAz6LXrz2eEyH8PW) deployed at
+[slot 486354022](https://explorer.solana.com/block/486354022). The [deployment transaction](https://explorer.solana.com/tx/5pf7vgHX6U5WmxupFjwJgTNrJ3B6cEBNT66K5dwPJzZ1rsecoWP1QHy4hFVhnXjxDjhcwxNN8pZYWmDH3nFrAd7a)
+also transferred upgrade authority to the [admin vault](https://explorer.solana.com/address/CwVLMgNCosoaWc7RR4CvJGBF1gFgDx8X6zfJoqANtrct).
+The admin multisig requires two of three approvals and a 48-hour delay. Game initialization and an independent
+security review remain outstanding.
+
+We compared every byte of the deployed program against the 436,336-byte SBPF v3 file built on arm64 macOS
+and x86-64 Linux. Both builds used Agave 3.1.13, platform tools v1.58 and the same pinned target libraries.
+The source archive remains private.
 
 | File | SHA-256 |
 | --- | --- |
