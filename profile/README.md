@@ -38,6 +38,20 @@ Phoenix trading is unavailable to anyone located in, resident in or a citizen of
 Canada or the United Kingdom. Sanctions and other [Phoenix restrictions](https://www.phoenix.trade/terms-of-service)
 also apply.
 
+## Verify the practice release
+
+On 26 December 2026 we checked 14 browser files against the
+[release manifest](https://perpimons.com/release.json). The
+[copy on GitHub](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26.json)
+records their SHA-256 hashes for that release. Choose **Compare files** on the
+[verification page](https://perpimons.com/verify) and compare the manifest with the dated copy.
+A later release can change the hashes. Matching files do not establish server behavior or an audit.
+
+The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
+and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
+are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
+The game program still needs deployment and independent review. There is no funded reward pool.
+
 ## Code and support
 
 The [contracts](https://github.com/perpimons/contracts) and [SDK](https://github.com/perpimons/sdk)
