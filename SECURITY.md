@@ -1,7 +1,7 @@
 # Security policy
 
-Perpimons will pay player rewards and, for players who enable medicine, hold a trading permission on their
-Hyperliquid account. We handle every report privately.
+Report concerns about the game, wallet prompts, mint information or code privately. Do not include
+private keys, recovery phrases or session tokens.
 
 ## Reporting a vulnerability
 
@@ -21,13 +21,14 @@ prefer otherwise.
 
 ## Scope
 
-- [perpimons/contracts](https://github.com/perpimons/contracts): see its own [security policy](https://github.com/perpimons/contracts/blob/main/SECURITY.md) for contract-specific scope.
-- [perpimons/sdk](https://github.com/perpimons/sdk): the SDK, the MCP server, the game rules and the Hyperliquid client.
-- perpimons.com, and the Perpimons API once it is live.
+- The game on perpimons.com and any public Perpimons API endpoints.
+- The previous [contracts](https://github.com/perpimons/contracts) implementation has its own
+  [security policy](https://github.com/perpimons/contracts/blob/main/SECURITY.md).
+- The earlier [SDK](https://github.com/perpimons/sdk), including the MCP server, rules and exchange client.
 
-Out of scope: Hyperliquid, Elysium and other third-party services; social engineering; physical attacks;
-volumetric denial of service; reports from automated scanners without a demonstrated impact. Concerns about how a
-privileged role is set up or operated are welcome at security@perpimons.com even when they are not vulnerabilities.
+We exclude third-party services, social engineering, physical attacks, volumetric denial of service
+and automated scanner reports without demonstrated impact. We welcome concerns about privileged roles
+at security@perpimons.com even when they are not vulnerabilities.
 
 ## Safe harbor
 

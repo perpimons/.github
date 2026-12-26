@@ -6,4 +6,6 @@
 - **Have a question about the code?** Open an issue with the question form.
 - **Have a question about the game?** See [perpimons.com](https://perpimons.com) or email hello@perpimons.com.
 
-Perpimons is pre-launch. For product news, see [perpimons.com](https://perpimons.com).
+Check [launch status](https://perpimons.com/verify) and the [Solana mint](https://perpimons.com/#token)
+before relying on any token listing.
+The public contracts and SDK cover the previous implementation. Practice play earns no tokens.
