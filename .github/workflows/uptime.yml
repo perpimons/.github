@@ -1,0 +1,62 @@
+name: Public site uptime
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check public pages and game responses
+        run: |
+          python3 - <<'PY'
+          import json
+          import time
+          from concurrent.futures import ThreadPoolExecutor
+          from http.client import HTTPSConnection, HTTPException
+
+          pages = ("/", "/game.html", "/verify", "/hatch", "/rewards", "/token")
+          endpoints = (*pages, "/token.json", "/api/world")
+
+          def probe(path):
+              conn = HTTPSConnection("perpimons.com", timeout=10)
+              try:
+                  conn.request("GET", path, headers={"User-Agent": "Perpimons-Uptime"})
+                  response = conn.getresponse()
+                  if response.status != 200:
+                      return False
+                  body = response.read(2_000_000)
+                  kind = response.headers.get_content_type()
+                  if path in pages:
+                      return kind == "text/html" and b"Perpimons" in body
+                  if kind != "application/json":
+                      return False
+                  data = json.loads(body)
+                  if not isinstance(data, dict) or not data:
+                      return False
+                  if path == "/api/world":
+                      return type(data.get("now")) is int
+                  return data.get("status") in ("pending", "verified")
+              except (OSError, HTTPException, ValueError, RecursionError):
+                  return False
+              finally:
+                  conn.close()
+
+          def check(path):
+              for delay in (0, 4, 10):
+                  time.sleep(delay)
+                  if probe(path):
+                      return True
+              return False
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              results = list(pool.map(check, endpoints))
+          for path, passed in zip(endpoints, results):
+              print(path, "OK" if passed else "FAILED")
+          raise SystemExit(0 if all(results) else 1)
+          PY
