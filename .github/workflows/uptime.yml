@@ -16,47 +16,157 @@ jobs:
         run: |
           python3 - <<'PY'
           import json
+          import re
           import time
           from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
           from http.client import HTTPSConnection, HTTPException
 
-          pages = ("/", "/game.html", "/verify", "/hatch", "/rewards", "/token")
+          pages = {
+              "/": ({"hatchery", "home"}, "night hatchery"),
+              "/game.html": ({"world", "play", "pc"}, "hatchery"),
+              "/verify": ({"identity", "files"}, "verify"),
+              "/hatch": ({"main"}, "how to play"),
+              "/rewards": ({"epochs"}, "rewards"),
+              "/token": ({"utility"}, "token"),
+          }
           endpoints = (*pages, "/token.json", "/api/world")
+          genesis = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+          spl = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          reserved = {
+              genesis, spl, "1" * 32,
+              "5ofHgNGZEDosxkvUYfbnZnMJVpzPyAz6LXrz2eEyH8PW",
+              "So11111111111111111111111111111111111111112",
+              "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          }
 
-          def probe(path):
+          def unique_fields(pairs):
+              data = dict(pairs)
+              if len(data) != len(pairs):
+                  raise ValueError("duplicate field")
+              return data
+
+          def is_mint(key):
+              alphabet = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+              if not isinstance(key, str) or not 32 <= len(key) <= 44 or key in reserved:
+                  return False
+              value = 0
+              for char in key:
+                  value = value * 58 + alphabet.index(char)
+              zeros = len(key) - len(key.lstrip("1"))
+              return zeros + (value.bit_length() + 7) // 8 == 32
+
+          def valid_token(data):
+              if data == {"status": "pending"}:
+                  return True
+              fields = {"status", "mint", "tokenProgram", "genesisHash", "decimals", "slot", "supplyBaseUnits"}
+              if set(data) != fields or data["status"] != "verified":
+                  return False
+              slot, decimals, units = data["slot"], data["decimals"], data["supplyBaseUnits"]
+              return (
+                  data["genesisHash"] == genesis and data["tokenProgram"] == spl and is_mint(data["mint"])
+                  and type(slot) is int and 0 < slot < 2**53
+                  and type(decimals) is int and 0 <= decimals <= 11
+                  and isinstance(units, str) and re.fullmatch(r"[1-9][0-9]{0,19}", units)
+                  and 100_000_000 * 10**decimals <= int(units) < 2**64
+              )
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = set()
+                  self.title = []
+                  self.record = []
+                  self.links = []
+                  self.in_title = False
+                  self.depth = 0
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  self.ids.add(attrs.get("id"))
+                  if tag == "title":
+                      self.in_title = True
+                  if tag == "div" and (self.depth or "record" in (attrs.get("class") or "").split()):
+                      self.depth += 1
+                  if self.depth and tag == "a":
+                      self.links.append(attrs.get("href"))
+
+              def handle_endtag(self, tag):
+                  if tag == "title":
+                      self.in_title = False
+                  if tag == "div" and self.depth:
+                      self.depth -= 1
+
+              def handle_data(self, text):
+                  if self.in_title:
+                      self.title.append(text)
+                  if self.depth:
+                      self.record.append(text)
+
+          def matches(page, data):
+              text = " ".join(" ".join(page.record).split())
+              addresses = re.findall(r"\b[1-9A-HJ-NP-Za-km-z]{32,44}\b", text)
+              words = text.lower().replace(",", "")
+              if data["status"] == "pending":
+                  return words.startswith("mint pending") and "verified mint" not in words and not (addresses or page.links)
+              mint = data["mint"]
+              return (
+                  words.startswith("verified mint") and "mint pending" not in words
+                  and addresses == [mint] and page.links == ["https://explorer.solana.com/address/" + mint]
+                  and re.findall(r"\bslot\s+([0-9]+)\b", words) == [str(data["slot"])]
+                  and re.findall(r"\b([0-9]+)\s+base units\b", words) == [data["supplyBaseUnits"]]
+                  and re.findall(r"\b([0-9]+)\s+decimals?\b", words) == [str(data["decimals"])]
+              )
+
+          def fetch(path):
               conn = HTTPSConnection("perpimons.com", timeout=10)
               try:
                   conn.request("GET", path, headers={"User-Agent": "Perpimons-Uptime"})
                   response = conn.getresponse()
                   if response.status != 200:
-                      return False
-                  body = response.read(2_000_000)
+                      return None
                   kind = response.headers.get_content_type()
-                  if path in pages:
-                      return kind == "text/html" and b"Perpimons" in body
-                  if kind != "application/json":
-                      return False
-                  data = json.loads(body)
-                  if not isinstance(data, dict) or not data:
-                      return False
-                  if path == "/api/world":
-                      return type(data.get("now")) is int
-                  return data.get("status") in ("pending", "verified")
-              except (OSError, HTTPException, ValueError, RecursionError):
-                  return False
+                  body = response.read(2_000_001)
+                  if len(body) > 2_000_000:
+                      return None
+                  if path in pages and kind == "text/html":
+                      page = Page()
+                      page.feed(body.decode())
+                      page.close()
+                      ids, label = pages[path]
+                      title = " ".join(" ".join(page.title).lower().split())
+                      if ids <= page.ids and label in title and "perpimons" in title:
+                          return page
+                  elif path not in pages and kind == "application/json":
+                      data = json.loads(body, object_pairs_hook=unique_fields)
+                      if not isinstance(data, dict):
+                          return None
+                      if path == "/api/world":
+                          now = data.get("now")
+                          if type(now) is int and abs(time.time() - now) <= 300:
+                              return data
+                      elif valid_token(data):
+                          return data
+              except (OSError, HTTPException, ValueError, RecursionError, AssertionError):
+                  return None
               finally:
                   conn.close()
 
-          def check(path):
+          # Recheck both sides together during a deployment.
+          failed = set(endpoints)
+          with ThreadPoolExecutor(max_workers=4) as pool:
               for delay in (0, 4, 10):
                   time.sleep(delay)
-                  if probe(path):
-                      return True
-              return False
+                  paths = sorted(failed)
+                  batch = dict(zip(paths, pool.map(fetch, paths)))
+                  failed = {path for path, value in batch.items() if value is None}
+                  if "/verify" in batch:
+                      if failed.intersection({"/verify", "/token.json"}) or not matches(batch["/verify"], batch["/token.json"]):
+                          failed.update(("/verify", "/token.json"))
+                  if not failed:
+                      break
 
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              results = list(pool.map(check, endpoints))
-          for path, passed in zip(endpoints, results):
-              print(path, "OK" if passed else "FAILED")
-          raise SystemExit(0 if all(results) else 1)
+          for path in endpoints:
+              print(path, "FAILED" if path in failed else "OK")
+          raise SystemExit(1 if failed else 0)
           PY
