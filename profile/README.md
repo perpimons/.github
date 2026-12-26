@@ -52,6 +52,18 @@ and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuo
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
 The game program still needs deployment and independent review. There is no funded reward pool.
 
+### Solana build candidate · 26 December 2026
+
+We built the same 404,272-byte SBPF v3 file on arm64 macOS and x86-64 Linux. Both builds used
+Agave 3.1.13, platform tools v1.58 and the same pinned target libraries. We compared the entire
+file. These hashes identify the private build inputs and output. They cannot establish an external
+audit or an on-chain deployment. The source archive is still private.
+
+| File | SHA-256 |
+| --- | --- |
+| Program | `061f97d95b9d0a9601d22c5d14b5de1729fe597d1656f12f72aca1fbaa4b4a7e` |
+| Source archive | `391c1d680e4304377931e6b8cfdf4037e850746653edb8dee89fa6938ba9613a` |
+
 ## Code and support
 
 The [contracts](https://github.com/perpimons/contracts) and [SDK](https://github.com/perpimons/sdk)
