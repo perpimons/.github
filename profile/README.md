@@ -24,24 +24,34 @@ The desk supports registration, deposit, long or short entry, full reduce-only e
 Check current availability in the game. If the desk cannot manage your position, use [Phoenix](https://www.phoenix.trade/trade).
 
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
-to Phoenix fees. Trades earn no Perpimons rewards. No game token is required.
+to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game token is required.
 
 > **Check the full mint address on [perpimons.com](https://perpimons.com/token#mint).** Anyone can copy a
 > name or logo. If the site cannot confirm an address, wait. A verified mint alone does not fund rewards
 > or open purchases or claims.
 
-## Planned on-chain pets and rewards
+## Survival rewards
 
-- **Hatch.** A pet follows one Phoenix portfolio. Its health reflects the distance to liquidation.
-  A qualifying liquidation ends its run. The player pays account rent and a network fee in SOL.
-- **Survive.** The proposed 100 million token reserve is unfunded. A qualifying pet could share a
-  funded day’s pool once results are final. The daily limit is 500,000 tokens across all pets.
-  The [first 30 days](https://perpimons.com/rewards#epochs) would share 10 million tokens under
-  the proposed schedule. Each day needs its own approval. Unfunded days pay nothing. Players pay
-  the claim fee and any required account rent in SOL.
-- **Customize.** A game-token skin purchase burns its price and equips the skin. A one-time lineage
-  burn records a share from the preceding fallen pet. It adds no levels or rewards. Hatching and
-  claiming require no game-token burn.
+The [funding record](https://perpimons.com/rewards#epochs) shows the current status. The proposed
+pool is unfunded. The plan reserves **100 million tokens** for players, 10% of the original supply,
+plus 190,000 tokens for Streamflow fees. After verification, the [token guide](https://perpimons.com/token#supply)
+will link the creator’s purchase and any surplus transfer to Solana’s incinerator account.
+
+- **Enrollment.** Check **Room menu → Survival mining → My wallet** for availability. Only the
+  [dedicated SOL-PERP account](https://perpimons.com/hatch#survival) can earn points. Only the
+  distributor can operate it. You cannot close that position directly on Phoenix.
+- **Scoring.** A day requires four qualifying hours. The program weights the opening fee by time
+  held. Extra turnover alone adds no points. The survival multiplier reaches 5× on qualifying
+  day 90, subject to the [score limits](https://perpimons.com/rewards#points).
+- **Payouts.** The plan sets 300 daily budgets of 333,333.333333 tokens, with an extra 0.000010
+  every 30th day. Anyone can settle a qualifying account on the following UTC day. The owner
+  then has a [30-day claim window](https://perpimons.com/rewards#claims). A wallet can receive
+  at most 0.5% of a daily budget. Unused tokens stay inaccessible.
+
+The planned immutable Solana distributor would calculate scores and pay qualifying owners without
+team approval. No project key could withdraw the pool. Check the [program and payout rules](https://perpimons.com/stats#rules)
+when the source and deployment records are published. Phoenix and Streamflow can still upgrade their
+own programs. Changes there can affect funds or prevent withdrawals.
 
 Phoenix trading is unavailable to anyone located in, resident in or a citizen of the United States,
 Canada or the United Kingdom. Sanctions and other [Phoenix restrictions](https://www.phoenix.trade/terms-of-service)
@@ -50,9 +60,10 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 22 browser files.
-Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json).
+Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json).
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
-The [previous trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r2.json) is archived.
+The [third](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json) and
+[second](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r2.json) trading releases are archived.
 The [first trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27.json) is archived.
 The [earlier practice snapshot](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-27.json) is also available.
 The [first](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26.json) and
@@ -62,15 +73,15 @@ These hashes cover the listed files only.
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
 and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
-The game has no funded reward pool. On-chain hatching, token purchases and claims remain closed.
+Survival enrollment and claims remain closed. The separate on-chain hatch, skin purchases and lineage burns are also unavailable.
 
 ### Solana mainnet · 26 December 2026
 
-The [game program](https://explorer.solana.com/address/5ofHgNGZEDosxkvUYfbnZnMJVpzPyAz6LXrz2eEyH8PW) deployed at
+The [original game program](https://explorer.solana.com/address/5ofHgNGZEDosxkvUYfbnZnMJVpzPyAz6LXrz2eEyH8PW) deployed at
 [slot 486354022](https://explorer.solana.com/block/486354022). The [deployment transaction](https://explorer.solana.com/tx/5pf7vgHX6U5WmxupFjwJgTNrJ3B6cEBNT66K5dwPJzZ1rsecoWP1QHy4hFVhnXjxDjhcwxNN8pZYWmDH3nFrAd7a)
 also transferred upgrade authority to the [admin vault](https://explorer.solana.com/address/CwVLMgNCosoaWc7RR4CvJGBF1gFgDx8X6zfJoqANtrct).
 The admin multisig requires two of three approvals and a 48-hour delay. Game initialization and an independent
-security review remain outstanding.
+security review remain outstanding. This deployment is separate from the Survival distributor.
 
 We compared every byte of the deployed program against the 436,336-byte SBPF v3 file built on arm64 macOS
 and x86-64 Linux. Both builds used Agave 3.1.13, platform tools v1.58 and the same pinned target libraries.
