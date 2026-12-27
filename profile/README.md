@@ -4,8 +4,15 @@ Perpimons is a trading pet game on Solana. Hatch a practice pet in the Night Hat
 SOL-PERP on Phoenix with your own wallet.
 
 [**Play as a guest**](https://perpimons.com/game.html) ·
-[**Read the player guide**](https://perpimons.com/hatch#terminal) ·
-[**Check the Solana mint**](https://perpimons.com/token#mint)
+[**Read the player guide**](https://perpimons.com/hatch#terminal)
+
+**PERPI · Solana mint (CA)**
+
+```
+JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
+```
+
+[Token guide](https://perpimons.com/token#mint) · [Solana Explorer](https://explorer.solana.com/address/JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump)
 
 ## Practice now
 
@@ -26,10 +33,6 @@ Check current availability in the game. If the desk cannot manage your position,
 
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
 to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game token is required.
-
-> **Check the full mint address on [perpimons.com](https://perpimons.com/token#mint).** Anyone can copy a
-> name or logo. If the site cannot confirm an address, wait. A verified mint alone does not fund rewards
-> or open purchases or claims.
 
 ## Survival rewards
 
