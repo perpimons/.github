@@ -66,9 +66,10 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 22 browser files.
-Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r6.json).
+Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r7.json).
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
-The [fifth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json),
+The [sixth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r6.json),
+[fifth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json),
 [fourth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json),
 [third](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json) and
 [second](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r2.json) trading releases are archived.
