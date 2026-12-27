@@ -36,11 +36,12 @@ to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game toke
 
 ## Survival rewards
 
-The [funding record](https://perpimons.com/rewards#epochs) shows the current status. The pool is
-unfunded. The creator plans to commit the entire first buy to Survival rewards and the Streamflow
-fee. At least **100 million tokens**, or **10% of the original supply**, would vest for players.
-The plan leaves no tokens from this purchase with the creator and burns none. After verification,
-the [token guide](https://perpimons.com/token#supply) will link the purchase and show the exact amounts.
+[Streamflow](https://app.streamflow.finance/contract/solana/mainnet/H3Tp8kgkhYWzyY27qHA6JkESfAvvMbasxdp312KGsrYr) vests **151,373,168.314248 PERPI** for Survival players,
+about 15.14% of the original one billion tokens. The [funding transaction](https://explorer.solana.com/tx/5ioPR6jUaaQ8rs1QFQyRPEsMQYU7WtBCU5eHMk2kfRy9Ehz3jT7k4iTnhXtn3xE83zuLiH7xPbfejUo6Nq4Y39Ue) accounted for
+the entire first buy, including 287,609.019797 PERPI in Streamflow fees. The creator kept
+and burned zero tokens from this purchase. Check the [token guide](https://perpimons.com/token#supply)
+for the mint and original purchase. The [release schedule](https://perpimons.com/rewards#epochs)
+starts 31 December 2026 at 00:00 UTC. Scoring begins 24 hours later.
 
 - **Enrollment.** Check **Room menu → Survival mining → My wallet** for availability. Only the
   [dedicated SOL-PERP account](https://perpimons.com/hatch#survival) can earn points. Only the
@@ -53,10 +54,10 @@ the [token guide](https://perpimons.com/token#supply) will link the purchase and
   then has a [30-day claim window](https://perpimons.com/rewards#claims). A wallet can receive
   at most 0.5% of a daily budget. Unused tokens stay inaccessible.
 
-The planned immutable Solana distributor would calculate scores and pay qualifying owners without
-team approval. No project key could withdraw the pool. Check the [program and payout rules](https://perpimons.com/stats#rules)
-when the source and deployment records are published. Phoenix and Streamflow can still upgrade their
-own programs. Changes there can affect funds or prevent withdrawals.
+The [immutable Solana distributor](https://explorer.solana.com/address/9zf8dqwskmi3DCJDwBvC16gexAx5qQaZzXmL9YecqzAL) calculates scores and pays qualifying owners.
+No project key can withdraw the pool or select winners. Check the [program and payout rules](https://perpimons.com/stats#rules)
+and [download the source](https://perpimons.com/rewards-source.zip). The distributor has no independent audit.
+Phoenix and Streamflow can still upgrade their own programs. Changes there can affect funds or prevent withdrawals.
 
 Phoenix trading is unavailable to anyone located in, resident in or a citizen of the United States,
 Canada or the United Kingdom. Sanctions and other [Phoenix restrictions](https://www.phoenix.trade/terms-of-service)
@@ -65,9 +66,10 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 22 browser files.
-Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json).
+Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r6.json).
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
-The [fourth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json),
+The [fifth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json),
+[fourth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json),
 [third](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json) and
 [second](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r2.json) trading releases are archived.
 The [first trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27.json) is archived.
