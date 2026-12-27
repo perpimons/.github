@@ -30,6 +30,10 @@ opponent. Choose long, short or flat. Each active turn has a simulated $0.20 cos
 pace or set a 60-second clock against Pilot Brass, then share an invite to compare moves with a friend.
 Invites expire after seven days. The result carries no prize or Survival points.
 
+### Player guides
+
+- Battle Board · [Compare ten decisions](https://github.com/perpimons/.github/blob/main/BATTLE-REPLAY.md)
+
 ## Trading with real funds
 
 Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
@@ -75,9 +79,10 @@ also apply.
 
 ## Release records
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 27 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r9.json).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r8.json) remains available.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r10.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r9.json) remains available.
+The [Battle Board release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r8.json) includes the guest replay.
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
 The [seventh](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r7.json),
 [sixth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r6.json),
