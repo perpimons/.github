@@ -1,7 +1,13 @@
-# perpimons/.github
+# Perpimons on Solana
 
-Organization-wide defaults for the Perpimons repositories on GitHub: the
-[organization profile](profile/README.md), the [contributing guide](CONTRIBUTING.md),
-the [security policy](SECURITY.md), the [code of conduct](CODE_OF_CONDUCT.md),
-the [support page](SUPPORT.md), and the issue and pull request templates. A repository's own file
-takes precedence over these.
+[Play in the Night Hatchery](https://perpimons.com/game.html) or open the
+[Perpimons profile](profile/README.md) for the player guide, browser release hashes
+and Solana deployment records. The [uptime workflow](.github/workflows/uptime.yml)
+checks the site and compares the mint shown in the guide with the public mint record.
+
+## Community
+
+- [Get help](SUPPORT.md) with the game or report a problem.
+- [Report a security issue privately](SECURITY.md).
+- [Contribute](CONTRIBUTING.md) to the guides, release records or site checks.
+- Read the [code of conduct](CODE_OF_CONDUCT.md).

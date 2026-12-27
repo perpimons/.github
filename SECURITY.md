@@ -5,15 +5,11 @@ private keys, recovery phrases or session tokens.
 
 ## Reporting a vulnerability
 
-Report privately through GitHub's private vulnerability reporting on the affected repository (the **Security** tab,
-then **Report a vulnerability**), or by email to security@perpimons.com. Please do not open a public issue, pull
-request or discussion about a vulnerability.
+[Report a vulnerability privately on GitHub](https://github.com/perpimons/.github/security/advisories/new)
+or email security@perpimons.com. Please do not open a public issue, pull request or discussion.
 
-Include:
-
-- the affected repository, component and commit, or the URL for perpimons.com;
-- what an attacker could do, and under which conditions;
-- steps, a script or a failing test that reproduces it.
+Tell us which page, release or component is affected, what could happen and how to reproduce
+the problem safely.
 
 We aim to acknowledge a report within three business days and to share our assessment within ten. We will keep you
 updated while we work on a fix, coordinate the disclosure date with you and credit you in the advisory unless you
@@ -22,9 +18,8 @@ prefer otherwise.
 ## Scope
 
 - The game on perpimons.com and any public Perpimons API endpoints.
-- The previous [contracts](https://github.com/perpimons/contracts) implementation has its own
-  [security policy](https://github.com/perpimons/contracts/blob/main/SECURITY.md).
-- The earlier [SDK](https://github.com/perpimons/sdk), including the MCP server, rules and exchange client.
+- Solana wallet sign-in, transaction prompts and mint information shown by Perpimons.
+- Perpimons release records, guides and site checks.
 
 We exclude third-party services, social engineering, physical attacks, volumetric denial of service
 and automated scanner reports without demonstrated impact. We welcome concerns about privileged roles

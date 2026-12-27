@@ -1,11 +1,11 @@
 # Getting help
 
-- **Found a bug in the code?** Open an issue on the repository it affects, using the bug report form.
-- **Have an idea?** Open an issue with the feature request form.
-- **Found a security problem?** Do not open an issue. Follow the [security policy](SECURITY.md).
-- **Have a question about the code?** Open an issue with the question form.
-- **Have a question about the game?** See [perpimons.com](https://perpimons.com) or email hello@perpimons.com.
+Start with the [player guide](https://perpimons.com/hatch) for the Night Hatchery,
+Practice and trading on Phoenix. Practice orders are simulated and earn no tokens.
 
-Check [game status](https://perpimons.com/stats#fees) and the [Solana mint](https://perpimons.com/token#mint)
-before relying on any token listing.
-The public contracts and SDK cover the previous implementation. Practice play earns no tokens.
+- Check the [Solana mint](https://perpimons.com/token#mint), [fees](https://perpimons.com/stats#fees)
+  and [reward status](https://perpimons.com/rewards#epochs).
+- [Search issues](https://github.com/perpimons/.github/issues) or
+  [open an issue](https://github.com/perpimons/.github/issues/new/choose) for a bug, idea or question.
+- Email hello@perpimons.com for help with the game.
+- Report security concerns [privately](SECURITY.md). Never share a private key or recovery phrase.

@@ -1,6 +1,7 @@
 # ![Perpimons](https://raw.githubusercontent.com/perpimons/.github/main/profile/perpimons-wordmark.webp)
 
-Hatch a practice pet in the Night Hatchery or trade SOL-PERP on Phoenix with your own wallet.
+Perpimons is a trading pet game on Solana. Hatch a practice pet in the Night Hatchery or trade
+SOL-PERP on Phoenix with your own wallet.
 
 [**Play as a guest**](https://perpimons.com/game.html) ·
 [**Read the player guide**](https://perpimons.com/hatch#terminal) ·
@@ -94,12 +95,10 @@ The source archive remains private.
 | Program | `8ef5d5877a8db364da8cfcebc8a6cedc65e5acac461f99aa732829c8d805e5c4` |
 | Source archive | `abf1bee0a794163e4d0eed0207d64146db686195614ba2c7e7cc56af4836cabe` |
 
-## Code and support
+## Support
 
-The [contracts](https://github.com/perpimons/contracts) and [SDK](https://github.com/perpimons/sdk)
-repositories preserve the earlier EVM implementation. Their code, test results and example addresses
-do not establish a Solana deployment. Use the [fees and deployment guide](https://perpimons.com/stats#fees) to
-check what is available and which steps remain.
+Check the [fees and deployment guide](https://perpimons.com/stats#fees) for current Solana
+program details and trading fees.
 
 [Get help](https://github.com/perpimons/.github/blob/main/SUPPORT.md) ·
 [Report a security issue privately](https://github.com/perpimons/.github/blob/main/SECURITY.md) ·
