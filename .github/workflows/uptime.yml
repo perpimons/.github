@@ -29,7 +29,7 @@ jobs:
               "/rewards": ({"epochs"}, "rewards"),
               "/token": ({"utility"}, "token"),
           }
-          endpoints = (*pages, "/token.json", "/api/world")
+          endpoints = (*pages, "/token.json", "/api/world", "/settlement.json")
           genesis = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
           TOKEN_2022 = "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
           TOKEN = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
@@ -167,6 +167,16 @@ jobs:
                       if path == "/api/world":
                           now = data.get("now")
                           if type(now) is int and abs(time.time() - now) <= 300:
+                              return data
+                      elif path == "/settlement.json":
+                          checked = data.get("checkedAt")
+                          spent = data.get("spentOrReservedToday")
+                          if (data.get("version") == 1 and data.get("mode") == "sponsor"
+                                  and data.get("distributor") == "9zf8dqwskmi3DCJDwBvC16gexAx5qQaZzXmL9YecqzAL"
+                                  and data.get("status") == "ok" and data.get("warnings") == []
+                                  and type(checked) is int and -45 <= time.time() - checked <= 600
+                                  and data.get("dailyLimitLamports") == 10_000_000
+                                  and type(spent) is int and 0 <= spent <= 10_000_000):
                               return data
                       elif valid_token(data):
                           return data

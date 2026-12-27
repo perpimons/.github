@@ -69,6 +69,14 @@ starts 31 December 2026 at 00:00 UTC. Scoring begins 24 hours later.
   0.000001 token. Anyone can settle a qualifying account on the following UTC day. The owner
   then has a [30-day claim window](https://perpimons.com/rewards#claims). A wallet can receive
   at most 0.5% of a daily budget. Unused tokens stay inaccessible.
+- **Settlement.** A separate sponsor pays fees and record rent up to 0.01 SOL per UTC day.
+  [Check its status](https://perpimons.com/stats#settlement) and confirm your own score in Survival mining.
+  If eligible and still missing, choose **Settle day** before the deadline. The sponsor cannot sign
+  for a player, trade or choose a payout. Players can release vested funds and claim directly.
+
+The [holder snapshot](https://perpimons.com/token#distribution) accounts for 100% of supply at
+slot 486,698,674 across 77 positive token accounts. It includes the PumpSwap pool and Streamflow
+escrow. A token account count cannot establish how many independent holders there are.
 
 The [immutable Solana distributor](https://explorer.solana.com/address/9zf8dqwskmi3DCJDwBvC16gexAx5qQaZzXmL9YecqzAL) calculates scores and pays qualifying owners.
 No project key can withdraw the pool or select winners. Check the [program and payout rules](https://perpimons.com/stats#rules)
@@ -101,7 +109,8 @@ These hashes cover the listed files only.
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
 and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
-Survival enrollment and claims remain closed. The separate on-chain hatch, skin purchases and lineage burns are also unavailable.
+Survival scoring starts on 1 January 2027 at 00:00 UTC. The first claim window opens on 3 January.
+The separate on-chain hatch, skin purchases and lineage burns remain unavailable.
 
 ### Solana mainnet · 26 December 2026
 
