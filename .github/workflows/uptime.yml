@@ -27,7 +27,7 @@ jobs:
               "/game": ({"world", "play", "pc"}, "hatchery"),
               "/hatch": ({"main"}, "how to play"),
               "/rewards": ({"epochs"}, "rewards"),
-              "/token": ({"utility"}, "token"),
+              "/token": ({"mint", "utility", "distribution"}, "perpi mint"),
           }
           endpoints = (*pages, "/token.json", "/api/world", "/settlement.json")
           genesis = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
