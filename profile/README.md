@@ -98,8 +98,9 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r16.json).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json) updated the Aurora glass.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r17.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r16.json) added Aurora Rewind.
+The [fifteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json) updated the Aurora glass.
 The [fourteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json) refined the Survival setup controls.
 The [thirteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r13.json) moved enrollment above the account balances.
 The [twelfth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r12.json) added live Phoenix risk and funding checks.
