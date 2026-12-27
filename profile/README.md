@@ -3,7 +3,7 @@
 Perpimons is a trading pet game on Solana. Hatch a practice pet in the Night Hatchery or trade
 SOL-PERP on Phoenix with your own wallet.
 
-[**Play as a guest**](https://perpimons.com/game.html) ·
+[**Play as a guest**](https://perpimons.com/game) ·
 [**Read the player guide**](https://perpimons.com/hatch#terminal)
 
 **PERPI · Solana mint (CA)**
@@ -16,7 +16,7 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 
 ## Practice now
 
-If you’re [eligible and 18 or older](https://perpimons.com/terms.html#eligibility), choose **Play as guest**.
+If you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility), choose **Play as guest**.
 Tap the egg, name your pet and open the PC. In **Practice**, place a simulated order using Phoenix prices
 or sample data and check its receipt. You can do all of this without a wallet or a deposit.
 Practice orders carry no fees, earn no tokens and never reach the exchange.
@@ -25,7 +25,7 @@ Guest progress stays in this browser. You can sign in with a Solana wallet to sa
 
 ### Battle Board
 
-Play [ten sample SOL candles](https://perpimons.com/battle.html) against Pilot Brass or a recorded
+Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
 opponent. Choose long, short or flat. Each active turn has a simulated $0.20 cost. Play at your own
 pace or set a 60-second clock against Pilot Brass, then share an invite to compare moves with a friend.
 Invites expire after seven days. The result carries no prize or Survival points.
@@ -90,8 +90,9 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r10.json).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r9.json) remains available.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r11.json).
+The [tenth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r10.json) and
+[ninth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r9.json) releases remain available.
 The [Battle Board release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r8.json) includes the guest replay.
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
 The [seventh](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r7.json),

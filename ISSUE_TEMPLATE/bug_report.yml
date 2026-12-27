@@ -25,7 +25,7 @@ body:
     id: page
     attributes:
       label: Page or release
-      placeholder: https://perpimons.com/game.html
+      placeholder: https://perpimons.com/game
     validations:
       required: true
   - type: textarea

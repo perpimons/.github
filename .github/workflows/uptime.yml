@@ -24,7 +24,7 @@ jobs:
 
           pages = {
               "/": ({"hatchery", "home"}, "night hatchery"),
-              "/game.html": ({"world", "play", "pc"}, "hatchery"),
+              "/game": ({"world", "play", "pc"}, "hatchery"),
               "/hatch": ({"main"}, "how to play"),
               "/rewards": ({"epochs"}, "rewards"),
               "/token": ({"utility"}, "token"),

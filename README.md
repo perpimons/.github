@@ -1,6 +1,6 @@
 # Perpimons on Solana
 
-[Play in the Night Hatchery](https://perpimons.com/game.html) or open the
+[Play in the Night Hatchery](https://perpimons.com/game) or open the
 [Perpimons profile](profile/README.md) for the player guide, browser release hashes
 and Solana deployment records. The [uptime workflow](.github/workflows/uptime.yml)
 checks the site and compares the mint shown in the guide with the public mint record.
