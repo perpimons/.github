@@ -36,6 +36,14 @@ Invites expire after seven days. The result carries no prize or Survival points.
 - Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md) · [Wear the Aurora visor](https://github.com/perpimons/.github/blob/main/AURORA.md) · [Try Copper Comet](https://github.com/perpimons/.github/blob/main/COPPER-COMET.md) · [Save a portrait](https://github.com/perpimons/.github/blob/main/PORTRAITS.md)
 - Survival · [Read your clock](https://github.com/perpimons/.github/blob/main/SURVIVAL-CLOCK.md) · [Add reminders](https://github.com/perpimons/.github/blob/main/CALENDAR.md)
 
+## Read a Phoenix account
+
+In **Terminal → Live**, select **View project account** for a read-only look at the project's
+Flight account without connecting a wallet. Choose **View Phoenix account** for your connected
+wallet, or **View risk only** on the signed-in trading desk. The visor reflects Phoenix risk tiers.
+It cannot confirm liquidation, close a position or change your practice pet.
+[Check the account source and mainnet receipts](https://perpimons.com/stats#live-account).
+
 ## Trading with real funds
 
 Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
@@ -90,7 +98,10 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r11.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r13.json) moved enrollment above the account balances.
+The [twelfth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r12.json) added live Phoenix risk and funding checks.
+The [eleventh release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r11.json) introduced clean page URLs.
 The [tenth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r10.json) and
 [ninth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r9.json) releases remain available.
 The [Battle Board release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r8.json) includes the guest replay.
