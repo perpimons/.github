@@ -1,0 +1,27 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "index.html": "fb46d5f055a406eed7db50cb39a8ea0efe5966fecc4720dc1e0830096dc4715a",
+    "game.html": "222da465bffd1fccaea152129f2ea997f049831cd68337ee0a0b7138eed06936",
+    "arrival.js": "4d12b437dcd753886f1537ac2640c9b32f626bdb100a5feb5b282f2d972b87bf",
+    "landing.js": "e30c0b4212dc6e667698b04b9421173d86f1d137c7c15ca71b37e4c557fba5b3",
+    "terminal.js": "acc63cf88b558382e39b094a4ba0b921eb303b8c35199136330b3535ed834092",
+    "live-terminal.js": "8979171084b1bf00e924d3f51cef0653b3512d518391403c42fc7bd4e91307c6",
+    "player-desk.js": "1e9eeabb11c48b3054cf4e63be89571eebe4e954cc8057aefb53d5cfef2ac0d0",
+    "phoenix-preview.js": "c27e0195af96543c2587d4cc5669a4a7e4a38652c7ebe5d810bd4dbb0b4248cd",
+    "phoenix-preview.css": "a72938eef2ff9232d62d3ca203db5e409103dd1d37e7e0828af0b1bfe8ecb4d7",
+    "solana-wallet.js": "197677d6086b0404d0543cca227777ea9fe196fe5e6d3cb29f8249f9330a38e1",
+    "players.js": "7309596dce0fc766782d2e0938c305a1702bb2d2b3900953575756ffedeaae2d",
+    "token.js": "4f627029fd982460d449e4068fe1fbbf119388d4fd488165436b4bf38425b488",
+    "live-rewards.js": "b86f50b8bf29bbeeba3818077d15a1ed3b38959324911f451273a9bad91a1b77",
+    "live-utility.js": "014f3ba6f2052c2f5df0e6367cd35fdc5390ea2f8be50ffc00cda794826c84bc",
+    "vendor/live-wire.js": "9e328d26814466644780d737285e33cba2aaa58752739b02c31dcab3bb2ef5e4",
+    "survival.js": "e3cf9f7299df5edc97639ce6c347ea7d0f6260277ca9598971df850aa5c2975e",
+    "survival-client.js": "8628052fa27bfbf85919f37b6d2df0b7862c9845429fd068bfea68029428198a",
+    "survival.css": "e161f88700650b2b12f82458185dd7861ec17822997961844c18e53eaf042df8",
+    "survival.json": "fa4f05341a991367c51dd2d84214bcee5d6cb3a111e56f96ccb9a5a3c261ac65",
+    "scene.js": "80c05dd5989bcf483d8cd97c11937b223de013a4ad0d300e1b0634efa14a4c12",
+    "terms.html": "97b02d5638bfa9e35ac8ce4448260f33727b7776655bb2f44fd4e1cd5914243f",
+    "privacy.html": "205a3a88507339c61dbabf573d7da454180f31edfa277415df3335fcde8a6a85"
+  }
+}
