@@ -29,7 +29,9 @@ reward claims are closed.
   including on days without rewards. Trading can lose money.
 - **Survive.** The proposed 100 million token reserve is unfunded. A qualifying pet could share a
   funded day’s pool once results are final. The daily limit is 500,000 tokens across all pets.
-  [Unfunded days pay nothing](https://perpimons.com/rewards#epochs).
+  The [first 30 days](https://perpimons.com/rewards#epochs) would share 10 million tokens under
+  the proposed schedule. Each day needs its own approval. Unfunded days pay nothing. Players pay
+  the claim fee and any required account rent in SOL.
 - **Customize.** A game-token skin purchase burns its price and equips the skin. A one-time lineage
   burn records a share from the preceding fallen pet. It adds no levels or rewards. Hatching and
   claiming require no game-token burn.
@@ -40,9 +42,10 @@ also apply.
 
 ## Release records
 
-The [practice manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 14 browser files.
-Compare it with the [current GitHub copy](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26-r2.json).
-The [earlier copy](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26.json) covers the previous build.
+The [practice manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 15 browser files.
+Compare it with the [27 December GitHub copy](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-27.json).
+The [first](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26.json) and
+[second](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26-r2.json) snapshots from 26 December remain available.
 These hashes cover the listed files only.
 
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
