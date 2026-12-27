@@ -5,6 +5,17 @@
 and Solana deployment records. The [uptime workflow](.github/workflows/uptime.yml)
 checks the site and compares the mint shown in the guide with the public mint record.
 
+**PERPI · Solana mint (CA)**
+
+```
+JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
+```
+
+[Token guide](https://perpimons.com/token#mint) · [Solana Explorer](https://explorer.solana.com/address/JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump)
+
+Compare the full address with the [public mint record](https://perpimons.com/token.json).
+Anyone can copy a token name or logo.
+
 ## Community
 
 - [Get help](SUPPORT.md) with the game or report a problem.
