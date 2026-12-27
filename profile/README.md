@@ -97,9 +97,13 @@ also apply.
 
 ## Release records
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 53 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r19.json).
-Release 19 opened **District Duels** and the **Trait marketplace** for guest practice.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 55 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r20.json).
+Release 20 uses live Phoenix BTC, ETH and SOL marks for **District Duels**. Positions are simulated.
+A stale feed pauses trading. If no fresh mark was recorded before the bell, the duel is void.
+The separate SOL prize mode is closed. Review the [Phoenix battle rules and program source](https://perpimons.com/rewards#battles).
+
+[Release 19](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r19.json) opened **District Duels** and the **Trait marketplace** for guest practice.
 [Release 18](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r18.json) opened **Free Roam** and the [Trait Workbench](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md).
 [Release 17](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r17.json) added a fallback when the holder index is unavailable.
 [Release 16](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r16.json) added Aurora Rewind.
