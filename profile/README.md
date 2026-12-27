@@ -23,6 +23,13 @@ Practice orders carry no fees, earn no tokens and never reach the exchange.
 
 Guest progress stays in this browser. You can sign in with a Solana wallet to save across devices.
 
+### Battle Board
+
+Play [ten sample SOL candles](https://perpimons.com/battle.html) against Pilot Brass or a recorded
+opponent. Choose long, short or flat. Each active turn has a simulated $0.20 cost. Play at your own
+pace or set a 60-second clock against Pilot Brass, then share an invite to compare moves with a friend.
+Invites expire after seven days. The result carries no prize or Survival points.
+
 ## Trading with real funds
 
 Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
@@ -65,8 +72,9 @@ also apply.
 
 ## Release records
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 22 browser files.
-Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r7.json).
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 27 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r8.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r7.json) remains available.
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
 The [sixth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r6.json),
 [fifth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json),
