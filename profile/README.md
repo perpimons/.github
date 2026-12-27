@@ -32,10 +32,11 @@ to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game toke
 
 ## Survival rewards
 
-The [funding record](https://perpimons.com/rewards#epochs) shows the current status. The proposed
-pool is unfunded. The plan reserves **100 million tokens** for players, 10% of the original supply,
-plus 190,000 tokens for Streamflow fees. After verification, the [token guide](https://perpimons.com/token#supply)
-will link the creator’s purchase and any surplus transfer to Solana’s incinerator account.
+The [funding record](https://perpimons.com/rewards#epochs) shows the current status. The pool is
+unfunded. The creator plans to commit the entire first buy to Survival rewards and the Streamflow
+fee. At least **100 million tokens**, or **10% of the original supply**, would vest for players.
+The plan leaves no tokens from this purchase with the creator and burns none. After verification,
+the [token guide](https://perpimons.com/token#supply) will link the purchase and show the exact amounts.
 
 - **Enrollment.** Check **Room menu → Survival mining → My wallet** for availability. Only the
   [dedicated SOL-PERP account](https://perpimons.com/hatch#survival) can earn points. Only the
@@ -43,8 +44,8 @@ will link the creator’s purchase and any surplus transfer to Solana’s incine
 - **Scoring.** A day requires four qualifying hours. The program weights the opening fee by time
   held. Extra turnover alone adds no points. The survival multiplier reaches 5× on qualifying
   day 90, subject to the [score limits](https://perpimons.com/rewards#points).
-- **Payouts.** The plan sets 300 daily budgets of 333,333.333333 tokens, with an extra 0.000010
-  every 30th day. Anyone can settle a qualifying account on the following UTC day. The owner
+- **Payouts.** The program divides the funded pool into 300 daily budgets that differ by at most
+  0.000001 token. Anyone can settle a qualifying account on the following UTC day. The owner
   then has a [30-day claim window](https://perpimons.com/rewards#claims). A wallet can receive
   at most 0.5% of a daily budget. Unused tokens stay inaccessible.
 
@@ -60,9 +61,10 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 22 browser files.
-Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json).
+Compare it with the [current trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r5.json).
 The game checks each signed transaction against its receipt and waits for balances to catch up with finality.
-The [third](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json) and
+The [fourth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r4.json),
+[third](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r3.json) and
 [second](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r2.json) trading releases are archived.
 The [first trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27.json) is archived.
 The [earlier practice snapshot](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-27.json) is also available.
