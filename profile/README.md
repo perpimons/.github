@@ -33,7 +33,7 @@ Invites expire after seven days. The result carries no prize or Survival points.
 ### Player guides
 
 - Battle Board · [Compare ten decisions](https://github.com/perpimons/.github/blob/main/BATTLE-REPLAY.md)
-- Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md)
+- Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md) · [Wear the Aurora visor](https://github.com/perpimons/.github/blob/main/AURORA.md)
 
 ## Trading with real funds
 
