@@ -33,7 +33,7 @@ Invites expire after seven days. The result carries no prize or Survival points.
 ### Player guides
 
 - Battle Board · [Compare ten decisions](https://github.com/perpimons/.github/blob/main/BATTLE-REPLAY.md)
-- Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md) · [Wear the Aurora visor](https://github.com/perpimons/.github/blob/main/AURORA.md) · [Try Copper Comet](https://github.com/perpimons/.github/blob/main/COPPER-COMET.md) · [Save a portrait](https://github.com/perpimons/.github/blob/main/PORTRAITS.md)
+- Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md) · [Earn Aurora Rewind](https://github.com/perpimons/.github/blob/main/AURORA.md) · [Try Copper Comet](https://github.com/perpimons/.github/blob/main/COPPER-COMET.md) · [Save a portrait](https://github.com/perpimons/.github/blob/main/PORTRAITS.md)
 - Survival · [Read your clock](https://github.com/perpimons/.github/blob/main/SURVIVAL-CLOCK.md) · [Add reminders](https://github.com/perpimons/.github/blob/main/CALENDAR.md)
 
 ## Read a Phoenix account
@@ -98,8 +98,9 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json) refined the Survival setup controls.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r16.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json) updated the Aurora glass.
+The [fourteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json) refined the Survival setup controls.
 The [thirteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r13.json) moved enrollment above the account balances.
 The [twelfth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r12.json) added live Phoenix risk and funding checks.
 The [eleventh release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r11.json) introduced clean page URLs.
