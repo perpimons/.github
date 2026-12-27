@@ -1,6 +1,6 @@
 # ![Perpimons](https://raw.githubusercontent.com/perpimons/.github/main/profile/perpimons-wordmark.webp)
 
-Hatch a pet in the Night Hatchery and try a simulated trade at its desk.
+Hatch a practice pet in the Night Hatchery or trade SOL-PERP on Phoenix with your own wallet.
 
 [**Play as a guest**](https://perpimons.com/game.html) ·
 [**Read the player guide**](https://perpimons.com/hatch#terminal) ·
@@ -14,19 +14,26 @@ or sample data and check its receipt. You can do all of this without a wallet or
 Practice orders carry no fees, earn no tokens and never reach the exchange.
 
 Guest progress stays in this browser. You can sign in with a Solana wallet to save across devices.
-The Live tab is a read-only view of your Phoenix account. Live orders, token purchases in the game and
-reward claims are closed.
+
+## Trading with real funds
+
+Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
+**Terminal → Live → SOL-PERP**. Other wallets can use the read-only account view. Use your own USDC
+for collateral and SOL for fees and any registration rent. Review and sign every action separately.
+The desk supports registration, deposit, long or short entry, full reduce-only exit and withdrawal.
+Check current availability in the game. If the desk cannot manage your position, use [Phoenix](https://www.phoenix.trade/trade).
+
+Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
+to Phoenix fees. Trades earn no Perpimons rewards. No game token is required.
 
 > **Check the full mint address on [perpimons.com](https://perpimons.com/token#mint).** Anyone can copy a
 > name or logo. If the site cannot confirm an address, wait. A verified mint alone does not fund rewards
-> or open trading, purchases or claims.
+> or open purchases or claims.
 
-## Planned live game on Solana
+## Planned on-chain pets and rewards
 
 - **Hatch.** A pet follows one Phoenix portfolio. Its health reflects the distance to liquidation.
   A qualifying liquidation ends its run. The player pays account rent and a network fee in SOL.
-- **Trade.** Each fill routed through Perpimons would add 1 basis point (0.01%) to Phoenix fees,
-  including on days without rewards. Trading can lose money.
 - **Survive.** The proposed 100 million token reserve is unfunded. A qualifying pet could share a
   funded day’s pool once results are final. The daily limit is 500,000 tokens across all pets.
   The [first 30 days](https://perpimons.com/rewards#epochs) would share 10 million tokens under
@@ -42,8 +49,9 @@ also apply.
 
 ## Release records
 
-The [practice manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 15 browser files.
-Compare it with the [27 December GitHub copy](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-27.json).
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 15 browser files.
+Compare it with the [trading release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27.json).
+The [earlier practice snapshot](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-27.json) is also available.
 The [first](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26.json) and
 [second](https://github.com/perpimons/.github/blob/main/profile/practice-2026-12-26-r2.json) snapshots from 26 December remain available.
 These hashes cover the listed files only.
@@ -51,7 +59,7 @@ These hashes cover the listed files only.
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
 and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
-The game has no funded reward pool. Trading and claims remain closed.
+The game has no funded reward pool. On-chain hatching, token purchases and claims remain closed.
 
 ### Solana mainnet · 26 December 2026
 
