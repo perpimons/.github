@@ -97,10 +97,11 @@ also apply.
 
 ## Release records
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 50 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r18.json).
-Release 18 opened **Free Roam** and the [Trait Workbench](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r17.json) added a fallback when the holder index is unavailable.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 53 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r19.json).
+Release 19 opened **District Duels** and the **Trait marketplace** for guest practice.
+[Release 18](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r18.json) opened **Free Roam** and the [Trait Workbench](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md).
+[Release 17](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r17.json) added a fallback when the holder index is unavailable.
 [Release 16](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r16.json) added Aurora Rewind.
 The [fifteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json) updated the Aurora glass.
 The [fourteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json) refined the Survival setup controls.
