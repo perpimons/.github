@@ -98,8 +98,9 @@ also apply.
 ## Release records
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 44 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json).
-The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r13.json) moved enrollment above the account balances.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r15.json).
+The [previous release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r14.json) refined the Survival setup controls.
+The [thirteenth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r13.json) moved enrollment above the account balances.
 The [twelfth release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r12.json) added live Phoenix risk and funding checks.
 The [eleventh release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r11.json) introduced clean page URLs.
 The [tenth](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r10.json) and
