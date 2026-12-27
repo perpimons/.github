@@ -8,7 +8,6 @@
 
 ## Checklist
 
-- [ ] Tests cover the change in behavior, including failure cases.
-- [ ] Documentation is updated where the change affects it.
-- [ ] The repository's checks pass locally.
+- [ ] I checked the links and previewed any edited guides.
+- [ ] I verified any new release records or changes to the site checks.
 - [ ] No secrets, keys or personal data are included.

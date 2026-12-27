@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in the code does not work as documented.
+description: Report a problem with the game, player guides or release records.
 labels: ["bug"]
 body:
   - type: markdown
@@ -18,22 +18,21 @@ body:
     id: reproduce
     attributes:
       label: Steps to reproduce
-      description: Commands, code or a failing test. The smaller, the faster we can fix it.
-      render: shell
+      description: Include the page and steps. For game issues, say whether you used Practice or Live.
     validations:
       required: true
   - type: input
-    id: commit
+    id: page
     attributes:
-      label: Commit or version
-      placeholder: e.g. 3f2c1ab
+      label: Page or release
+      placeholder: https://perpimons.com/game.html
     validations:
       required: true
   - type: textarea
     id: environment
     attributes:
       label: Environment
-      description: OS, and the Bun, Foundry or Node.js versions involved.
+      description: Browser, operating system and wallet app version, if relevant. Omit private account details.
   - type: checkboxes
     id: checks
     attributes:

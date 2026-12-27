@@ -13,7 +13,7 @@ body:
     id: proposal
     attributes:
       label: Proposed solution
-      description: How you would like it to work. Include an API sketch if you have one.
+      description: How would you like it to work?
     validations:
       required: true
   - type: textarea

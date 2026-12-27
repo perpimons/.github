@@ -123,17 +123,12 @@ jobs:
                   return False
               fields = [(tag, " ".join(text.split())) for tag, text in page.fields]
               addresses = re.findall(r"\b[1-9A-HJ-NP-Za-km-z]{32,44}\b", " ".join(page.record))
-              legacy = fields[:1] == [("p", "Solana mainnet · SPL")]
-              expected = [("p", "Solana mainnet · SPL" if legacy else "Solana mainnet"), ("h2", "Mint " + data["status"])]
+              expected = [("p", "Solana mainnet"), ("h2", "Mint " + data["status"])]
               if data["status"] == "pending":
                   return fields == expected and not addresses and not page.links
               mint = data["mint"]
               expected.extend([("code", mint), ("button", "Copy mint")])
-              if legacy:
-                  if data["tokenProgram"] != TOKEN:
-                      return False
-              else:
-                  expected.extend([("dt", "Token program"), ("dd", "SPL Token" if data["tokenProgram"] == TOKEN else "Token-2022")])
+              expected.extend([("dt", "Token program"), ("dd", "SPL Token" if data["tokenProgram"] == TOKEN else "Token-2022")])
               decimals = data["decimals"]
               whole, rest = divmod(int(data["supplyBaseUnits"]), 10**decimals)
               fraction = str(rest).zfill(decimals).rstrip("0")
