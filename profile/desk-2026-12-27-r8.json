@@ -1,0 +1,32 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "arena.js": "18bb801e3b20b963f3407ee76312570c94922607931736a82a545f6a358d9bcb",
+    "battle.html": "6faeb36d1c3285519322227b6d0ce28f33b0f9d3e05cf718c8090aa53ebdcacb",
+    "battle.js": "eafce0584d12c1ef8b2339bf99c265c42662ff66f3ec4d8ff51817c396bfd4d6",
+    "battle.css": "eb357d9ed995cd1ea32a47876e7868b311005772b3571d827e11baa0602c336f",
+    "vendor/lightweight-charts.js": "e6bd6516d9ab9cb897c0d6438e3fe1126f2fdce07e68c23836e84d527de81f52",
+    "index.html": "636aa5d48eccae39404687a3718447ac4260636d004f16a0aed30c36dc638f05",
+    "game.html": "75c6131f2043f62983fb19c62b05e0fe53de1557bde0067a5132a04e4f4c8a62",
+    "arrival.js": "4d12b437dcd753886f1537ac2640c9b32f626bdb100a5feb5b282f2d972b87bf",
+    "landing.js": "09f84436dbafcc815f4225e4230261519da2163769f3e1145901e2404451e9c9",
+    "terminal.js": "acc63cf88b558382e39b094a4ba0b921eb303b8c35199136330b3535ed834092",
+    "live-terminal.js": "8979171084b1bf00e924d3f51cef0653b3512d518391403c42fc7bd4e91307c6",
+    "player-desk.js": "1e9eeabb11c48b3054cf4e63be89571eebe4e954cc8057aefb53d5cfef2ac0d0",
+    "phoenix-preview.js": "c27e0195af96543c2587d4cc5669a4a7e4a38652c7ebe5d810bd4dbb0b4248cd",
+    "phoenix-preview.css": "a72938eef2ff9232d62d3ca203db5e409103dd1d37e7e0828af0b1bfe8ecb4d7",
+    "solana-wallet.js": "197677d6086b0404d0543cca227777ea9fe196fe5e6d3cb29f8249f9330a38e1",
+    "players.js": "7309596dce0fc766782d2e0938c305a1702bb2d2b3900953575756ffedeaae2d",
+    "token.js": "5b92efe66be9092e7e1c26e1cc9fd824b42c1107e7a48cee01a946ccf9d6cc19",
+    "live-rewards.js": "b86f50b8bf29bbeeba3818077d15a1ed3b38959324911f451273a9bad91a1b77",
+    "live-utility.js": "014f3ba6f2052c2f5df0e6367cd35fdc5390ea2f8be50ffc00cda794826c84bc",
+    "vendor/live-wire.js": "9e328d26814466644780d737285e33cba2aaa58752739b02c31dcab3bb2ef5e4",
+    "survival.js": "918cf15d48564f3a619979ba34a1bcb90fbdacccd858e6913bf5ad1770ef0ed6",
+    "survival-client.js": "b3994280cbc1092d6b587abde968d93ac1036563aeee10188cfd286adf1d3a30",
+    "survival.css": "e161f88700650b2b12f82458185dd7861ec17822997961844c18e53eaf042df8",
+    "survival.json": "0e41401f1ca4970dcaebfba546ca72edef7e0292a0dbbdfbab1419e36015ea47",
+    "scene.js": "904ab06cac049c9bfbf7679061e56d2e40745018bccae6afd68edfe3d029dffa",
+    "terms.html": "9334ecb9dd99364c26d23fe88531af30a80c13e41b9bd857d3ada52bc0f33ea5",
+    "privacy.html": "b98fba770473fec295c598226e859ba99845db2d4a9baacbb959509dcd845880"
+  }
+}
