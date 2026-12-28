@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 52](profile/desk-2026-12-28-r52.json) · Sharper pilots and scenery
+
+Pilot visors now have rectangular eyes across all five forms. Watch the lights
+shorten as margin falls. On high-density screens, rooms, Free Roam and flight
+missions show more detail. You can also see finer edges on equipment in the
+Wardrobe and Trait Workbench, and on the price chart in Frost Relay.
+
 ### [Release 51](profile/desk-2026-12-28-r51.json) · Kraken SOL perpetual practice
 
 In [Night Shift](https://perpimons.com/game#night-shift), choose **Send my pet → Kraken · SOL-PERP**.
