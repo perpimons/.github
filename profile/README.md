@@ -101,9 +101,10 @@ also apply.
 [Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 80 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r23.json).
-Release 23 opens **Skyways** in Free Roam. Fly through five worlds with your pet, find fifteen beacons and solve five shrine puzzles for new trails.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 82 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r24.json).
+Release 24 adds five **Ring runs**, saved best times, a lantern kite and downloadable Skyways postcards.
+[Release 23](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r23.json) opened **Skyways** in Free Roam. Fly through five worlds with your pet, find fifteen beacons and solve five shrine puzzles for new trails.
 [Release 22](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r22.json) expanded [Free Roam](https://perpimons.com/game) with nine district puzzles, courier runs and a firefly hunt.
 Open **Passport** to track stamps, collect postcards and equip trails.
 [Release 21](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r21.json) added **Pet Postcards** and **Practice Recaps**. Both save images locally.
