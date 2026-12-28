@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 48](profile/desk-2026-12-28-r48.json) · Pilot names on small screens
+
+When a pilot flies out of view in [Player worlds](https://perpimons.com/game#worlds),
+a single arrow and callsign replace the name above their pet.
+
 ### [Release 47](profile/desk-2026-12-28-r47.json) · Player worlds
 
 Open [Player worlds](https://perpimons.com/game#worlds) in Free Roam.

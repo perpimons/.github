@@ -164,8 +164,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r47.json).
-Release 47 adds shared editing, visits and practice beacons in [Player worlds](#player-worlds).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r48.json).
+Release 48 keeps pilot names readable at the edge of the screen in [Player worlds](#player-worlds).
+[Release 47](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r47.json) added shared editing, visits and practice beacons.
 [Release 46](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json) introduced Phoenix slot availability and cancellation of unsigned reviews.
 [Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in both [solo missions](#solo-missions), the
 Wardrobe, evolution armor and victory chests. Collected items keep their unlocks.
