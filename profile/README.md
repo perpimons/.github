@@ -97,9 +97,10 @@ also apply.
 
 ## Release records
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 70 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r22.json).
-Release 22 expands [Free Roam](https://perpimons.com/game) with nine district puzzles, courier runs and a firefly hunt.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 80 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r23.json).
+Release 23 opens **Skyways** in Free Roam. Fly through five worlds with your pet, find fifteen beacons and solve five shrine puzzles for new trails.
+[Release 22](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r22.json) expanded [Free Roam](https://perpimons.com/game) with nine district puzzles, courier runs and a firefly hunt.
 Open **Passport** to track stamps, collect postcards and equip trails.
 [Release 21](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r21.json) added **Pet Postcards** and **Practice Recaps**. Both save images locally.
 [Release 20](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r20.json) uses live Phoenix BTC, ETH and SOL marks for **District Duels**. Positions are simulated.
