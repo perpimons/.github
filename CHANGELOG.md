@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 65](profile/desk-2026-12-29-r65.json) · One balance for your room and Frontier
+
+Your unspent room and Frontier points add up one for one when you sync.
+With a hatched pet, your first practice fill each UTC day earns 8 points.
+The next 10 fills earn 1 point each. Oil and rest add 2 more.
+The room and yacht share that daily limit. Quests and other Frontier
+activities keep earning points after you reach it.
+
+Spend points on decor, skins, weapons, ability upgrades and extra boat time.
+Your gear unlocks and Frontier score survive purchases.
+
 ### [Release 64](profile/desk-2026-12-29-r64.json) · Frontier points
 
 Frontier shows your available city points as soon as the city loads.

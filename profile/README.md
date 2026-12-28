@@ -225,9 +225,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r64.json).
-Open **Quests** in Frontier to see available and lifetime city points.
-Your first practice fill each day earns practice points for your room.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r65.json).
+Your room and Frontier share one point balance. Your first practice fill each UTC day
+earns 8 points, the next 10 earn 1 each, and oil and rest add 2 more.
+Spend those points and your quest earnings on decor, skins, weapons, upgrades and boat time.
+
+[Release 64](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r64.json) separated the available balance from lifetime earnings in Frontier.
 
 [Release 63](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r63.json) added distinct link previews and a [public sitemap](https://perpimons.com/sitemap.xml).
 
