@@ -78,6 +78,14 @@ practice **Long** or **Short** on 1 SOL at $140. A correct call lights your
 beacon for this visit. You can retry a miss. The challenge leaves your
 Terminal balance and points unchanged.
 
+Eligible players signed in with MetaMask can also choose **Live desk** at the
+beacon. It opens the same Phoenix SOL-PERP account as **Terminal → Live**.
+A new entry or full close here lights the beacon once the trade finalizes on Solana
+mainnet. If you return to your flight while the order is pending, choose
+**Live receipt** to check it. Other pilots see the glow. The roster keeps your order details private.
+Live trades are public onchain, incur fees and put real USDC at risk.
+Leaving a world keeps positions open. Trading is optional and earns no tokens.
+
 ### Battle Board
 
 Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
@@ -195,8 +203,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r57.json).
-Several wallets can now run live Night Shifts at once, subject to capacity.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r58.json).
+A finalized live SOL-PERP fill can now light a beacon in Player worlds.
+
+[Release 57](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r57.json) added separate trading permissions for concurrent [Night Shift](https://perpimons.com/terms#shift-trial) players.
 
 [Release 56](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r56.json) records **Free Roam → Frontier**. Board a yacht at Copper Pier.
 The pilot chooses the sample market. Each crew member keeps their own practice position.
