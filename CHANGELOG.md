@@ -7,6 +7,15 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 49](profile/desk-2026-12-28-r49.json) · Frost Relay and Prism Forge
+
+Fly out to three dark towers in [Frost Relay](https://perpimons.com/game#frost-relay).
+A stop can save enough battery to restart two towers or sell before a rebound.
+In [Prism Forge](https://perpimons.com/game#prism-forge), compare a single purchase
+with three smaller ones. The cheaper plan lines up your first mirror. Aim the beam
+to forge a Dusk or Dawn Shard. Both missions use sample SOL prices and save progress
+per pet in this browser.
+
 ### [Release 48](profile/desk-2026-12-28-r48.json) · Pilot names on small screens
 
 When a pilot flies out of view in [Player worlds](https://perpimons.com/game#worlds),
