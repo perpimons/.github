@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 27](profile/desk-2026-12-28-r27.json) · Wildlife in the Skyways
+
+Open **Free Roam → Skyways → Field guide** to track five species. Photograph one
+at each of its three stops to earn a companion. Two pilots in range give each other three
+extra seconds to take a paired photo. Save your favorite sightings as illustrated prints.
+Collect all 15 to unlock the eclipse fox. The map and harbor now use the Phoenix City name.
+
 ### [Release 26](profile/desk-2026-12-28-r26.json) · Skyways artwork
 
 Each new painting has a fresh filename so the atlas, flights and postcards use the same
