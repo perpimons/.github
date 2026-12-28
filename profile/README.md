@@ -119,8 +119,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r39.json).
-Release 39 adds sample SOL positions to Expeditions and World Bosses. A profitable opening
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r40.json).
+Release 40 introduces new guardian artwork and clearer instructions for Moonwake.
+Watch the guardian’s core for the attack and the trade readout for bonus damage.
+[Release 39](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r39.json) added sample SOL positions to Expeditions and World Bosses. A profitable opening
 stage speeds up prism charging. A profitable pulse powers up a successful dodge. Select
 Starheart in Pet Evolution to see how practice fills and care unlock armor.
 [Release 38](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r38.json) fixed missing armor previews and roadmap images.
