@@ -225,8 +225,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r63.json).
-The game and its guides now have distinct link previews and a [public sitemap](https://perpimons.com/sitemap.xml).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r64.json).
+Open **Quests** in Frontier to see available and lifetime city points.
+Your first practice fill each day earns practice points for your room.
+
+[Release 63](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r63.json) added distinct link previews and a [public sitemap](https://perpimons.com/sitemap.xml).
 
 [Release 62](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r62.json) shows other pilots walking from their confirmed entry points in Frontier.
 

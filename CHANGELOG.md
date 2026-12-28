@@ -5,6 +5,14 @@
 Each release link opens the list of browser files and their SHA-256 hashes. The notes describe
 what changed at the time. For current availability, see the [player guide](profile/README.md).
 
+## 29 December 2026
+
+### [Release 64](profile/desk-2026-12-29-r64.json) · Frontier points
+
+Frontier shows your available city points as soon as the city loads.
+Open **Quests** to see how much you can spend and how much you’ve earned
+over time. Practice trades still earn separate points for your room.
+
 ## 28 December 2026
 
 ### [Release 63](profile/desk-2026-12-28-r63.json) · Search and link previews
