@@ -7,13 +7,19 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### Night Shift flight guide
+
+Open [Night Shift](https://perpimons.com/game#night-shift) and follow a guide through
+the gates. Guides take smoother turns and stay the same size as they pass a gate.
+The [player guide](profile/README.md#night-shift) explains how to check the turn
+your pet learned to skip.
+
 ### [Release 42](profile/desk-2026-12-28-r42.json) · Night Shift passports
 
 A certified Solana passport makes your pet sit out the matching turn in practice.
 Check the receipt in Night Shift and compare its decision with the route you flew.
 Guest flights stay simulated. The separate Phoenix trial requires an invitation,
 an eligible wallet and a signed grant.
-
 
 ### [Release 41](profile/desk-2026-12-28-r41.json) · World Bosses dodge tip
 
