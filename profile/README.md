@@ -52,6 +52,12 @@ Open [Free Roam → Worlds](https://perpimons.com/game#worlds) and choose **Crea
 Place up to 24 pieces and choose **Set beacon** on your landmark.
 Save a draft or invite up to three friends through **Crew → Invite a friend**.
 Each invitation works once and expires in an hour. Only the host can publish.
+Where Solana publishing is enabled, choose **Publish → Review fee** to check
+the network fee and signing address in MetaMask. Your wallet and the full
+scene will remain public on Solana. **World → Open saved edition** opens a
+solo flight from the transaction. Unpublishing closes the atlas visit link.
+It cannot erase a signed edition. Building and visiting still cost nothing.
+
 The [privacy guide](https://perpimons.com/privacy#player-worlds) explains what visitors see.
 
 Up to twelve pilots can fly together. Choose **Fly to beacon** and take a
@@ -172,9 +178,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r53.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r54.json).
 
-Release 53 adds Pet’s pick to [Night Shift](https://perpimons.com/game#night-shift).
+Release 54 adds signed Solana editions to [Player worlds](#player-worlds).
+
+[Release 53](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r53.json) adds Pet’s pick to [Night Shift](https://perpimons.com/game#night-shift).
 Your pilot compares earlier prices across Kraken perpetuals and picks a market for ten practice trades.
 You can also choose SOL, LTC, ADA, XRP or AVAX yourself.
 

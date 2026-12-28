@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 54](profile/desk-2026-12-28-r54.json) · Solana world editions
+
+Hosts can review the fee and sign a complete Free Roam scene with MetaMask
+where Solana publishing is enabled. The atlas lists the scene after finalization.
+Each update creates a new edition. A saved edition link opens that version
+as a solo flight, including its practice beacon. Deleting a world cannot erase
+the signing wallet or its scenes from Solana.
+
 ### [Release 53](profile/desk-2026-12-28-r53.json) · Pet’s pick
 
 Choose a Kraken perpetual in Night Shift or let your pilot compare SOL, LTC,
