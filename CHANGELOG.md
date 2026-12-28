@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 62](profile/desk-2026-12-28-r62.json) · Frontier movement
+
+Players entering Phoenix City appear at their first confirmed position.
+Other pilots can see them walk, turn and stop between updates, including
+when one player uses the illustrated view and another uses 3D.
+
 ### [Release 61](profile/desk-2026-12-28-r61.json) · Frontier
 
 **Free Roam** now opens Frontier directly. Sail from Copper Pier to Vesper Steps,
