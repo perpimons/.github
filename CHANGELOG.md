@@ -15,6 +15,12 @@ a sealed cargo pod with a lit lock and a flexible tow line. The ceramic and
 graphite equipment also appears in the Wardrobe, on Tidewing and Starheart,
 and in victory chests. Existing unlocks, scores and order rules carry over.
 
+In [the game](https://perpimons.com/game), try the Coral dusk room palette,
+top up your pet’s oil or look for the Vault owl in **Skyways → Field guide**.
+The wildlife controls now fit across the screen when you turn your phone
+sideways. The [homepage](https://perpimons.com/), [Battle Board](https://perpimons.com/battle)
+and [player guide](https://perpimons.com/hatch) share the new navigation design.
+
 ### [Release 44](profile/desk-2026-12-28-r44.json) · Night Shift wallet review
 
 Open [Night Shift](https://perpimons.com/game#night-shift) and check **Flight archive**
