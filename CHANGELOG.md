@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 46](profile/desk-2026-12-28-r46.json) · Night Shift wallet review
+
+Night Shift shows when a Phoenix slot is open, held for review, occupied or closed.
+Cancel an unsigned review to release the slot immediately. One signed grant
+uses the slot for one shift. Check your account and sign again to revoke.
+Guest practice stays separate from live trading.
+
 ### Keep Hatchling selected in Pet Evolution
 
 Choose **Hatchling** in **Menu → Pet Evolution** in [the game](https://perpimons.com/game).
