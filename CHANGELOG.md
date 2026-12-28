@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 63](profile/desk-2026-12-28-r63.json) · Search and link previews
+
+Links to the [game](https://perpimons.com/game), [Battle Board](https://perpimons.com/battle)
+and [player guide](https://perpimons.com/hatch) now have distinct titles and descriptions.
+The [sitemap](https://perpimons.com/sitemap.xml) lists ten public pages.
+Player profiles and pet records ask search engines to leave them out of results.
+
 ### [Release 62](profile/desk-2026-12-28-r62.json) · Frontier movement
 
 Players entering Phoenix City appear at their first confirmed position.
