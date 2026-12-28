@@ -1,0 +1,77 @@
+# Perpimons release notes
+
+[Play Perpimons](https://perpimons.com/game) · [Player guides](profile/README.md#player-guides) · [Compare releases](README.md#compare-releases)
+
+Each release link opens the list of browser files and their SHA-256 hashes. The notes describe
+what changed at the time. For current availability, see the [player guide](profile/README.md).
+
+## 28 December 2026
+
+### [Release 23](profile/desk-2026-12-28-r23.json) · Fly the Skyways
+
+Open **Free Roam → Skyways** and choose one of five worlds. Take your pet to three beacons
+in any order, then solve the shrine puzzle to earn that world’s trail. In Cinder Hollow,
+for example, gather three coals to light the first furnace.
+
+## 27 December 2026
+
+### [Release 22](profile/desk-2026-12-27-r22.json) · Nine districts to explore
+
+Open **Free Roam → Passport** to see which district stamps you still need.
+Match signal flags, connect pipes and balance cargo to earn stamps. Visit three courier stops
+in order within one epoch to collect a world postcard.
+
+One stamp unlocks the Mint trail. Your first delivery unlocks Gold. Collect all nine stamps
+and seven postcards for Aurora. Find all three fireflies to bring a flying companion along.
+
+### [Release 21](profile/desk-2026-12-27-r21.json) · Pet Postcards and Practice Recaps
+
+In **Room menu → Pet Postcards**, pick one of six landscapes, choose how your pet faces
+and save a square portrait. To save a trade instead, close a simulated position and choose
+**View recap**, or reopen it from your trade history. The card includes the market, price
+source and closed profit or loss. Both images save on your device.
+
+### [Release 20](profile/desk-2026-12-27-r20.json) · Live prices for practice duels
+
+District Duels began using Phoenix marks for SOL, BTC and ETH. Orders stay simulated.
+A stale feed pauses trading. A duel with no fresh closing mark is void.
+The separate SOL prize mode stayed closed.
+
+### [Release 19](profile/desk-2026-12-27-r19.json) · District Duels and the Trait marketplace
+
+Train against Pilot Brass or challenge a district pilot. The pilot with the better simulated result
+wins a cosmetic chest. The practice marketplace starts you with 100 free credits with no cash
+value. Preview a wrap before spending credits. Use **My items → Unequip** to take it off.
+
+### [Release 18](profile/desk-2026-12-27-r18.json) · Free Roam and the Trait Workbench
+
+Walk through the harbor in Free Roam. In the [Trait Workbench](WRAP-STUDIO.md), design
+a pattern, inspect it from four angles and save it on this device.
+
+### Earlier game updates
+
+| Release | What changed |
+| --- | --- |
+| [17](profile/desk-2026-12-27-r17.json) | Aurora can check your associated PERPI token account directly when the full balance lookup is unavailable. |
+| [16](profile/desk-2026-12-27-r16.json) | Finish all ten Battle Board turns and wear the visor in the same browser to try [Aurora Rewind](AURORA.md). Change one move and compare the outcome without changing your score. |
+| [15](profile/desk-2026-12-27-r15.json) | Aurora lights up the visor glass while preserving your pet’s shell. Risk warnings take priority. |
+| [14](profile/desk-2026-12-27-r14.json) | The Survival setup button now keeps its arrows beside the label with even spacing. |
+| [13](profile/desk-2026-12-27-r13.json) | Survival enrollment moved above balances, with a full-width setup button. |
+| [12](profile/desk-2026-12-27-r12.json) | The game added read-only checks for Phoenix account risk and PERPI funding. |
+| [11](profile/desk-2026-12-27-r11.json) | Shorter page addresses replaced links ending in .html. Existing bookmarks redirect. |
+| [10](profile/desk-2026-12-27-r10.json) | [Wrap Studio](WRAP-STUDIO.md), [Copper Comet](COPPER-COMET.md), [room portraits](PORTRAITS.md) and [Survival calendar reminders](CALENDAR.md) arrived. |
+| [9](profile/desk-2026-12-27-r9.json) | Survival added checks for agent proposals. The wallet owner reviews and signs each order. |
+| [8](profile/desk-2026-12-27-r8.json) | The [Battle Board](BATTLE-REPLAY.md) opened to guests with ten simulated turns, replays and friend invites. |
+| [7](profile/desk-2026-12-27-r7.json) | The homepage notice came down. The mint panel stayed visible. |
+| [6](profile/desk-2026-12-27-r6.json) | Players gained links to the funded Survival distributor and Streamflow receipts. |
+| [5](profile/desk-2026-12-27-r5.json) | The Survival budget began using the funded pool. The guide documented vesting of the creator purchase. |
+| [4](profile/desk-2026-12-27-r4.json) | GitHub and X icons appeared in the site footers. |
+| [3](profile/desk-2026-12-27-r3.json) | Survival added on-chain reward records and wallet settlement checks. |
+| [2](profile/desk-2026-12-27-r2.json) | The desk began checking transaction receipts and waiting for stale balances to refresh. |
+| [1](profile/desk-2026-12-27.json) | Eligible players could sign SOL-PERP orders with their wallets in the live desk. Practice stayed separate. |
+
+## Practice releases
+
+- [27 December 2026](profile/practice-2026-12-27.json) added estimated claim costs.
+- [26 December 2026, second snapshot](profile/practice-2026-12-26-r2.json) added receipts to the player guides.
+- [26 December 2026, first snapshot](profile/practice-2026-12-26.json) recorded the refreshed practice game.
