@@ -56,8 +56,9 @@ A passport gives no trading permission.
 
 You can play as a guest without signing anything. A passport permanently links
 [both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
-The [supervised Phoenix trial](https://perpimons.com/terms#shift-trial) uses real funds
-and requires an available slot and separate wallet approval. If the review shows
+The [Phoenix wallet beta](https://perpimons.com/terms#shift-trial) uses real funds.
+One eligible wallet can claim an open slot. Review holds it for up to 55 seconds.
+Cancel to release it, or sign to approve one shift. If the review shows
 an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
 Stop and revoke before leaving.
@@ -150,8 +151,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json).
-Release 45 updates the field equipment in both [solo missions](#solo-missions), the
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json).
+Release 46 shows Phoenix slot availability and lets you cancel an unsigned review.
+[Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in both [solo missions](#solo-missions), the
 Wardrobe, evolution armor and victory chests. Collected items keep their unlocks.
 [Release 44](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json) shows the inherited pause in the Phoenix permission review. A live shift requires a supervised opening and a wallet signature.
 [Release 43](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json) added two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
