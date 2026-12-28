@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 41](profile/desk-2026-12-28-r41.json) · World Bosses dodge tip
+
+Open **Menu → World Bosses** in [the game](https://perpimons.com/game). After a loss,
+the retry tip now explains how a profitable practice trade can raise reflected damage
+from two to three on that pulse. Moonveil still needs two pilots to dodge together
+for the final hit.
+
 ### [Release 40](profile/desk-2026-12-28-r40.json) · Guardians of Free Roam
 
 Ashwing flies on twin furnace turbines in Cinder Hollow. Look for Moonveil’s curved
