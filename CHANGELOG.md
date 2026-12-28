@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 55](profile/desk-2026-12-28-r55.json) · Practice and profile guides
+
+After a [practice fill](https://perpimons.com/hatch#terminal), open **Positions**
+to check your size and average entry price. The [profile guide](https://perpimons.com/hatch#profile)
+explains when you can bring a guest pet to a signed-in profile.
+The [Aurora guide](AURORA.md) now covers the pet and Battle Board requirements
+before the balance check. Hatch, Stats and Boards use the new rectangular pilot eyes.
+
 ### [Release 54](profile/desk-2026-12-28-r54.json) · Solana world editions
 
 Hosts can review the fee and sign a complete Free Roam scene with MetaMask

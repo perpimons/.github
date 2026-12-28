@@ -19,10 +19,12 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 
 If you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility), choose **Play as guest**.
 Tap the egg, name your pet and open the PC. In **Practice**, place a simulated order using Phoenix prices
-or sample data and check its receipt. You can do all of this without a wallet or a deposit.
+or sample data. Check the fill on your receipt and open **Positions** to see your size and average entry price. You can do all of this without a wallet or a deposit.
 Practice orders carry no fees, earn no tokens and never reach the exchange.
 
-Guest progress stays in this browser. You can sign in with a Solana wallet to save across devices.
+Your guest pet and room stay in this browser. Online modes keep [separate records](https://perpimons.com/privacy#district-duels).
+To keep your pet across devices, sign in with a Solana wallet. If your profile has no pet,
+choose **Bring [pet name] to this profile**.
 
 ### Solo missions
 
@@ -52,9 +54,10 @@ Open [Free Roam → Worlds](https://perpimons.com/game#worlds) and choose **Crea
 Place up to 24 pieces and choose **Set beacon** on your landmark.
 Save a draft or invite up to three friends through **Crew → Invite a friend**.
 Each invitation works once and expires in an hour. Only the host can publish.
-Where Solana publishing is enabled, choose **Publish → Review fee** to check
-the network fee and signing address in MetaMask. Your wallet and the full
-scene will remain public on Solana. **World → Open saved edition** opens a
+Where Solana publishing is enabled, choose **Publish → Review fee** and connect
+MetaMask. Check the fee and signing address in the game before choosing
+**Sign & publish**. Your wallet address and the full scene will remain public
+on Solana. **World → Open saved edition** opens a
 solo flight from the transaction. Unpublishing closes the atlas visit link.
 It cannot erase a signed edition. Building and visiting still cost nothing.
 
@@ -88,7 +91,9 @@ One eligible wallet can claim an open slot. Review holds it for up to 55 seconds
 Cancel to release it, or sign to approve one shift. If the review shows
 an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
-Stop and revoke before leaving.
+In **Night Shift → Live trial · SOL**, **Stop & request exit** asks for an exit.
+Check Phoenix for open orders and positions. Confirm the account is flat and
+sign separately to revoke access. Closing the game does neither.
 
 ### Player guides
 
@@ -178,9 +183,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r54.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r55.json).
+Release 55 clarifies how to [bring a guest pet to your profile](https://perpimons.com/hatch#profile),
+check a practice position and [unlock the Aurora visor](https://perpimons.com/token#utility).
 
-Release 54 adds signed Solana editions to [Player worlds](#player-worlds).
+[Release 54](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r54.json) added signed Solana editions to [Player worlds](#player-worlds).
 
 [Release 53](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r53.json) adds Pet’s pick to [Night Shift](https://perpimons.com/game#night-shift).
 Your pilot compares earlier prices across Kraken perpetuals and picks a market for ten practice trades.
@@ -203,7 +210,7 @@ on in Frost Relay or compare your average entry price in Prism Forge.
 [Release 46](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json) introduced Phoenix slot availability and cancellation of unsigned reviews.
 [Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in Salvage Dive and Storm Courier, the
 Wardrobe, evolution armor and victory chests. Collected items keep their unlocks.
-[Release 44](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json) shows the inherited pause in the Phoenix permission review. A live shift requires a supervised opening and a wallet signature.
+[Release 44](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json) shows the inherited pause in the Phoenix permission review. That release required a supervised opening and a wallet signature for a live shift.
 [Release 43](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json) added two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
 or protect a shipment against falling prices in [Storm Courier](https://perpimons.com/game#storm-courier).
 [Release 42](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json) lets a pilot carry a verified Night Shift pause into practice. That release required an invitation and wallet approval for live Phoenix trials.
