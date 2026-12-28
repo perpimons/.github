@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 47](profile/desk-2026-12-28-r47.json) · Player worlds
+
+Open [Player worlds](https://perpimons.com/game#worlds) in Free Roam.
+Build a landscape alone or invite up to three friends to edit a draft.
+Publish a copy to the community atlas so other pilots can visit.
+Fly to a beacon and call **Long** or **Short** on a sample SOL move.
+A correct call lights the beacon for everyone in your flight.
+
 ### [Release 46](profile/desk-2026-12-28-r46.json) · Night Shift wallet review
 
 Night Shift shows when a Phoenix slot is open, held for review, occupied or closed.
