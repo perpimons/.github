@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 59](profile/desk-2026-12-28-r59.json) · Night Shift skills
+
+Open a qualifying Phoenix practice win in **Night Shift → Flight archive**.
+The pilot learns to sit out one turn for free. To record the skill on Solana,
+both signed-in pilots open the same crossing and choose **Solana skill**.
+The winning pilot pays the rent and network fee. The practice lesson works
+without a signature.
+
 ### [Release 58](profile/desk-2026-12-28-r58.json) · Live trading in Player worlds
 
 Choose **Fly to beacon** in a draft or a world you visit. A correct practice
