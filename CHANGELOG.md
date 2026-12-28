@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 31](profile/desk-2026-12-28-r31.json) · Lantern Deep
+
+Open **Free Roam → Skyways → Lantern Deep** to dive beneath Harbor Exchange.
+Light four lanterns alone or with friends. Split up to cover the ruins or gather
+at one lantern to light it faster. When the sky orca arrives, follow it through
+the arches and equip the Undertide trail if you helped.
+
+Choose **Pearls** for a clue. Collect all three to save a postcard of your pet
+swimming with the orca.
+
 ### [Release 30](profile/desk-2026-12-28-r30.json) · Signal Rescue and Care Goals
 
 Hatch a pet and choose **Menu → Signal Rescue**. Steer between three lanes and bring
