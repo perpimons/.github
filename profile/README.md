@@ -96,12 +96,14 @@ A passport gives no trading permission.
 
 You can play as a guest without signing anything. A passport permanently links
 [both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
-The [Phoenix wallet beta](https://perpimons.com/terms#shift-trial) uses real funds.
-One eligible wallet can claim an open slot. Review holds it for up to 55 seconds.
-Cancel to release it, or sign to approve one shift. If the review shows
-an inherited pause, you must approve it for that shift. It can block one entry
+
+[Live Phoenix shifts](https://perpimons.com/terms#shift-trial) use real funds.
+Multiple wallets can run shifts at once, with one shift per wallet subject to capacity.
+A review reserves capacity for up to 55 seconds. Cancel to release it, or approve
+a separate trading signer for that shift. Its permission lasts until you revoke it.
+If the review shows an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
-In **Night Shift → Live trial · SOL**, **Stop & request exit** asks for an exit.
+In **Night Shift → Live · SOL**, **Stop & request exit** asks for an exit.
 Check Phoenix for open orders and positions. Confirm the account is flat and
 sign separately to revoke access. Closing the game does neither.
 
@@ -193,8 +195,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [Frontier snapshot](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r56.json).
-The Frontier files in this snapshot first went live with Release 57.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r57.json).
+Several wallets can now run live Night Shifts at once, subject to capacity.
+
+[Release 56](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r56.json) records **Free Roam → Frontier**. Board a yacht at Copper Pier.
+The pilot chooses the sample market. Each crew member keeps their own practice position.
+Sail to Vesper Steps, ring both bells and touch the vault seal. Take the South Gate
+from Lumen Hollow to the Scorched Lands.
 
 [Release 55](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r55.json) clarifies how to [bring a guest pet to your profile](https://perpimons.com/hatch#profile),
 check a practice position and [unlock the Aurora visor](https://perpimons.com/token#utility).
