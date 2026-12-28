@@ -31,6 +31,19 @@ opponent. Choose long, short or flat. Each active turn has a simulated $0.20 cos
 pace or set a 60-second clock against Pilot Brass, then share an invite to compare moves with a friend.
 Invites expire after seven days. The result carries no prize or Survival points.
 
+### Night Shift
+
+Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
+practice decisions affect how much time you get to fly through the gates.
+If you have a [verified passport](https://perpimons.com/terms#shift-passport), open
+**Flight archive → View Solana receipt**. The archive shows which turn your pet
+will sit out on future practice shifts. A passport gives no trading permission.
+
+You can play as a guest without signing anything. A passport permanently links
+[both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
+The [supervised Phoenix trial](https://perpimons.com/terms#shift-trial) uses real funds
+and requires a separate invitation and approval.
+
 ### Player guides
 
 - [District Duels](https://perpimons.com/#battle-board) · [Compare practice and funded matches](https://perpimons.com/rewards#battles)
