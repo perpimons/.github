@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### Keep your guest pet across tabs
+
+If another tab saves your guest pet while the egg hatches in the
+[Night Hatchery](https://perpimons.com/game), the first tab opens that pet’s
+room without asking you to name it again.
+
 ### [Release 45](profile/desk-2026-12-28-r45.json) · Field equipment and armor
 
 [Salvage Dive](https://perpimons.com/game#salvage-dive) has a new compass, turbine
