@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 34](profile/desk-2026-12-28-r34.json) · Night Shift
+
+[Send a pilot](https://perpimons.com/game#night-shift) to simulate ten candles
+on a spot or perpetuals market. You can also use Sample SOL or a saved
+Battle Board round. Choose a strategy or let your pet adapt as the round unfolds.
+
+Visitors discover a guide or a rival, trade the same ten turns and fly the
+resulting route in one of five worlds. A missed gate changes where the pilot
+focuses. A first eligible crossing passes a trading pause to your next shift.
+See the **Flight archive** for a replay and postcard. Night Shift is practice.
+It places no real orders and writes no mainnet records.
+
 ### [Release 33](profile/desk-2026-12-28-r33.json) · Painted worlds
 
 Use the arrows on the title screen to preview five Skyways worlds and Lantern
