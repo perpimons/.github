@@ -116,9 +116,10 @@ also apply.
 [Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 93 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r30.json).
-Release 30 added **Signal Rescue** and **Care Goals**. Guest orders pause if the practice desk cannot save.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 97 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r31.json).
+Release 31 opens **Lantern Deep**. Dive beneath Harbor Exchange with friends, light the lanterns and follow the sky orca.
+[Release 30](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r30.json) added **Signal Rescue** and **Care Goals**. Guest orders pause if the practice desk cannot save.
 [Release 29](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r29.json) connects the game to the immutable [equal-stakes program](https://perpimons.com/rewards#battles).
 [Release 28](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r28.json) fixed a missing wildlife image in the field guide and the harbor.
 [Release 27](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r27.json) added wildlife photography to **Skyways**. Fill your field guide alone or with friends and bring a companion home.
