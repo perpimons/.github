@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 42](profile/desk-2026-12-28-r42.json) · Night Shift passports
+
+A certified Solana passport makes your pet sit out the matching turn in practice.
+Check the receipt in Night Shift and compare its decision with the route you flew.
+Guest flights stay simulated. The separate Phoenix trial requires an invitation,
+an eligible wallet and a signed grant.
+
+
 ### [Release 41](profile/desk-2026-12-28-r41.json) · World Bosses dodge tip
 
 Open **Menu → World Bosses** in [the game](https://perpimons.com/game). After a loss,

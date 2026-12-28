@@ -119,8 +119,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r41.json).
-Release 41 corrects the **World Bosses** retry tip. A profitable sample SOL trade can add
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json).
+Release 42 lets a pilot carry a verified Night Shift pause into practice. Live Phoenix trials require a separate invitation and wallet approval.
+[Release 41](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r41.json) corrects the **World Bosses** retry tip. A profitable sample SOL trade can add
 one point of damage when you dodge on the same pulse.
 [Release 40](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r40.json) introduced new guardian artwork and clearer instructions for Moonwake.
 Watch the guardian’s core for the attack and the trade readout for bonus damage.
