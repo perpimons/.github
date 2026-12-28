@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 56](profile/desk-2026-12-28-r56.json) · Free Roam Frontier
+
+Open **Free Roam → Frontier** and take a skiff or yacht from Copper Pier.
+On a crewed yacht, the pilot picks the practice market. A sample fill changes
+your own position while the crew follows the same instrument.
+
+Dock at Vesper Steps. In the Chime Vault, ring the Tide and Ember bells
+and touch the vault seal. Gear is optional. Take the South Gate in Lumen
+Hollow to reach the Scorched Lands. Frontier saves city progress separately.
+
+The Frontier files in this snapshot first went live with Release 57.
+
 ### [Release 55](profile/desk-2026-12-28-r55.json) · Practice and profile guides
 
 After a [practice fill](https://perpimons.com/hatch#terminal), open **Positions**

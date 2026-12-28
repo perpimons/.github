@@ -48,6 +48,16 @@ records in this browser. They leave your Terminal balance and points unchanged.
   loses $10. Both trips finish at $140 with the short. Clear four gates to
   deliver the crate or all five for a route stamp.
 
+### Frontier
+
+After hatching, open **Free Roam → Frontier** and head to Copper Pier. Board a skiff
+or join a yacht. The pilot chooses the sample market. Place a practice order
+on deck and watch your own position change when it fills.
+
+Sail to Vesper Steps. Inside the Chime Vault, ring the Tide bell to the west
+and the Ember bell to the east. Touch the seal to reach Lumen Hollow, then
+go through the South Gate to the Scorched Lands. Buying gear is optional.
+
 ### Player worlds
 
 Open [Free Roam → Worlds](https://perpimons.com/game#worlds) and choose **Create world**.
@@ -183,8 +193,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r55.json).
-Release 55 clarifies how to [bring a guest pet to your profile](https://perpimons.com/hatch#profile),
+Compare it with the [Frontier snapshot](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r56.json).
+The Frontier files in this snapshot first went live with Release 57.
+
+[Release 55](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r55.json) clarifies how to [bring a guest pet to your profile](https://perpimons.com/hatch#profile),
 check a practice position and [unlock the Aurora visor](https://perpimons.com/token#utility).
 
 [Release 54](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r54.json) added signed Solana editions to [Player worlds](#player-worlds).
