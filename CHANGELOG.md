@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 33](profile/desk-2026-12-28-r33.json) · Painted worlds
+
+Use the arrows on the title screen to preview five Skyways worlds and Lantern
+Deep. Choose **Epoch worlds** in the room menu to change the view from the
+hatchery, studio and terrace. Switch between day and night or visit that harbor
+in Free Roam.
+
+Skyways landmarks and pearl clues now follow the new artwork. Existing discoveries,
+seals and trails carry over. The same landscapes appear in Signal Rescue, District
+Duels, the Trait marketplace and saved battle cards and portraits.
+
 ### [Release 32](profile/desk-2026-12-28-r32.json) · Postcards from Free Roam
 
 Save a painted view of any Skyways world from your journal. Your pet flies through
