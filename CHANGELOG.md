@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### Storm Courier route guide
+
+The [practice guide](profile/README.md#solo-missions) now compares a delivery to
+Cloud Observatory with one to Aurora Relay. Try the same short on both routes
+and check the value of your cargo at the last gate.
+
 ### [Release 43](profile/desk-2026-12-28-r43.json) · Salvage Dive and Storm Courier
 
 In [Salvage Dive](https://perpimons.com/game#salvage-dive), the price you pay for

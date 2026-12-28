@@ -24,6 +24,20 @@ Practice orders carry no fees, earn no tokens and never reach the exchange.
 
 Guest progress stays in this browser. You can sign in with a Solana wallet to save across devices.
 
+### Solo missions
+
+Hatch a pet and open the room menu. Both missions use sample prices and save
+records in this browser. They leave your Terminal balance and points unchanged.
+
+- In [Salvage Dive](https://perpimons.com/game#salvage-dive), a $142 fill leaves
+  $2 of your $144 budget. Use those two lifts to recover two parts. A lower
+  limit can leave your order unfilled.
+- In [Storm Courier](https://perpimons.com/game#storm-courier), choose **Short 1 SOL**
+  and fly to Cloud Observatory. The cargo falls from $140 to $130 and the short
+  gains $10. On the way to Aurora Relay the cargo rises to $150 and the short
+  loses $10. Both trips finish at $140 with the short. Clear four gates to
+  deliver the crate or all five for a route stamp.
+
 ### Battle Board
 
 Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
