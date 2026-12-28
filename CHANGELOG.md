@@ -7,6 +7,20 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 37](profile/desk-2026-12-28-r37.json) · Moonwake, guardians and new pet forms
+
+Hatch a guest pet and open the [room menu](https://perpimons.com/game). In **Expeditions**,
+collect three sparks, power two prisms and guide the sky orca home. Fly alone or share the
+route with other pilots in your harbor.
+
+In **World Bosses**, face Ashwing alone or with a crew. Bring another pilot for Moonveil.
+Dodge the same pulse together to land the final hit. Earn both seals to unlock the Sunflare trail.
+
+Open **Pet Evolution** to preview or equip four new forms. Daily care unlocks Vanguard,
+ten lifetime practice points unlock Starheart, and helping complete an expedition or win a
+guardian fight unlocks Tidewing or Ember Drake. You can always return to your original form.
+These changes are cosmetic. Practice activities earn no tokens.
+
 ### [Release 36](profile/desk-2026-12-28-r36.json) · Finding your way around the Night Hatchery
 
 Start at [District Duels](https://perpimons.com/#battle-board) on the home page.
