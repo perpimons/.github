@@ -132,8 +132,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json).
-Release 42 lets a pilot carry a verified Night Shift pause into practice. Live Phoenix trials require a separate invitation and wallet approval.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json).
+Release 43 adds two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
+or protect a shipment against falling prices in [Storm Courier](https://perpimons.com/game#storm-courier).
+[Release 42](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json) lets a pilot carry a verified Night Shift pause into practice. Live Phoenix trials require a separate invitation and wallet approval.
 [Release 41](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r41.json) corrects the **World Bosses** retry tip. A profitable sample SOL trade can add
 one point of damage when you dodge on the same pulse.
 [Release 40](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r40.json) introduced new guardian artwork and clearer instructions for Moonwake.
