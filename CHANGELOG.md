@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 57](profile/desk-2026-12-28-r57.json) · Night Shift
+
+In **Night Shift → Live · SOL**, eligible players can run separate Phoenix shifts
+at the same time. Each wallet can run one shift at a time, subject to capacity.
+Check the [Night Shift terms](https://perpimons.com/terms#shift-trial)
+before granting access and verify revocation after the shift.
+
 ### [Release 56](profile/desk-2026-12-28-r56.json) · Free Roam Frontier
 
 Open **Free Roam → Frontier** and take a skiff or yacht from Copper Pier.
