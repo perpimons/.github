@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 45](profile/desk-2026-12-28-r45.json) · Field equipment and armor
+
+[Salvage Dive](https://perpimons.com/game#salvage-dive) has a new compass, turbine
+and rescue beacon. [Storm Courier](https://perpimons.com/game#storm-courier) uses
+a sealed cargo pod with a lit lock and a flexible tow line. The ceramic and
+graphite equipment also appears in the Wardrobe, on Tidewing and Starheart,
+and in victory chests. Existing unlocks, scores and order rules carry over.
+
 ### [Release 44](profile/desk-2026-12-28-r44.json) · Night Shift wallet review
 
 Open [Night Shift](https://perpimons.com/game#night-shift) and check **Flight archive**
