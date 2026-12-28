@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 40](profile/desk-2026-12-28-r40.json) · Guardians of Free Roam
+
+Ashwing flies on twin furnace turbines in Cinder Hollow. Look for Moonveil’s curved
+ceramic fins over Starfall Reach. Watch each machine’s core for the red warning
+and dodge to reflect its attack. Bonus damage appears beside your practice result.
+Moonwake now explains how charging both crystal prisms opens the way to the lost orca.
+
 ### [Release 39](profile/desk-2026-12-28-r39.json) · Trade the route
 
 Choose Long, Short or Flat on sample SOL before **Expeditions** or **World Bosses**.
