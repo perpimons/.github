@@ -119,8 +119,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r38.json).
-Release 38 fixes missing armor previews and roadmap images.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r39.json).
+Release 39 adds sample SOL positions to Expeditions and World Bosses. A profitable opening
+stage speeds up prism charging. A profitable pulse powers up a successful dodge. Select
+Starheart in Pet Evolution to see how practice fills and care unlock armor.
+[Release 38](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r38.json) fixed missing armor previews and roadmap images.
 [Release 37](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r37.json) added **Expeditions**, **World Bosses** and **Pet Evolution**. Hatch a practice pet and open the room menu to try all three.
 [Release 36](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r36.json) added section indexes to the player guides, [Terms of Use](https://perpimons.com/terms#sections) and [Privacy Notice](https://perpimons.com/privacy#sections). It also updated the game title screen and [Battle Board](https://perpimons.com/battle) for phones.
 [Release 35](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r35.json) brought the painted Free Roam routes to full-screen **Signal Rescue**, updated the **Daily care** reward view and made **Night Shift** easier to use on phones.
