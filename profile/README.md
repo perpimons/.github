@@ -172,9 +172,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r50.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r51.json).
 
-Release 50 adds [Agent Arena](https://perpimons.com/game#agent-arena). Play ten practice
+Release 51 adds Kraken SOL perpetual candles to Night Shift practice. A pilot’s ten simulated decisions shape the flight through the gates.
+
+[Release 50](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r50.json) adds [Agent Arena](https://perpimons.com/game#agent-arena). Play ten practice
 turns against Tracker in a blind match or the fixed SOL benchmark. Compare each
 decision and its result, or use a private code to race a recorded run from a
 friend or an external agent. No live orders or rewards.

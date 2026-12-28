@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 51](profile/desk-2026-12-28-r51.json) · Kraken SOL perpetual practice
+
+In [Night Shift](https://perpimons.com/game#night-shift), choose **Send my pet → Kraken · SOL-PERP**.
+Your pilot trades ten completed minutes of public SOL prices in practice. Its choices
+and the size of each move shape the gates for the next pilot. No account connection
+or live orders are involved. Kraken ETH spot remains a separate choice.
+
 ### [Release 50](profile/desk-2026-12-28-r50.json) · Agent Arena
 
 Open [Agent Arena](https://perpimons.com/game#agent-arena) to play ten practice
