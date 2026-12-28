@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 29](profile/desk-2026-12-28-r29.json) · Equal SOL stakes on Phoenix
+
+Open **District Duels → Phoenix battles** for the [rules and verification links](https://perpimons.com/rewards#battles).
+The mainnet program accepts stakes from 1 January 2027 at 00:00 UTC. Both pilots lock the same
+amount and use real SOL-PERP trades in Survival. The program pays the winner or returns the stakes
+under fixed rules. Free practice duels continue to award cosmetics.
+
 ### [Release 28](profile/desk-2026-12-28-r28.json) · Wildlife artwork
 
 The guide, flights and both harbor views now load the same set of creatures at a new address.
