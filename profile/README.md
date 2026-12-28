@@ -26,9 +26,17 @@ Guest progress stays in this browser. You can sign in with a Solana wallet to sa
 
 ### Solo missions
 
-Hatch a pet and open the room menu. Both missions use sample prices and save
+Hatch a pet and open the room menu. The solo missions use sample prices and save
 records in this browser. They leave your Terminal balance and points unchanged.
 
+- [Frost Relay](https://perpimons.com/game#frost-relay) links your pet’s power to the
+  price of one simulated SOL. Set a stop at $136 on Icefall to sell before the
+  slide to $130. Use the six units left to restart two towers. Try the same
+  stop on Northlight and see what happens when the price recovers.
+- To make a crystal in [Prism Forge](https://perpimons.com/game#prism-forge), aim
+  three mirrors at the forge. Buying one SOL at each of the three Dusk Run
+  prices saves $12 compared with buying all three up front. That turns the first
+  mirror for you. Finish both price routes to collect the Dusk and Dawn Shards.
 - In [Salvage Dive](https://perpimons.com/game#salvage-dive), a $142 fill leaves
   $2 of your $144 budget. Use those two lifts to recover two parts. A lower
   limit can leave your order unfilled.
@@ -164,11 +172,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r48.json).
-Release 48 keeps pilot names readable at the edge of the screen in [Player worlds](#player-worlds).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r49.json).
+Release 49 adds two [solo missions](#solo-missions). Use a stop to keep the lights
+on in Frost Relay or compare your average entry price in Prism Forge.
+[Release 48](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r48.json) keeps pilot names readable at the edge of the screen in [Player worlds](#player-worlds).
 [Release 47](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r47.json) added shared editing, visits and practice beacons.
 [Release 46](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json) introduced Phoenix slot availability and cancellation of unsigned reviews.
-[Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in both [solo missions](#solo-missions), the
+[Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in Salvage Dive and Storm Courier, the
 Wardrobe, evolution armor and victory chests. Collected items keep their unlocks.
 [Release 44](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json) shows the inherited pause in the Phoenix permission review. A live shift requires a supervised opening and a wallet signature.
 [Release 43](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json) added two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
