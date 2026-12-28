@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 25](profile/desk-2026-12-28-r25.json) · Fly together in Skyways
+
+Find friends in all five newly painted worlds. Open the pilot count and choose **Follow**
+to fly together. Steer to break away. Choose **Ring run → Race together** to start a race
+for two to six pilots. Watch the standings as you fly and check your best time in the atlas.
+
 ### [Release 24](profile/desk-2026-12-28-r24.json) · Race the rings
 
 Choose **Free Roam → Skyways**, pick a world and start a **Ring run**. Each ring gives you
