@@ -56,6 +56,21 @@ Check current availability in the game. If the desk cannot manage your position,
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
 to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game token is required.
 
+### Phoenix battles
+
+From **1 January 2027, 00:00 UTC**, eligible pilots can open **District Duels → Phoenix battles**.
+The challenger locks 0.001 to 1 SOL and pays permanent receipt rent. The named opponent has
+15 minutes to match that stake. Both need funded Survival accounts without open positions.
+Each trades 0.02 SOL-PERP and records entry and exit during the same hour. The better net
+USDC result wins both stakes. A sole finisher wins at timeout. A tie or no finishers refunds
+both stakes. An expired invitation refunds the challenger. Anyone can submit settlement.
+
+A battle can cost your stake and trading collateral. The clock never closes a position for you.
+Check the [rules and source](https://perpimons.com/rewards#battles),
+[Solana program](https://explorer.solana.com/address/4QhVsG5UqGchD2xLDEu3cCVWPiDhpUt5hUjxX1Ht48G4) and
+[transaction that removed upgrade authority](https://explorer.solana.com/tx/Hkt6Wj4m8ev1ZwjDzepK7Y93KVe79VjBi8gNMj6iAxTSYfMzE9USWkPUNE2tNSCECF9DLFKkwdgmJBaj8jc3dsW).
+Free District Duels still use simulated positions and award cosmetics.
+
 ## Survival rewards
 
 [Streamflow](https://app.streamflow.finance/contract/solana/mainnet/H3Tp8kgkhYWzyY27qHA6JkESfAvvMbasxdp312KGsrYr) vests **151,373,168.314248 PERPI** for Survival players,
@@ -102,8 +117,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 87 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r28.json).
-Release 28 fixes a missing wildlife image in the field guide and the harbor.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r29.json).
+Release 29 connects the game to the immutable [equal-stakes program](https://perpimons.com/rewards#battles).
+[Release 28](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r28.json) fixed a missing wildlife image in the field guide and the harbor.
 [Release 27](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r27.json) added wildlife photography to **Skyways**. Fill your field guide alone or with friends and bring a companion home.
 [Release 26](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r26.json) gave all five Skyways paintings fresh filenames to avoid cached copies.
 [Release 25](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r25.json) opened all five **Skyways** worlds to shared flights. Follow a friend or race with two to six pilots.
@@ -114,7 +130,6 @@ Open **Passport** to track stamps, collect postcards and equip trails.
 [Release 21](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r21.json) added **Pet Postcards** and **Practice Recaps**. Both save images locally.
 [Release 20](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r20.json) uses live Phoenix BTC, ETH and SOL marks for **District Duels**. Positions are simulated.
 A stale feed pauses trading. If no fresh mark was recorded before the bell, the duel is void.
-The separate SOL prize mode is closed. Review the [Phoenix battle rules and program source](https://perpimons.com/rewards#battles).
 
 [Release 19](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r19.json) opened **District Duels** and the **Trait marketplace** for guest practice.
 [Release 18](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-27-r18.json) opened **Free Roam** and the [Trait Workbench](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md).
