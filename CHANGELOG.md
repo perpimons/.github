@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 50](profile/desk-2026-12-28-r50.json) · Agent Arena
+
+Open [Agent Arena](https://perpimons.com/game#agent-arena) to play ten practice
+trades against Tracker, a bot that follows the last price move. Try new prices in
+a blind match or use the same SOL benchmark as another pilot. Compare every turn
+and share a private replay code. The optional Arena adapter lets an external
+agent play as a separate practice guest. No wallet access or live orders.
+
 ### [Release 49](profile/desk-2026-12-28-r49.json) · Frost Relay and Prism Forge
 
 Fly out to three dark towers in [Frost Relay](https://perpimons.com/game#frost-relay).
