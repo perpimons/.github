@@ -38,6 +38,19 @@ records in this browser. They leave your Terminal balance and points unchanged.
   loses $10. Both trips finish at $140 with the short. Clear four gates to
   deliver the crate or all five for a route stamp.
 
+### Player worlds
+
+Open [Free Roam → Worlds](https://perpimons.com/game#worlds) and choose **Create world**.
+Place up to 24 pieces and choose **Set beacon** on your landmark.
+Save a draft or invite up to three friends through **Crew → Invite a friend**.
+Each invitation works once and expires in an hour. Only the host can publish.
+The [privacy guide](https://perpimons.com/privacy#player-worlds) explains what visitors see.
+
+Up to twelve pilots can fly together. Choose **Fly to beacon** and take a
+practice **Long** or **Short** on 1 SOL at $140. A correct call lights your
+beacon for this visit. You can retry a miss. The challenge leaves your
+Terminal balance and points unchanged.
+
 ### Battle Board
 
 Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
@@ -151,8 +164,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json).
-Release 46 shows Phoenix slot availability and lets you cancel an unsigned review.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r47.json).
+Release 47 adds shared editing, visits and practice beacons in [Player worlds](#player-worlds).
+[Release 46](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r46.json) introduced Phoenix slot availability and cancellation of unsigned reviews.
 [Release 45](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r45.json) updates the field equipment in both [solo missions](#solo-missions), the
 Wardrobe, evolution armor and victory chests. Collected items keep their unlocks.
 [Release 44](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json) shows the inherited pause in the Phoenix permission review. A live shift requires a supervised opening and a wallet signature.
