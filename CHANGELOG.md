@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 35](profile/desk-2026-12-28-r35.json) · Free Roam on small screens
+
+Open **Menu → Signal Rescue** in [the game](https://perpimons.com/game) and pick a
+painted route. The three lanes fill the space between the controls, even in portrait.
+**Daily care** shows your next reward against the landscape. The harbor shows the
+same pet health after you give your pet oil and rest.
+
+[Night Shift](https://perpimons.com/game#night-shift) shows one pilot per row on phones.
+Open a pilot link while playing and it waits for the current activity to close.
+In the illustrated harbor, a pin covered by your pet moves to the side. In Lantern Deep,
+the Pearls button leaves the Reef Crown pearl clear on small landscape screens.
+
 ### [Release 34](profile/desk-2026-12-28-r34.json) · Night Shift
 
 [Send a pilot](https://perpimons.com/game#night-shift) to simulate ten candles
