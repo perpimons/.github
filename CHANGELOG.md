@@ -9,8 +9,10 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ### [Release 44](profile/desk-2026-12-28-r44.json) · Night Shift wallet review
 
-Signed-in pilots can check their Solana route in the archive. During supervised Phoenix windows,
-the wallet review shows which entry decision a pet will skip. Practice remains available to guests.
+Open [Night Shift](https://perpimons.com/game#night-shift) and check **Flight archive**
+for your verified passport. During supervised Phoenix windows, the wallet review
+shows any inherited pause. If approved, it skips the matching entry decision
+when reached. Practice remains available to guests.
 
 ### Storm Courier route guide
 

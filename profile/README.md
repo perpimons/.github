@@ -50,13 +50,17 @@ Invites expire after seven days. The result carries no prize or Survival points.
 Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
 practice decisions affect how much time you get to fly through the gates.
 If you have a [verified passport](https://perpimons.com/terms#shift-passport), open
-**Flight archive** and follow the Solana link. The archive shows which turn your pet
-will sit out on future practice shifts. A passport gives no trading permission.
+**Flight archive** and choose **View Solana route** or **View Solana receipt**.
+The archive shows which turn your pet will sit out on future practice shifts.
+A passport gives no trading permission.
 
 You can play as a guest without signing anything. A passport permanently links
 [both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
 The [supervised Phoenix trial](https://perpimons.com/terms#shift-trial) uses real funds
-and requires an available slot and separate wallet approval. If there is a pause in your review, it can only block an entry. Stop and revoke before leaving.
+and requires an available slot and separate wallet approval. If the review shows
+an inherited pause, you must approve it for that shift. It can block one entry
+if your pet reaches that decision. It cannot open a trade or delay an exit.
+Stop and revoke before leaving.
 
 ### Player guides
 
