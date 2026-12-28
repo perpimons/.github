@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 43](profile/desk-2026-12-28-r43.json) · Salvage Dive and Storm Courier
+
+In [Salvage Dive](https://perpimons.com/game#salvage-dive), the price you pay for
+one simulated SOL decides how much wreckage you can lift out of Lantern Deep.
+[Storm Courier](https://perpimons.com/game#storm-courier) lets you compare the same
+delivery with and without a short as the cargo changes value. Hatch a pet to try
+either mission. Your dive log and route stamps stay in this browser.
+
 ### Night Shift flight guide
 
 Open [Night Shift](https://perpimons.com/game#night-shift) and follow a guide through
