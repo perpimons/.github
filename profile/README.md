@@ -119,8 +119,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r37.json).
-Release 37 adds **Expeditions**, **World Bosses** and **Pet Evolution**. Hatch a practice pet and open the room menu to try all three.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r38.json).
+Release 38 fixes missing armor previews and roadmap images.
+[Release 37](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r37.json) added **Expeditions**, **World Bosses** and **Pet Evolution**. Hatch a practice pet and open the room menu to try all three.
 [Release 36](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r36.json) added section indexes to the player guides, [Terms of Use](https://perpimons.com/terms#sections) and [Privacy Notice](https://perpimons.com/privacy#sections). It also updated the game title screen and [Battle Board](https://perpimons.com/battle) for phones.
 [Release 35](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r35.json) brought the painted Free Roam routes to full-screen **Signal Rescue**, updated the **Daily care** reward view and made **Night Shift** easier to use on phones.
 [Release 34](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r34.json) added [Night Shift](https://perpimons.com/game#night-shift). Meet a guide or rival, trade ten simulated candles, then fly their route.
