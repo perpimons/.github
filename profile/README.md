@@ -225,8 +225,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r61.json).
-**Free Roam** opens Frontier directly. Choose **Menu → Classic city** for the original map.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r62.json).
+Frontier shows other pilots walking from their confirmed entry points.
+
+[Release 61](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r61.json) made Frontier the default for **Free Roam**. Choose **Menu → Classic city** for the original map.
 
 [Release 60](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r60.json) added practice lessons in [Living Memory](#living-memory).
 
