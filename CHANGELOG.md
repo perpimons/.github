@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### A field guide to battles
+
+Open [Battles](https://perpimons.com/rewards#battles) to compare free District
+Duels with equal-stake Phoenix battles. The guide walks through a funded match
+from invitation to settlement and shows how to verify the payout. All five
+player guides now use the Night Hatchery artwork and navigation.
+
 ### [Release 35](profile/desk-2026-12-28-r35.json) · Free Roam on small screens
 
 Open **Menu → Signal Rescue** in [the game](https://perpimons.com/game) and pick a
