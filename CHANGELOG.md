@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 44](profile/desk-2026-12-28-r44.json) · Night Shift wallet review
+
+Signed-in pilots can check their Solana route in the archive. During supervised Phoenix windows,
+the wallet review shows which entry decision a pet will skip. Practice remains available to guests.
+
 ### Storm Courier route guide
 
 The [practice guide](profile/README.md#solo-missions) now compares a delivery to

@@ -50,13 +50,13 @@ Invites expire after seven days. The result carries no prize or Survival points.
 Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
 practice decisions affect how much time you get to fly through the gates.
 If you have a [verified passport](https://perpimons.com/terms#shift-passport), open
-**Flight archive → View Solana receipt**. The archive shows which turn your pet
+**Flight archive** and follow the Solana link. The archive shows which turn your pet
 will sit out on future practice shifts. A passport gives no trading permission.
 
 You can play as a guest without signing anything. A passport permanently links
 [both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
 The [supervised Phoenix trial](https://perpimons.com/terms#shift-trial) uses real funds
-and requires a separate invitation and approval.
+and requires an available slot and separate wallet approval. If there is a pause in your review, it can only block an entry. Stop and revoke before leaving.
 
 ### Player guides
 
@@ -146,10 +146,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json).
-Release 43 adds two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r44.json).
+Release 44 shows the inherited pause in the Phoenix permission review. A live shift requires a supervised opening and a wallet signature.
+[Release 43](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r43.json) added two solo practice missions. Set a buy limit in [Salvage Dive](https://perpimons.com/game#salvage-dive)
 or protect a shipment against falling prices in [Storm Courier](https://perpimons.com/game#storm-courier).
-[Release 42](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json) lets a pilot carry a verified Night Shift pause into practice. Live Phoenix trials require a separate invitation and wallet approval.
+[Release 42](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r42.json) lets a pilot carry a verified Night Shift pause into practice. That release required an invitation and wallet approval for live Phoenix trials.
 [Release 41](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r41.json) corrects the **World Bosses** retry tip. A profitable sample SOL trade can add
 one point of damage when you dodge on the same pulse.
 [Release 40](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r40.json) introduced new guardian artwork and clearer instructions for Moonwake.
