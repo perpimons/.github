@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 58](profile/desk-2026-12-28-r58.json) · Live trading in Player worlds
+
+Choose **Fly to beacon** in a draft or a world you visit. A correct practice
+call lights the beacon for free. Eligible players can also open **Live desk**
+and approve a real Phoenix SOL-PERP order in MetaMask. A new entry or full close
+lights the beacon when the fill finalizes on Solana mainnet.
+
+Other pilots see the same glow either way. The saved landscape stays unchanged.
+Live trades cost fees and put collateral at risk. Leaving keeps positions open.
+
 ### [Release 57](profile/desk-2026-12-28-r57.json) · Night Shift
 
 In **Night Shift → Live · SOL**, eligible players can run separate Phoenix shifts
