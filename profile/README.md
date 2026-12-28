@@ -116,9 +116,10 @@ also apply.
 [Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 136 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r33.json).
-Release 33 takes the painted landscapes into the rooms, Phoenix City, Skyways and Lantern Deep. Browse all six destinations from the title screen.
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 141 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r34.json).
+Release 34 adds [Night Shift](https://perpimons.com/game#night-shift). Meet a guide or rival, trade ten simulated candles, then fly their route.
+[Release 33](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r33.json) took the painted landscapes into the rooms, Phoenix City, Skyways and Lantern Deep. Browse all six destinations from the title screen.
 [Release 32](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r32.json) brought 13 painted landscapes to **Free Roam** postcards, wildlife photos, pet portraits and practice recaps.
 [Release 31](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r31.json) opened **Lantern Deep**. Dive beneath Harbor Exchange with friends, light the lanterns and follow the sky orca.
 [Release 30](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r30.json) added **Signal Rescue** and **Care Goals**. Guest orders pause if the practice desk cannot save.
