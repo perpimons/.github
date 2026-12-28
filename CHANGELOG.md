@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 24](profile/desk-2026-12-28-r24.json) · Race the rings
+
+Choose **Free Roam → Skyways**, pick a world and start a **Ring run**. Each ring gives you
+a burst of speed. Check your best time in the atlas. Finish all five courses to earn a
+lantern kite. Open the **Journal** to fly your kite or save a postcard from your trip.
+
 ### [Release 23](profile/desk-2026-12-28-r23.json) · Fly the Skyways
 
 Open **Free Roam → Skyways** and choose one of five worlds. Take your pet to three beacons
