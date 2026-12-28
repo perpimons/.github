@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 53](profile/desk-2026-12-28-r53.json) · Pet’s pick
+
+Choose a Kraken perpetual in Night Shift or let your pilot compare SOL, LTC,
+ADA, XRP and AVAX. The pilot tests your approach on ten earlier candles and
+picks a market. The next ten candles shape your flight. Kraken trades in
+the game are simulated.
+
 ### [Release 52](profile/desk-2026-12-28-r52.json) · Sharper pilots and scenery
 
 Pilot visors now have rectangular eyes across all five forms. Watch the lights
