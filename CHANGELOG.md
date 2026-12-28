@@ -7,6 +7,19 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 39](profile/desk-2026-12-28-r39.json) · Trade the route
+
+Choose Long, Short or Flat on sample SOL before **Expeditions** or **World Bosses**.
+A profitable first stage charges prisms 25% faster. Dodge on a profitable pulse
+to reflect one extra damage. These replays do not place orders or award points.
+
+**Pet Evolution** links Starheart to the practice desk. The first filled practice order
+each UTC day earns eight points. Oil and rest add two. Ten lifetime points unlock Starheart.
+The Workbench shows progress on locked parts and Pet Postcards can mark a practice fill.
+Sample SOL moves now set the lanes in Signal Rescue.
+
+Pilots hold formation during the orca escort. Evolving keeps the selected armor in view.
+
 ### [Release 38](profile/desk-2026-12-28-r38.json) · Armor previews
 
 Fixed missing artwork on the roadmap and in Pet Evolution. Reload the game if
