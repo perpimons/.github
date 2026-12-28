@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### Keep Hatchling selected in Pet Evolution
+
+Choose **Hatchling** in **Menu → Pet Evolution** in [the game](https://perpimons.com/game).
+When you return, the original shell stays selected and marked **Equipped**,
+even if you’ve unlocked other armor.
+
 ### Keep your guest pet across tabs
 
 If another tab saves your guest pet while the egg hatches in the
