@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 66](profile/desk-2026-12-29-r66.json) · Room shop selection
+
+You can select a furnishing while your points refresh. The shop keeps your
+selection and updates what you can afford.
+
 ### [Release 65](profile/desk-2026-12-29-r65.json) · One balance for your room and Frontier
 
 Your unspent room and Frontier points add up one for one when you sync.
