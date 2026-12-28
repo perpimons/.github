@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 60](profile/desk-2026-12-28-r60.json) · Living Memory
+
+Teach your pet when to sit out a practice trade. In [Living Memory](https://perpimons.com/game#living-memory),
+choose **Sample SOL · Momentum**. Going Long on turn 2 loses $2.60 after fees.
+Preview a lesson that changes that turn to Flat, then compare your pet’s
+decisions on the same ten candles before saving.
+
+You can also train from a completed Agent Arena match and pass one saved
+lesson to another hatchling on the same profile. Lessons never place live orders.
+
 ### [Release 59](profile/desk-2026-12-28-r59.json) · Night Shift skills
 
 Open a qualifying Phoenix practice win in **Night Shift → Flight archive**.

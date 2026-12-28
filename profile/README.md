@@ -93,6 +93,23 @@ opponent. Choose long, short or flat. Each active turn has a simulated $0.20 cos
 pace or set a 60-second clock against Pilot Brass, then share an invite to compare moves with a friend.
 Invites expire after seven days. The result carries no prize or Survival points.
 
+### Living Memory
+
+After a practice match in [Agent Arena](https://perpimons.com/game#agent-arena),
+choose **Teach your pet from this match**. You can also open
+[Living Memory](https://perpimons.com/game#living-memory) from the menu
+and try **Sample SOL · Momentum**.
+
+Pick a losing turn and choose **Preview lesson** to teach your pet to sit out
+when the same signal returns. Open **Compare all ten turns** to see how its
+moves and practice result change on the same candles. Choose **Save lesson**
+to keep the change. In **Living Memory → Night Shift**, choose **Send to Night Shift**
+and **Confirm practice shift**. Your pet’s practice trades shape the flight gates.
+Saved lessons never place live orders.
+
+Use **Inheritance → Reserve for another pet** to pass one lesson to another
+hatchling on this profile. Each pet can inherit once.
+
 ### Night Shift
 
 Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
@@ -207,8 +224,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r59.json).
-Open Flight archive to record a practice skill on Solana with the other pilot.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r60.json).
+Teach a pet to sit out a losing turn in Living Memory.
+
+[Release 59](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r59.json) added an optional Solana record for a practice skill.
+Open **Flight archive** to review a [Night Shift skill](https://perpimons.com/terms#shift-passport) with the other pilot.
 
 [Release 58](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r58.json) added live trading in [Player worlds](#player-worlds).
 A free practice win or a finalized live
