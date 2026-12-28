@@ -33,6 +33,8 @@ Invites expire after seven days. The result carries no prize or Survival points.
 
 ### Player guides
 
+- [District Duels](https://perpimons.com/#battle-board) · [Compare practice and funded matches](https://perpimons.com/rewards#battles)
+- [Leaderboard visibility](https://perpimons.com/boards#visibility) · [Trading terms](https://perpimons.com/terms#live-tab) · [Trading records](https://perpimons.com/privacy#transactions)
 - Battle Board · [Compare ten decisions](https://github.com/perpimons/.github/blob/main/BATTLE-REPLAY.md)
 - Studio and wardrobe · [Fit a wrap](https://github.com/perpimons/.github/blob/main/WRAP-STUDIO.md) · [Earn Aurora Rewind](https://github.com/perpimons/.github/blob/main/AURORA.md) · [Try Copper Comet](https://github.com/perpimons/.github/blob/main/COPPER-COMET.md) · [Save a portrait](https://github.com/perpimons/.github/blob/main/PORTRAITS.md)
 - Survival · [Read your clock](https://github.com/perpimons/.github/blob/main/SURVIVAL-CLOCK.md) · [Add reminders](https://github.com/perpimons/.github/blob/main/CALENDAR.md)
@@ -116,9 +118,10 @@ also apply.
 [Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 141 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r35.json).
-Release 35 brings the painted Free Roam routes to full-screen **Signal Rescue**, updates the **Daily care** reward view and makes **Night Shift** easier to use on phones.
+The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r36.json).
+Release 36 adds section indexes to the player guides, [Terms of Use](https://perpimons.com/terms#sections) and [Privacy Notice](https://perpimons.com/privacy#sections). It also updates the game title screen and [Battle Board](https://perpimons.com/battle) for phones.
+[Release 35](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r35.json) brought the painted Free Roam routes to full-screen **Signal Rescue**, updated the **Daily care** reward view and made **Night Shift** easier to use on phones.
 [Release 34](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r34.json) added [Night Shift](https://perpimons.com/game#night-shift). Meet a guide or rival, trade ten simulated candles, then fly their route.
 [Release 33](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r33.json) took the painted landscapes into the rooms, Phoenix City, Skyways and Lantern Deep. Browse all six destinations from the title screen.
 [Release 32](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r32.json) brought 13 painted landscapes to **Free Roam** postcards, wildlife photos, pet portraits and practice recaps.

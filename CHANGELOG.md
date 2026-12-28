@@ -7,6 +7,24 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 36](profile/desk-2026-12-28-r36.json) · Finding your way around the Night Hatchery
+
+Start at [District Duels](https://perpimons.com/#battle-board) on the home page.
+Section links now leave room for the navigation bar. The [Battle Board](https://perpimons.com/battle)
+has a menu on phones, and the [game title screen](https://perpimons.com/game)
+keeps the world selector, sound and trading guide within reach on smaller screens.
+
+The [pet guide](https://perpimons.com/hatch#care), [token guide](https://perpimons.com/token#utility),
+[rewards](https://perpimons.com/rewards#claims) and [stats](https://perpimons.com/stats#fees)
+have a new **On this page** index. Look for the hatchery, exchange and trading
+room in the illustrated headers. On the [leaderboard guide](https://perpimons.com/boards#visibility),
+jump straight to what other players can see.
+
+Use **Sections** in the [Terms of Use](https://perpimons.com/terms#sections) or
+[Privacy Notice](https://perpimons.com/privacy#sections) to jump to a topic.
+On phones, each [browser storage key](https://perpimons.com/privacy#device) sits
+above its description. A missing page now offers a way back to the hatchery.
+
 ### A field guide to battles
 
 Open [Battles](https://perpimons.com/rewards#battles) to compare free District
