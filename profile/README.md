@@ -117,8 +117,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 141 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r34.json).
-Release 34 adds [Night Shift](https://perpimons.com/game#night-shift). Meet a guide or rival, trade ten simulated candles, then fly their route.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r35.json).
+Release 35 brings the painted Free Roam routes to full-screen **Signal Rescue**, updates the **Daily care** reward view and makes **Night Shift** easier to use on phones.
+[Release 34](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r34.json) added [Night Shift](https://perpimons.com/game#night-shift). Meet a guide or rival, trade ten simulated candles, then fly their route.
 [Release 33](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r33.json) took the painted landscapes into the rooms, Phoenix City, Skyways and Lantern Deep. Browse all six destinations from the title screen.
 [Release 32](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r32.json) brought 13 painted landscapes to **Free Roam** postcards, wildlife photos, pet portraits and practice recaps.
 [Release 31](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r31.json) opened **Lantern Deep**. Dive beneath Harbor Exchange with friends, light the lanterns and follow the sky orca.
