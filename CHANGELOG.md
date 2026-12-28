@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 26](profile/desk-2026-12-28-r26.json) · Skyways artwork
+
+Each new painting has a fresh filename so the atlas, flights and postcards use the same
+artwork even when an older image is cached.
+
 ### [Release 25](profile/desk-2026-12-28-r25.json) · Fly together in Skyways
 
 Find friends in all five newly painted worlds. Open the pilot count and choose **Follow**
