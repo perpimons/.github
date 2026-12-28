@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 32](profile/desk-2026-12-28-r32.json) · Postcards from Free Roam
+
+Save a painted view of any Skyways world from your journal. Your pet flies through
+the scene, and the caption lists the places you found. Collect all three pearls in
+**Lantern Deep** for a view of the orca above the ruins.
+
+The 13 new landscapes also appear in wildlife photos, the courier collection,
+**Pet Postcards** and **Practice Recaps**. Pet names and local designs still need
+your permission each time you open Pet Postcards.
+
 ### [Release 31](profile/desk-2026-12-28-r31.json) · Lantern Deep
 
 Open **Free Roam → Skyways → Lantern Deep** to dive beneath Harbor Exchange.
