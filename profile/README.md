@@ -172,8 +172,14 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r49.json).
-Release 49 adds two [solo missions](#solo-missions). Use a stop to keep the lights
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r50.json).
+
+Release 50 adds [Agent Arena](https://perpimons.com/game#agent-arena). Play ten practice
+turns against Tracker in a blind match or the fixed SOL benchmark. Compare each
+decision and its result, or use a private code to race a recorded run from a
+friend or an external agent. No live orders or rewards.
+
+[Release 49](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r49.json) adds two [solo missions](#solo-missions). Use a stop to keep the lights
 on in Frost Relay or compare your average entry price in Prism Forge.
 [Release 48](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r48.json) keeps pilot names readable at the edge of the screen in [Player worlds](#player-worlds).
 [Release 47](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r47.json) added shared editing, visits and practice beacons.
