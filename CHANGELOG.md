@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 61](profile/desk-2026-12-28-r61.json) · Frontier
+
+**Free Roam** now opens Frontier directly. Sail from Copper Pier to Vesper Steps,
+ring both bells, touch the vault seal and cross the South Gate to enter the Scorched Lands.
+Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
+Each map keeps its own progress.
+
 ### [Release 60](profile/desk-2026-12-28-r60.json) · Living Memory
 
 Teach your pet when to sit out a practice trade. In [Living Memory](https://perpimons.com/game#living-memory),
