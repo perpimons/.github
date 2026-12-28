@@ -7,6 +7,15 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 30](profile/desk-2026-12-28-r30.json) · Signal Rescue and Care Goals
+
+Hatch a pet and choose **Menu → Signal Rescue**. Steer between three lanes and bring
+eight bots home. Each of the three routes keeps a separate best score on your device.
+
+Open **Daily care** to see how close you are to your next piece of gear. When care
+unlocks an item, try it on in the Wardrobe. Room controls now fit small phones held
+sideways. A failed guest save no longer shows a successful practice fill.
+
 ### [Release 29](profile/desk-2026-12-28-r29.json) · Equal SOL stakes on Phoenix
 
 Open **District Duels → Phoenix battles** for the [rules and verification links](https://perpimons.com/rewards#battles).

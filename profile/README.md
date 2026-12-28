@@ -116,9 +116,10 @@ also apply.
 [Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
-The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 87 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r29.json).
-Release 29 connects the game to the immutable [equal-stakes program](https://perpimons.com/rewards#battles).
+The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 93 browser files.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r30.json).
+Release 30 added **Signal Rescue** and **Care Goals**. Guest orders pause if the practice desk cannot save.
+[Release 29](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r29.json) connects the game to the immutable [equal-stakes program](https://perpimons.com/rewards#battles).
 [Release 28](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r28.json) fixed a missing wildlife image in the field guide and the harbor.
 [Release 27](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r27.json) added wildlife photography to **Skyways**. Fill your field guide alone or with friends and bring a companion home.
 [Release 26](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r26.json) gave all five Skyways paintings fresh filenames to avoid cached copies.
