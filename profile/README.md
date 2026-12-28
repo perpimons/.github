@@ -102,8 +102,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 87 browser files.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r27.json).
-Release 27 adds wildlife photography to **Skyways**. Fill your field guide alone or with friends and bring a companion home.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r28.json).
+Release 28 fixes a missing wildlife image in the field guide and the harbor.
+[Release 27](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r27.json) added wildlife photography to **Skyways**. Fill your field guide alone or with friends and bring a companion home.
 [Release 26](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r26.json) gave all five Skyways paintings fresh filenames to avoid cached copies.
 [Release 25](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r25.json) opened all five **Skyways** worlds to shared flights. Follow a friend or race with two to six pilots.
 [Release 24](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r24.json) added five **Ring runs**, saved best times, a lantern kite and downloadable Skyways postcards.

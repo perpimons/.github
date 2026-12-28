@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 28](profile/desk-2026-12-28-r28.json) · Wildlife artwork
+
+The guide, flights and both harbor views now load the same set of creatures at a new address.
+Reload the game if your field guide had empty portraits.
+
 ### [Release 27](profile/desk-2026-12-28-r27.json) · Wildlife in the Skyways
 
 Open **Free Roam → Skyways → Field guide** to track five species. Photograph one
