@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 28 December 2026
 
+### [Release 38](profile/desk-2026-12-28-r38.json) · Armor previews
+
+Fixed missing artwork on the roadmap and in Pet Evolution. Reload the game if
+a form is blank. Your saved forms and unlocks carry over.
+
 ### [Release 37](profile/desk-2026-12-28-r37.json) · Moonwake, guardians and new pet forms
 
 Hatch a guest pet and open the [room menu](https://perpimons.com/game). In **Expeditions**,
