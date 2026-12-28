@@ -4,7 +4,8 @@ Perpimons is a trading pet game on Solana. Hatch a practice pet in the Night Hat
 SOL-PERP on Phoenix with your own wallet.
 
 [**Play as a guest**](https://perpimons.com/game) ·
-[**Read the player guide**](https://perpimons.com/hatch#terminal)
+[**Read the player guide**](https://perpimons.com/hatch#terminal) ·
+[**What changed**](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
 
 **PERPI · Solana mint (CA)**
 
@@ -96,6 +97,9 @@ Canada or the United Kingdom. Sanctions and other [Phoenix restrictions](https:/
 also apply.
 
 ## Release records
+
+[Read the release notes](https://github.com/perpimons/.github/blob/main/CHANGELOG.md)
+or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists SHA-256 hashes for 80 browser files.
 Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r23.json).
