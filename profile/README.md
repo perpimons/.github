@@ -102,8 +102,12 @@ If you have a [verified passport](https://perpimons.com/terms#shift-passport), o
 The archive shows which turn your pet will sit out on future practice shifts.
 A passport gives no trading permission.
 
-You can play as a guest without signing anything. A passport permanently links
-[both pilots’ wallets and the route](https://perpimons.com/privacy#night-shift).
+You can play as a guest without signing anything. A practice skill is free.
+For an [optional Solana record](https://perpimons.com/terms#shift-passport),
+the route owner and winning pilot sign in and open the same qualifying crossing
+in **Flight archive**. Choose **Solana skill** and join within five minutes of each other.
+Both pilots review and sign. The winner pays rent and the network fee.
+The record permanently links [both wallets and the route](https://perpimons.com/privacy#night-shift).
 
 [Live Phoenix shifts](https://perpimons.com/terms#shift-trial) use real funds.
 Multiple wallets can run shifts at once, with one shift per wallet subject to capacity.
@@ -203,8 +207,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r58.json).
-A finalized live SOL-PERP fill can now light a beacon in Player worlds.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r59.json).
+Open Flight archive to record a practice skill on Solana with the other pilot.
+
+[Release 58](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r58.json) added live trading in [Player worlds](#player-worlds).
+A free practice win or a finalized live
+SOL-PERP fill can light a beacon for your visit.
 
 [Release 57](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-28-r57.json) added separate trading permissions for concurrent [Night Shift](https://perpimons.com/terms#shift-trial) players.
 
