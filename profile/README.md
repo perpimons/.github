@@ -82,6 +82,11 @@ to switch between first and third person. **Esc** frees the cursor. Press
 On a touchscreen, swipe to look and move with the left stick. Push the
 stick to the edge to sprint, or tap a path to walk there.
 
+Open **Controls** with the sliders icon to adjust horizontal and vertical
+speed, invert the vertical axis or turn off tap-to-walk. This device saves
+mouse and touch preferences separately. **Reset** restores the defaults
+for the input you’re editing.
+
 After hatching, open **Free Roam** and head to Copper Pier. Board a skiff
 or join a yacht. The pilot chooses the sample market. Place a practice order
 on deck and watch your own position change when it fills.
