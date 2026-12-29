@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Expand a world at Sky Ridge
+
+Choose **Land → Open Player worlds** in the [workshop](profile/README.md#perpi-workshop).
+Build a terrace scene or visit Mist Harbor, where five pilots can raise
+an island by winning practice calls at its beacon.
+
 ### See how position size changes a practice result
 
 In the [PERPI workshop](profile/README.md#perpi-workshop), open **Fill lab**
