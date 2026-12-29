@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 80](profile/desk-2026-12-29-r80.json) · Keep the health gauge clear
+
+On a phone held sideways, the epoch preview label now fits beside the room
+clock. You can read your pilot’s health while comparing views.
+
 ### [Release 79](profile/desk-2026-12-29-r79.json) · Refresh the daylight views
 
 The epoch picker and room windows now load the same daylight paintings,
