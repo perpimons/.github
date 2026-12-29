@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 99](profile/desk-2026-12-29-r99.json) · Open SOL-PERP in Free Roam
+
+In [Phoenix City](profile/README.md#frontier), press **T** or tap **SOL-PERP**.
+Use **Practice** to open or close a simulated SOL position without leaving
+the city. **Live · USDC** shares your manual Phoenix account and risks
+real funds.
+
 ### Try Beacon Crossing in Free Roam
 
 Open [Beacon Crossing](https://perpimons.com/game#beacon-crossing) and choose

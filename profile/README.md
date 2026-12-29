@@ -119,6 +119,15 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
+Press **T** or tap **SOL-PERP** in the city. Each new visit starts in
+**Practice**. With no Sample position open, choose **Long** or **Short**
+for 1 simulated SOL. **Close practice position** closes the same Sample
+position you see in Terminal. If you reopen the panel, check the selected
+mode before trading.
+
+**[Live · USDC](#trading-with-real-funds)** uses real funds. Closing the
+panel, switching to Practice or leaving Free Roam keeps live positions open.
+
 [Sky Arena](https://perpimons.com/game#sky-arena) is a first-person PvP arena
 above Phoenix City. You need a browser with WebGL enabled.
 After hatching, use **Sky Arena** in the room menu
@@ -465,7 +474,11 @@ The desk supports registration, deposit, long or short entry, full reduce-only e
 Check current availability in the game. If the desk cannot manage your position, use [Phoenix](https://www.phoenix.trade/trade).
 
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
-to Phoenix fees. Regular Terminal trades earn no Perpimons rewards. No game token is required.
+to Phoenix fees. Manual trades earn no PERPI. No game token is required.
+
+Terminal, Free Roam, Dead Drop and Player worlds beacons share one manual
+Phoenix account. Checking your position needs no signature. Each live
+transaction needs separate wallet approval. Your Survival account is separate.
 
 ### Phoenix battles
 
@@ -528,7 +541,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r98.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r99.json).
+
+Use the [Free Roam desk](#frontier) to check a position from Phoenix City.
+
+[Release 98](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r98.json)
 
 See a Survival pilot’s recorded position in [Live pet](#live-pet).
 
