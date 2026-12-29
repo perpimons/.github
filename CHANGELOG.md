@@ -13,6 +13,13 @@ In the Scorched Lands, your next move no longer waits for the server to confirm
 the last one. Other pilots move more smoothly between updates. If the connection
 drops, the game reconnects without sending the same shot twice.
 
+### Check the city gallery and films
+
+Run [the release checker](README.md#compare-releases) with `--live` to verify the
+Frontier atlas, street views, films and link preview. It now checks the same
+versions the site requests, so an older cached copy at an unversioned address
+won’t cause a false mismatch.
+
 ### [Release 71](profile/desk-2026-12-29-r71.json) · Pilot equipment and the Frontier atlas
 
 Choose a landscape from the three thumbnails on the [home page](https://perpimons.com/).
