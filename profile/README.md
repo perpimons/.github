@@ -225,8 +225,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r71.json).
-Release 71 adds a five-stop city atlas, new pilot gear and four woven rugs.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r72.json).
+In the Scorched Lands, other pilots move more smoothly when your connection is slow.
+
+[Release 71](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r71.json)
+
+This update added a five-stop city atlas, new pilot gear and four woven rugs.
 See how a practice fill, oil and rest unlock Fault Surveyor in the [trailer](https://perpimons.com/).
 
 [Release 70](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r70.json)
