@@ -246,7 +246,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r74.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r75.json).
+On the [homepage](https://perpimons.com/#hatchery), section numbers now sit closer to their headings.
+
+[Release 74](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r74.json)
+
 Make a practice call in [Aurora Rally](#aurora-rally) to unlock Signal Runner.
 
 [Release 73](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r73.json)

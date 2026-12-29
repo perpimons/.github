@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 75](profile/desk-2026-12-29-r75.json) · Homepage spacing
+
+Each [homepage](https://perpimons.com/#hatchery) section now has even spacing
+above and below its content. The numbers sit closer to their headings, and
+the Night Hatchery text lines up with the illustration on wider screens.
+
 ### [Release 74](profile/desk-2026-12-29-r74.json) · Aurora Rally
 
 Open [Community events](https://perpimons.com/game#aurora-rally) to check the
