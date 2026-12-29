@@ -48,6 +48,13 @@ If another tab changes the receipt, the wallet locks. Reopen it in the original
 browser on the same network and choose **Refresh** to check the payment before
 considering another attempt.
 
+### World milestones and portal records
+
+Restore a [published world](https://perpimons.com/game#worlds) or connect
+two restored worlds. The game can now sponsor a Solana record of that milestone.
+You can keep flying while the record is pending. Disconnecting a portal stops
+travel but leaves its public record intact.
+
 ### [Release 76a](profile/desk-2026-12-29-r76a.json) · Restore a world together
 
 In [Player worlds](https://perpimons.com/game#worlds), add a piece and choose
