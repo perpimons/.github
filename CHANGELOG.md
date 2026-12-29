@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 102](profile/desk-2026-12-29-r102.json) · Verify the room artwork alongside the workshop
+
+The room script and title landscape share the same artwork version again.
+The [release checker](README.md#compare-releases) can compare the game,
+workshop and gallery files in a single run.
+
 ### Prepare a field kit after a practice fill
 
 After a practice fill, choose **Field kit → Arm for next trip** in the
