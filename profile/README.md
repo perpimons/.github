@@ -411,10 +411,10 @@ practice Long or Short charges your exit for free. A practice profit at
 the finish powers your chosen equipment. The hunter gets one chance to
 pick a runner and counter their equipment.
 
-**Optional live charge.** Before joining, eligible players can open
-**Live · SOL-PERP** in Dead Drop. A verified full entry or full close
-through that desk can provide one exit charge for 24 hours. Select it
-before creating or joining a chase as a runner. A finished chase uses it
+**Optional live charge.** A verified full entry or full close before
+matchmaking on any [manual desk](#trading-with-real-funds) can provide
+one exit charge for 24 hours. Check its expiry in **Verified SOL-PERP fills**.
+Select it before creating or joining a chase as a runner. A finished chase uses it
 even if you lose or carry the decoy. A void releases an unexpired charge.
 It cannot stack with a practice charge or power your equipment.
 
