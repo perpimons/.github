@@ -125,6 +125,9 @@ for 1 simulated SOL. **Close practice position** closes the same Sample
 position you see in Terminal. If you reopen the panel, check the selected
 mode before trading.
 
+Look for **Practice · Filled** or **Live · Finalized** when you return
+to the city. These messages also appear without 3D effects.
+
 **[Live · USDC](#trading-with-real-funds)** uses real funds. Closing the
 panel, switching to Practice or leaving Free Roam keeps live positions open.
 
