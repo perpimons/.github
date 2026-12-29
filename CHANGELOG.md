@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Tune the camera in Phoenix City
+
+Open **Controls** in Free Roam to change how quickly the camera turns
+sideways or tilts up and down. You can invert vertical movement and
+turn off tap-to-walk without changing how the mouse works.
+
 ### [Release 80a](profile/desk-2026-12-29-r80a.json) · Look around while running through Phoenix City
 
 In Free Roam, click the scenery once to turn the camera with the mouse.
