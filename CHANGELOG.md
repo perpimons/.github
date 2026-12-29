@@ -7,6 +7,19 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 87](profile/desk-2026-12-29-r87.json) · New island landings and workshop interiors
+
+Look for the salvage crane at Compass Wreck, follow the pumps into
+Glasswater Reef, or navigate by the lens at Solstice Beacon and the
+crescent at Moonwake Shoal. Back in [Frontier](https://perpimons.com/game),
+visit the workshops, step beneath the lanterns on the promenade or
+sound the bells in the rebuilt Chime Vault. The Hall of Icons and
+Prism Casino have new interiors too.
+
+In Classic City, climb the stepped streets in all seven epochs.
+The map follows the open paths around buildings. The illustrated view
+keeps another painting ready if the first one fails to load.
+
 ### When the Solar Regent Heart appears
 
 The [Frontier guide](profile/README.md#frontier) now follows the phase

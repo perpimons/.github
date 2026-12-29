@@ -325,7 +325,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r86.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r87.json).
+Open the Atlas in [Frontier](#frontier) to find the landmark for your epoch.
+Look for Coil outside Bell & Balance on the west side of Harbor Exchange.
+
+[Release 86](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r86.json)
+
 In the [Scorched Lands](https://perpimons.com/game), bring two weapons to the
 Temple of Noon. Scroll, press **V** or tap the reserve weapon to switch.
 Each magazine keeps the rounds you left in it.
