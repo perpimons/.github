@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 100c](profile/desk-2026-12-29-r100c.json) · Keep the flight destination through hatching
+
+Open the [3D flight link](https://perpimons.com/game#night-shift/3d)
+as a guest. Hatch and name your pet to meet Eleven in Free Roam without
+having to find the route again.
+
 ### [Release 100b](profile/desk-2026-12-29-r100b.json) · Find the Dead Drop counter
 
 In the 3D city, press **T** and choose **Find the Dead Drop desk**.

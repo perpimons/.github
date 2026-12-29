@@ -368,6 +368,9 @@ A new cup starts every three minutes.
 
 ### Night Shift
 
+New guest? Open the [3D flight](https://perpimons.com/game#night-shift/3d),
+hatch your pet and give it a name. The game takes you straight to Eleven.
+
 In Phoenix City, choose **Night Shift → Practice with Eleven**, or press
 **T** and choose **Night Shift · Practice flight**. Pick Long, Short or
 Flat for ten historical one-minute Phoenix SOL-PERP candles. If you break
@@ -572,7 +575,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100b.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100c.json).
+
+[Hatch and meet Eleven](https://perpimons.com/game#night-shift/3d) in Free Roam.
+
+[Release 100b](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100b.json)
 
 Use the [Dead Drop counter](#dead-drop) at Harbor Exchange.
 
