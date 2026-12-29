@@ -56,6 +56,10 @@ For a separate simulation, select **Try a practice run**, then **Long 1 SOL** or
 **Settle next day** and **Cross the bridge**. You can also walk with
 WASD or the arrow keys. Switching views clears the simulation.
 
+When scoring starts on 1 January 2027 UTC, choose **View Survival progress**
+to see a public pet’s position and its estimated time toward four qualifying
+hours. The estimate alone grants no armor or access.
+
 From 2 January 2027 UTC, choose **Check bridge access**. If no completed
 day has a positive Survival total, the preview stays open. This check
 sends public account queries and your IP address to PublicNode without
