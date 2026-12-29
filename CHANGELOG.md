@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 100b](profile/desk-2026-12-29-r100b.json) · Find the Dead Drop counter
+
+In the 3D city, press **T** and choose **Find the Dead Drop desk**.
+At Harbor Exchange, tap a practice key to trade simulated SOL.
+Close the panel near the counter and the [entry prompt](profile/README.md#dead-drop) returns.
+
 ### [Release 100a](profile/desk-2026-12-29-r100a.json) · Fly with Eleven over Phoenix City
 
 Choose **Night Shift → Practice with Eleven** in [Free Roam](profile/README.md#night-shift).
