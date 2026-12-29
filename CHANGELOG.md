@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### See how position size changes a practice result
+
+In the [PERPI workshop](profile/README.md#perpi-workshop), open **Fill lab**
+and change **Price move**. Compare Long, Short and Flat at half and full
+size without sending an order or spending more practice funds.
+
 ### [Release 101](profile/desk-2026-12-29-r101.json) · Open the PERPI workshop in Free Roam
 
 Your first practice fill each UTC day earns the 8 Points for Fill lab.

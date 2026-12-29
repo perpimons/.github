@@ -189,7 +189,14 @@ to check your public Solana balance. Shopping requires at least 1,000 PERPI.
 **Spend Points.** The room and Frontier share one balance. Use your first
 practice fill of the UTC day to earn the 8 Points for **Fill lab**. Replay
 the fill at half and full size to see how a price move changes your result.
-This comparison places no orders. A **Builder plot** costs 120 Points and
+Use **Price move** to compare Long, Flat and Short without fees or funding.
+This comparison places no orders.
+
+Pilot (1,000 PERPI), Ranger (10,000) and Vanguard (100,000) can review
+10, 30 and 60 recent practice fills respectively. Each tier also saves
+20%, 30% or 40% on Points gear at Vesper Steps.
+
+A **Builder plot** costs 120 Points and
 adds one slot to your three free [Player worlds](#player-worlds). Land at
 Vesper Steps to buy discounted gear. Points cannot be exchanged for PERPI.
 
