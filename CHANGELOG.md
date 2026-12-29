@@ -52,6 +52,12 @@ Each room has its own day and night lighting. Change the epoch to see another
 landscape through the windows and the open gate. On small screens the wardrobe,
 drafting table and boarding pad stay clear of the controls.
 
+### [Release 75a](profile/desk-2026-12-29-r75a.json) · Private wallet transfers
+
+Where enabled, signed-in players can open **Player profile → Private wallet**
+to send SOL or supported tokens. Devnet uses test assets. Mainnet uses real
+funds. Read [what stays public](https://perpimons.com/terms#rings) before signing.
+
 ### [Release 75](profile/desk-2026-12-29-r75.json) · Homepage spacing
 
 Each [homepage](https://perpimons.com/#hatchery) section now has even spacing
