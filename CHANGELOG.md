@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 100](profile/desk-2026-12-29-r100.json) · Clear an outdated Dead Drop exit hint
+
+Closing **Free Roam → SOL-PERP** now clears the **Dead Drop · Exit ready**
+shortcut. Checking fills on another desk no longer changes that shortcut.
+Reopen **Verified SOL-PERP fills** to check your [runner charge](profile/README.md#dead-drop).
+
 ### Read a fill confirmation without 3D effects
 
 In [Free Roam](profile/README.md#frontier), open **SOL-PERP → Practice**

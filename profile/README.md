@@ -421,6 +421,10 @@ Select it before creating or joining a chase as a runner. A finished chase uses 
 even if you lose or carry the decoy. A void releases an unexpired charge.
 It cannot stack with a practice charge or power your equipment.
 
+Closing the Free Roam desk clears its **Dead Drop · Exit ready** hint.
+This does not use up your charge. Reopen **Verified SOL-PERP fills**
+to see whether the charge is still available.
+
 Live orders are public, require separate wallet approval and risk real
 USDC. A chase never closes your position. Manage it in **Terminal → Live**.
 Read the [Dead Drop rules](https://perpimons.com/terms#dead-drop).
@@ -550,7 +554,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r99.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100.json).
+
+Check a [Dead Drop](#dead-drop) charge again after closing the Free Roam desk.
+
+[Release 99](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r99.json)
 
 Use the [Free Roam desk](#frontier) to check a position from Phoenix City.
 
