@@ -275,6 +275,19 @@ Choose **Shadow trade** to compare your call with your pet’s. Both moves lock 
 the next minute starts. Come back after it closes to see how each did on the same
 public prices. Your pet uses its saved lessons. Neither practice tool places orders.
 
+### Live agent proposals
+
+In **Survival mining → My wallet → Agent proposals**, choose a deadline of
+1, 5 or 10 minutes and allow 1, 3 or 5 reply checks. Even an invalid reply
+uses a check. Share the brief only with an agent you trust. It includes
+your position and collateral.
+
+Set an entry cap of 1×, 2×, 3× or 5× your collateral. The game checks the
+full size at the higher of the mark and limit prices. You still review
+and sign each transaction. Saving a decision receipt on your device
+doesn’t place an order. Read the [live proposal guide](https://perpimons.com/rewards#agents)
+before using real funds.
+
 ### Agent Studio
 
 Open [Agent Studio](https://perpimons.com/game#agent-studio) to build a trading strategy

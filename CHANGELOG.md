@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Set limits for live agent proposals
+
+In **Survival mining → My wallet → Agent proposals**, set an expiry,
+a limit on reply checks and an entry cap. You can save the decision
+on your device. Each transaction still needs your approval.
+[Review the live controls](https://perpimons.com/rewards#agents).
+
 ### [Release 94](profile/desk-2026-12-29-r94.json) · Daily Liquidator
 
 Yesterday’s SOL chart sets the attacks in [Daily Liquidator](https://perpimons.com/game#daily-liquidator).
