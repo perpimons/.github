@@ -45,6 +45,11 @@ Receiving by username requires registration and [address lookup](https://perpimo
 on that network. Lookup starts off. If you enable it, signed-in players who
 know your username can find your address. Changing your name turns lookup off.
 
+A payment review lasts 45 seconds. If it expires, cancel and review again.
+If a transfer is pending, keep the site data in the original browser. Open the
+same wallet and network and choose **Refresh** to check the receipt before
+trying again. Signing requires a browser with Web Locks and writable site storage.
+
 ### Solo missions
 
 Hatch a pet and open the room menu. The solo missions use sample prices and save
@@ -300,6 +305,10 @@ Follow a friend through [Free Roam](https://perpimons.com/game) to see their tur
 
 Open the epoch picker in the [hatchery](https://perpimons.com/game) to compare
 all seven landscapes by day and night. Select a painting to see it full size.
+
+[Release 76b](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76b.json)
+
+Check the original [payment receipt](#private-wallet) if a transfer is interrupted.
 
 [Release 76a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76a.json)
 
