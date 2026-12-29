@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 83](profile/desk-2026-12-29-r83.json) · Sail with a friend
+
+Meet at a dock in [Free Roam](https://perpimons.com/game). Press **F** or tap
+**Board** to join a friend. If several boats are waiting, pick one. A skiff
+holds two pilots and a yacht holds five, counting the pilot at the helm.
+You can hand over the helm, go ashore and reboard. Boats on autopilot leave
+more room for each other on the same route.
+
+In the Scorched Lands, a late reply no longer restarts a dash. Short taps,
+held fire and power cell swaps follow the weapon’s timing.
+
 ### [Release 82](profile/desk-2026-12-29-r82.json) · Refresh cached artwork and repair the landing pad
 
 The epoch views, Frontier guide and films now load under a fresh version.

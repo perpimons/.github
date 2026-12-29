@@ -306,7 +306,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r82.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r83.json).
+At a [Free Roam](https://perpimons.com/game) dock, press **F** or tap **Board**
+to join a crew. Pass the helm to a friend or take it back when they hand it over.
+
+[Release 82](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r82.json)
+
 Open the epoch picker to compare the day and night paintings, then
 visit Harbor Exchange in Classic to see the repaired landing pad.
 
