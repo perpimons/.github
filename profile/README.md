@@ -452,6 +452,15 @@ A review reserves capacity for up to 55 seconds. Cancel to release it, or approv
 a separate trading signer for that shift. Its permission lasts until you revoke it.
 If the review shows an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
+
+For an optional strategy, choose **Live · SOL → Learn from live trades**.
+Review the last eight completed learning trades for this wallet. A trade
+counts only after entry and exit are finalized, the position is flat and
+control has returned to you. Results after trading fees adjust how the
+pet ranks momentum, reversal and breakout. It can wait instead of trading.
+Practice shifts never count. Choosing another strategy skips this history.
+
+Each live shift needs fresh approval. Learning cannot extend a grant.
 In **Night Shift → Live · SOL**, **Stop & request exit** asks for an exit.
 Check Phoenix for open orders and positions. Confirm the account is flat and
 sign separately to revoke access. Closing the game does neither.
@@ -637,7 +646,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r103.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r104.json).
+
+Review completed learning trades in [Night Shift](#night-shift).
+
+[Release 103](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r103.json)
 
 Practice BTC and ETH in [Open Gates](#frontier).
 
