@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Carry one exit charge into Dead Drop
+
+A verified entry or full close from any of the four manual desks can now
+charge your [Dead Drop](profile/README.md#dead-drop) exit. Select the charge
+before creating or joining a chase. Your first practice trade during the
+chase still gives you the same charge for free.
+
 ### Check verified fills and replay the pilot effect
 
 Open **Verified SOL-PERP fills** on the [manual desk](profile/README.md#trading-with-real-funds).
