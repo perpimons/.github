@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Check verified fills and replay the pilot effect
+
+Open **Verified SOL-PERP fills** on the [manual desk](profile/README.md#trading-with-real-funds).
+In Free Roam’s 3D city, choose **Replay** to see how your pilot reacted
+to a fill. Replay places no order.
+
 ### [Release 99](profile/desk-2026-12-29-r99.json) · Open SOL-PERP in Free Roam
 
 In [Phoenix City](profile/README.md#frontier), press **T** or tap **SOL-PERP**.

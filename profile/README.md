@@ -480,6 +480,12 @@ Terminal, Free Roam, Dead Drop and Player worlds beacons share one manual
 Phoenix account. Checking your position needs no signature. Each live
 transaction needs separate wallet approval. Your Survival account is separate.
 
+Open **Verified SOL-PERP fills** to see up to ten newly verified entries
+and full closes from the past seven days across the four manual desks.
+Times show when each fill was verified. Practice and Survival are excluded.
+In the 3D city, enable **Pilot effects on fills** and choose **Replay**
+to repeat just the local effect.
+
 ### Phoenix battles
 
 From **1 January 2027, 00:00 UTC**, eligible pilots can open **District Duels → Phoenix battles**.
