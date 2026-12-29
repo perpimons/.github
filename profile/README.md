@@ -206,6 +206,12 @@ burns the reviewed PERPI and costs a Solana network fee. Check the
 in your wallet. Spending can lower your next tier. Choose **Check receipt**
 after signing. Never send tokens to an address to unlock an item.
 
+- **Land.** Choose **Open Player worlds** to build. Sky Ridge adds two
+  slots and up to six terraces add one editable world each. With the
+  Builder plot, that brings your three free slots to 12. Five pilots can
+  raise an island at Mist Harbor by winning practice calls at the beacon.
+  Land earns no income.
+
 ### Daily Liquidator
 
 Open **World Bosses → Daily Liquidator** or [play as a guest](https://perpimons.com/game#daily-liquidator).
