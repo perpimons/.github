@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 72](profile/desk-2026-12-29-r72.json) · Moving together in the Scorched Lands
+
+In the Scorched Lands, your next move no longer waits for the server to confirm
+the last one. Other pilots move more smoothly between updates. If the connection
+drops, the game reconnects without sending the same shot twice.
+
 ### [Release 71](profile/desk-2026-12-29-r71.json) · Pilot equipment and the Frontier atlas
 
 Pick a stop on the [Frontier atlas](https://perpimons.com/#district) to see the city
