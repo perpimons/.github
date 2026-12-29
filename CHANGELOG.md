@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Which boat has the practice market?
+
+The [Frontier guide](profile/README.md#frontier) now explains how to pass
+the helm on either boat. To practice together, board the Helios yacht
+and open **Practice market**. The two-seat skiff has no trading desk.
+
 ### [Release 84](profile/desk-2026-12-29-r84.json) · New crossings in all seven epochs
 
 Walk through Harbor Exchange in [Frontier](https://perpimons.com/game).

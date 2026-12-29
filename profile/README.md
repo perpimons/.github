@@ -87,9 +87,14 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
-After hatching, open **Free Roam** and head to Copper Pier. Board a skiff
-or join a yacht. The pilot chooses the sample market. Place a practice order
-on deck and watch your own position change when it fills.
+Meet a friend at Copper Pier in the same Free Roam world. Press **F** or
+tap **Board** to join their two-seat skiff or five-seat yacht. Open the helm
+and choose **Crew & chat**. The pilot can select **Give helm** beside a
+passenger’s name to let them steer.
+
+Only the Helios yacht has a **Practice market** tab. The pilot chooses
+the sample market. Pick Long or Short and check your position after the
+practice order fills. Each crew member keeps a separate position.
 
 Sail to Vesper Steps. Inside the Chime Vault, ring the Tide bell to the west
 and the Ember bell to the east. Touch the seal to reach Lumen Hollow, then
