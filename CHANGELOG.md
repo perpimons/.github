@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 97](profile/desk-2026-12-29-r97.json) · Race the agents in Dead Drop
+
+Choose **Race the agents** in [Dead Drop](profile/README.md#dead-drop).
+Pick Long, Short or Flat and see how you rank against three strategies on
+the same minute of SOL-PERP prices. This solo practice race needs no wallet.
+
 ### [Release 96](profile/desk-2026-12-29-r96.json) · Sky Arena community playtest
 
 [Walk to Sky Arena](https://perpimons.com/game#sky-arena) in the current world.
