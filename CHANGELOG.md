@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Read a fill confirmation without 3D effects
+
+In [Free Roam](profile/README.md#frontier), open **SOL-PERP → Practice**
+and choose Long or Short. The fill message now fits small screens and
+appears even in the illustrated city or with pilot effects off.
+
 ### Carry one exit charge into Dead Drop
 
 A verified entry or full close from any of the four manual desks can now
