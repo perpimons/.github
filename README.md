@@ -23,7 +23,8 @@ Anyone can copy a token name or logo.
 From a checkout of this repository, run [the release checker](tools/releases.py) with
 Python 3.9 or newer. It uses only the standard library. The first command lists files
 added, changed or removed between the two latest archived releases. The second checks
-the live manifest and every listed file against the latest archive.
+the live manifest and every listed file against the latest archive. For the city gallery,
+room art, films and link preview, it uses the version in the game page.
 
 ```sh
 python3 tools/releases.py
