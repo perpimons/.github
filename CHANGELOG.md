@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 69](profile/desk-2026-12-29-r69.json) · From Viaduct Harbor to the Scorched Lands
+
+Explore three landscapes on the home page and open the Frontier gallery to see five stops in Phoenix City. The hatchery, trading, token and rewards guides now share the same controls and artwork.
+
+In Free Roam, follow the new bearings toward off-screen landmarks in Skyways and Lantern Deep. Frontier has new lighting, weathered surfaces and a clearer atlas. Classic city, its passport and the world editor have updated controls for touch and keyboard.
+
 ### Verify the artwork you see in the game
 
 Run [the release checker](README.md#compare-releases) with `--live` to check the
