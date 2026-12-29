@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 101](profile/desk-2026-12-29-r101.json) · Open the PERPI workshop in Free Roam
+
+Your first practice fill each UTC day earns the 8 Points for Fill lab.
+In [Free Roam](profile/README.md#perpi-workshop), holders can compare
+that fill at two sizes, spend Points on discounted gear or add a world.
+Premium checkout, when available, requires separate approval to burn
+PERPI for weapons, upgrades, terraces or field supplies.
+
 ### [Release 100c](profile/desk-2026-12-29-r100c.json) · Keep the flight destination through hatching
 
 Open the [3D flight link](https://perpimons.com/game#night-shift/3d)
