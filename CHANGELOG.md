@@ -19,6 +19,12 @@ Frontier also opens two covered passages in each of the nine waterfront
 districts. Look inside the workshops, climb the Vesper Steps or head out
 to the new gantries in the Scorched Lands.
 
+### A clearer view when docking at Compass Wreck
+
+Approach the pier at Compass Wreck in third person. The camera moves
+closer when a stone support would block your view of the boat and pulls
+back again under the open arch.
+
 ### [Release 83](profile/desk-2026-12-29-r83.json) · Sail with a friend
 
 Meet at a dock in [Free Roam](https://perpimons.com/game). Press **F** or tap
