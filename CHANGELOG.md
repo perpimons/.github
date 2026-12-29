@@ -7,6 +7,15 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 73](profile/desk-2026-12-29-r73.json) · Inside the hatchery
+
+Spend points from a filled practice order on a tide gauge, a diver’s locker or
+a new cradle for your egg. The workshop has twenty redrawn pieces across five
+categories. Each lamp casts its own light at night. Room colors leave the view
+outside your window untouched. Prices and everything you own carry over.
+
+Dropdowns leave space for the arrow, including on narrow phone screens.
+
 ### [Release 72](profile/desk-2026-12-29-r72.json) · Moving together in the Scorched Lands
 
 Take the South Gate from Lumen Hollow to the Scorched Lands. The game can now
