@@ -67,6 +67,9 @@ Each room has its own day and night lighting. Change the epoch to see another
 landscape through the windows and the open gate. On small screens the wardrobe,
 drafting table and boarding pad stay clear of the controls.
 
+See the rebuilt rooms in the trailer and [hatchery walkthrough](https://perpimons.com/#inside-hatchery).
+The [stats page](https://perpimons.com/stats) now shows the loft, and the [boards](https://perpimons.com/boards) show the terrace.
+
 ### [Release 75a](profile/desk-2026-12-29-r75a.json) · Private wallet transfers
 
 Where enabled, signed-in players can open **Player profile → Private wallet**
