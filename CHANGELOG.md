@@ -16,12 +16,16 @@ first accepted prediction, even if you miss. Save the group photo at the finale.
 
 ### [Release 73](profile/desk-2026-12-29-r73.json) · Inside the hatchery
 
-Spend points from a filled practice order on a tide gauge, a diver’s locker or
-a new cradle for your egg. The workshop has twenty redrawn pieces across five
-categories. Each lamp casts its own light at night. Room colors leave the view
-outside your window untouched. Prices and everything you own carry over.
+Choose **Decorate** in the hatchery to spend points from practice fills on a
+tide gauge, a diver’s locker or a new cradle. The workshop has twenty redrawn
+pieces across five categories. Your egg now fits each cradle. Each lamp casts
+its own light at night, and room colors leave the view outside your window
+untouched. Prices and everything you own carry over.
 
-Dropdowns leave space for the arrow, including on narrow phone screens.
+The trailer and [hatchery walkthrough](https://perpimons.com/#inside-hatchery)
+show the updated room. Dropdowns leave space for the arrow even on narrow screens.
+The [release checker](README.md#compare-releases) now verifies the versions of
+the console, locker and oil station images shown on the site.
 
 ### [Release 72](profile/desk-2026-12-29-r72.json) · Moving together in the Scorched Lands
 
