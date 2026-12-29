@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 98](profile/desk-2026-12-29-r98.json) · Look up a Live pet
+
+Choose **View live pet** on the home page or open [Live pet](https://perpimons.com/game#live-pet).
+Enter a public Solana address to see how its Survival position changes
+the pilot’s side light. No signature is needed. The room now labels practice
+health and points separately.
+
 ### Check a pending Phoenix receipt after a disconnect
 
 If you lose the connection after signing a [Dead Drop](profile/README.md#dead-drop) order,
