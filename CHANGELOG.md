@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 86](profile/desk-2026-12-29-r86.json) · Fight the Solar Regent Heart
+
+Choose two of nine weapons at the Scorched Lands armory. Hold the
+Cyclone Repeater on a target to build damage or chain the Arc Lance
+between nearby machines. Both guns draw from your supply of power cells.
+
+Break the Solar Regent’s frame to expose its flying Heart. Dodge the
+beams, move clear of marked strikes and jump the shock wave. Stay nearby
+and land a hit in the last 18 seconds to earn 36 game points when the
+Heart falls. You can earn this reward once per UTC day across all worlds.
+
 ### [Release 85](profile/desk-2026-12-29-r85.json) · Crew instructions on both boats
 
 Join a skiff from the boat picker at Copper Pier. The boarding tip now
