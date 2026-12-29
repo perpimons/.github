@@ -30,6 +30,12 @@ back again under the open arch.
 Sail into another district in Free Roam on desktop. The arrival title
 now appears below the helm, leaving the controls in view.
 
+### Pick a route on a phone
+
+In **Menu → Classic city**, tap the small map to open the street guide.
+The chat button hides while you choose a destination and comes back
+as soon as you close the guide.
+
 ### [Release 83](profile/desk-2026-12-29-r83.json) · Sail with a friend
 
 Meet at a dock in [Free Roam](https://perpimons.com/game). Press **F** or tap
