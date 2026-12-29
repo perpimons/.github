@@ -229,7 +229,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r72.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r73.json).
+The workshop has twenty new designs for your room. Try a tide gauge and dive
+lights, or pair a frost bonsai with the Starfall pod.
+
+[Release 72](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r72.json)
+
 In the Scorched Lands, other pilots move more smoothly when your connection is slow.
 
 [Release 71](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r71.json)
