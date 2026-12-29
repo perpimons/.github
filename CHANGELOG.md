@@ -7,6 +7,15 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 68](profile/desk-2026-12-29-r68.json) · From the hatchery to Lantern Deep
+
+Pick an epoch to change the view from the hatchery, studio and terrace.
+The room monitor shows the last chart you opened. The same routes now appear
+on your postcards and in the missions, from the ice relays to the underwater ruins.
+
+The trading desk, battles and flight controls have new layouts. Guests can also
+top up oil and rest their pets when the browser blocks storage and tab locks.
+
 ### [Release 67](profile/desk-2026-12-29-r67.json) · Phoenix City
 
 Frontier and Classic now share ceramic towers, graphite fittings and illuminated route markers.
