@@ -311,7 +311,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r84.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r85.json).
+Board a skiff in [Frontier](#frontier) to see the passenger controls.
+Anyone who joins the crew can read recent messages in **Crew & chat**.
+
+[Release 84](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r84.json)
+
 Choose an epoch, then enter Frontier or Classic. Use the clock to see how
 the same crossing looks in daylight and after dark. The map shows where
 you can cross the new channels at Harbor Exchange.

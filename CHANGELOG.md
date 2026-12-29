@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 85](profile/desk-2026-12-29-r85.json) · Crew instructions on both boats
+
+Join a skiff from the boat picker at Copper Pier. The boarding tip now
+points passengers to the sea chart and crew controls. Harbor pickup
+explains who stays aboard when you leave. The [Free Roam privacy guide](https://perpimons.com/privacy#free-roam)
+explains who can read recent messages on either boat.
+
 ### Which boat has the practice market?
 
 The [Frontier guide](profile/README.md#frontier) now explains how to pass
