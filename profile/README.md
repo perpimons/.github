@@ -325,7 +325,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r87.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r88.json).
+The district name stays in the corner of [Frontier](#frontier)
+while a discovery message is on screen.
+
+[Release 87](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r87.json)
+
 Open the Atlas in [Frontier](#frontier) to find the landmark for your epoch.
 Look for Coil outside Bell & Balance on the west side of Harbor Exchange.
 

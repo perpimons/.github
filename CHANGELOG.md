@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 88](profile/desk-2026-12-29-r88.json) · Clearer discovery notices on phones and tablets
+
+In [Frontier](https://perpimons.com/game), discovery messages and route prompts
+now have room to appear over the city without a district title behind them.
+This also works when you turn your phone sideways.
+
 ### [Release 87](profile/desk-2026-12-29-r87.json) · New island landings and workshop interiors
 
 Look for the salvage crane at Compass Wreck, follow the pumps into
