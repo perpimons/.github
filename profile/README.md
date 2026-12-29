@@ -214,6 +214,13 @@ after signing. Never send tokens to an address to unlock an item.
 - **Weapons and upgrades.** Equip Arc Lance EX at Vesper Steps to hit up
   to three more targets per shot. Flux capacitor cuts reload time by 20%
   in the Scorched Lands.
+- **Field kit.** After a practice fill that UTC day, choose **Arm for
+  next trip**. Use Focus lens for more range or Cycle coupler for faster
+  shots. Aegis rig absorbs the first 40 damage and works alone or with
+  either mod. Entering the Scorched Lands with your own gear spends one
+  of each armed pack’s three charges. Trials keep charges. Choose **Disarm**
+  before leaving to save a charge. Arm again for another trip. Refilling
+  an empty pack requires a new wallet approval.
 
 ### Daily Liquidator
 

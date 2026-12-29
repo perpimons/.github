@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Prepare a field kit after a practice fill
+
+After a practice fill, choose **Field kit → Arm for next trip** in the
+[workshop](profile/README.md#perpi-workshop). Take a weapon mod, an Aegis rig
+or both. Entering the Scorched Lands with your own gear spends a charge
+from each armed pack. Trials preserve charges.
+
 ### Try workshop gear at Vesper Steps
 
 Open the [workshop](profile/README.md#perpi-workshop) to check weapon
