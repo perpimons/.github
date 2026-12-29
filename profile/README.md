@@ -179,6 +179,26 @@ this reward once per UTC day across all worlds. Trial gear earns no points.
 
 Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
+### PERPI workshop
+
+In [Free Roam](#frontier), choose **PERPI workshop** in the city action bar.
+On small screens, open **City actions** first. In your room, choose
+**Practice pts**. Guests can browse. Sign in and choose **Check PERPI**
+to check your public Solana balance. Shopping requires at least 1,000 PERPI.
+
+**Spend Points.** The room and Frontier share one balance. Use your first
+practice fill of the UTC day to earn the 8 Points for **Fill lab**. Replay
+the fill at half and full size to see how a price move changes your result.
+This comparison places no orders. A **Builder plot** costs 120 Points and
+adds one slot to your three free [Player worlds](#player-worlds). Land at
+Vesper Steps to buy discounted gear. Points cannot be exchanged for PERPI.
+
+**Premium purchases.** When checkout is open, each purchase permanently
+burns the reviewed PERPI and costs a Solana network fee. Check the
+[prices and tiers](https://perpimons.com/token#utility) before approving
+in your wallet. Spending can lower your next tier. Choose **Check receipt**
+after signing. Never send tokens to an address to unlock an item.
+
 ### Daily Liquidator
 
 Open **World Bosses → Daily Liquidator** or [play as a guest](https://perpimons.com/game#daily-liquidator).
@@ -575,7 +595,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100c.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r101.json).
+
+Compare a practice fill in the [PERPI workshop](#perpi-workshop).
+
+[Release 100c](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100c.json)
 
 [Hatch and meet Eleven](https://perpimons.com/game#night-shift/3d) in Free Roam.
 
