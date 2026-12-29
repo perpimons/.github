@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 104](profile/desk-2026-12-29-r104.json) · Let a pet learn across live Night Shifts
+
+Where available, open [Night Shift](profile/README.md#night-shift) → **Live · SOL**
+and choose **Learn from live trades**. Review up to eight completed learning
+trades for this wallet before approving a new shift. The pet can wait
+when no tactic clears estimated fees. Live shifts risk real funds.
+
 ### Read the market on your risk screen
 
 In **Terminal → Live**, choose **View risk only**. The [account view](https://perpimons.com/stats#live-account)
