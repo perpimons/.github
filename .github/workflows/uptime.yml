@@ -23,8 +23,8 @@ jobs:
           from http.client import HTTPSConnection, HTTPException
 
           pages = {
-              "/": ({"hatchery", "home"}, "night hatchery"),
-              "/game": ({"world", "play", "pc"}, "hatchery"),
+              "/": ({"hatchery", "home"}, "the trading pet game on solana"),
+              "/game": ({"world", "play", "pc"}, "hatch your trading pet"),
               "/hatch": ({"main"}, "how to play"),
               "/rewards": ({"epochs"}, "rewards"),
               "/token": ({"mint", "utility", "distribution"}, "perpi mint"),
