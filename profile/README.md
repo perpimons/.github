@@ -74,6 +74,14 @@ records in this browser. They leave your Terminal balance and points unchanged.
 
 ### Frontier
 
+In Phoenix City, click the scenery to look around with the mouse. Move
+with **WASD** or the arrow keys, hold **Shift** to sprint and press **C**
+to switch between first and third person. **Esc** frees the cursor. Press
+**L** to click a path to walk there and drag to look around.
+
+On a touchscreen, swipe to look and move with the left stick. Push the
+stick to the edge to sprint, or tap a path to walk there.
+
 After hatching, open **Free Roam** and head to Copper Pier. Board a skiff
 or join a yacht. The pilot chooses the sample market. Place a practice order
 on deck and watch your own position change when it fills.
@@ -293,7 +301,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80a.json).
+Try turning a corner at a sprint in [Free Roam](#frontier).
+
+[Release 80](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80.json)
+
 Preview an epoch on a phone in landscape and the health gauge stays visible
 beside the room clock.
 

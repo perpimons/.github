@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 80a](profile/desk-2026-12-29-r80a.json) · Look around while running through Phoenix City
+
+In Free Roam, click the scenery once to turn the camera with the mouse.
+Press **Esc** to use the cursor or **L** to switch to click-to-walk.
+Try sprinting around a corner on the way to Copper Pier. Your pilot turns
+sooner and stops closer to where you release the keys or stick.
+
 ### [Release 80](profile/desk-2026-12-29-r80.json) · Keep the health gauge clear
 
 On a phone held sideways, the epoch preview label now fits beside the room
