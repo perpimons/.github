@@ -306,7 +306,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80a.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r81.json).
+Choose an epoch in the [hatchery](https://perpimons.com/game), set the
+room clock to night and enter Free Roam. Look for the landmark above the
+fountain and the matching lights along the street.
+
+[Release 80a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80a.json)
+
 Try turning a corner at a sprint in [Free Roam](#frontier).
 
 [Release 80](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80.json)
