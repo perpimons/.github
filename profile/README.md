@@ -150,6 +150,11 @@ recalled SOL Night Shift as a ten-candle practice replay. Earned flight skills
 work without a signature. The optional Solana passport makes the wallet and
 skill flags public and costs a network fee.
 
+For editions published on Solana, the game can sponsor a record when pilots
+restore a world or open a portal. These [public records](https://perpimons.com/privacy#player-worlds)
+identify the editions and omit visitor IDs and trade receipts. Closing a portal
+ends travel between the worlds. Its history stays public.
+
 ### Battle Board
 
 Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
