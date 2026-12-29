@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 105](profile/desk-2026-12-29-r105.json) · Fly to the tower for free
+
+Open [Beacon Crossing](https://perpimons.com/game#beacon-crossing) and
+choose **Fly to the tower**. The 3D preview stays open without a wallet
+until the first Survival day settles. It grants no armor or rewards.
+
 ### [Release 104](profile/desk-2026-12-29-r104.json) · Let a pet learn across live Night Shifts
 
 Where available, open [Night Shift](profile/README.md#night-shift) → **Live · SOL**

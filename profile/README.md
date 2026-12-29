@@ -46,17 +46,25 @@ Viewing a pet gives you no control over it or its funds.
 ### Beacon Crossing
 
 [Open the 3D crossing](https://perpimons.com/game#beacon-crossing) in a
-WebGL 2 browser or choose **Beacon Crossing** in Phoenix City. For a
-simulation, select **Try a practice run**, then **Long 1 SOL** or
+WebGL 2 browser or choose **Beacon Crossing** in Phoenix City. During
+the free preview, choose **Fly to the tower**. You can cross without a
+wallet until the first settled Survival day. The preview grants no
+armor, points or tokens.
+
+For a separate simulation, select **Try a practice run**, then **Long 1 SOL** or
 **Short 1 SOL**. After the accelerated clock reaches four hours, choose
 **Settle next day** and **Cross the bridge**. You can also walk with
 WASD or the arrow keys. Switching views clears the simulation.
 
-For the live route, choose **Check live pet**. The first finalized
-Survival score for a day with four qualifying hours unlocks Beacon armor
-and the crossing. Scoring starts 1 January 2027 UTC. The first possible
-settlement is 2 January. Practice and ordinary Terminal trades cannot
-unlock this route. A claim or streak reset leaves the crossing open.
+From 2 January 2027 UTC, choose **Check bridge access**. If no completed
+day has a positive Survival total, the preview stays open. This check
+sends public account queries and your IP address to PublicNode without
+sending a wallet address.
+
+After the first settlement, choose **Check live pet**. The chosen pet
+needs its own finalized score for a day with four qualifying hours to
+unlock Beacon armor and the bridge. Practice and ordinary Terminal
+trades cannot unlock it. A claim or streak reset leaves the route open.
 
 You can also look up a qualifying [Live pet](#live-pet) and choose
 **Enter the 2D crossing**. Tap the deck or use the left and right arrows
@@ -646,7 +654,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r104.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r105.json).
+
+Fly across [Beacon Crossing](#beacon-crossing) during the free preview.
+
+[Release 104](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r104.json)
 
 Review completed learning trades in [Night Shift](#night-shift).
 
