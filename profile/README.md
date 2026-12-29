@@ -225,8 +225,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r67.json).
-Explore the rebuilt Harbor Exchange in Frontier or Classic. Each district keeps its existing routes.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r68.json).
+Choose an epoch in the hatchery, then visit the terrace to see the same landscape beyond the gate.
+
+[Release 67](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r67.json) rebuilt Harbor Exchange in Frontier and Classic while keeping the existing routes.
 
 [Release 66](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r66.json) keeps your shop selection in place as your balance updates.
 
