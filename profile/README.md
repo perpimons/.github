@@ -1,7 +1,7 @@
 # ![Perpimons](https://raw.githubusercontent.com/perpimons/.github/main/profile/perpimons-wordmark.webp)
 
 Perpimons is a trading pet game on Solana. Hatch a practice pet in the Night Hatchery or trade
-SOL-PERP on Phoenix with your own wallet.
+available Phoenix markets with your own wallet if eligible.
 
 [**Play as a guest**](https://perpimons.com/game) ·
 [**Read the player guide**](https://perpimons.com/hatch#terminal) ·
@@ -119,7 +119,16 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
-Press **T** or tap **SOL-PERP** in the city. Each new visit starts in
+Choose **Open Gates** in the city or press **G**. Practice uses the
+same Sample positions as Terminal. Move in the 3D city after a practice
+fill for a cyan BTC or violet ETH trail. The most recently traded open
+market sets the color. Close both practice positions to clear it.
+Reduced motion keeps the color without the moving trail.
+
+**Live · Real funds** opens the shared wallet desk. Live fills do not
+light practice trails. A practice close cannot close a real position.
+
+Press **T** for SOL-PERP or choose **SOL** in Open Gates. Each new visit starts in
 **Practice**. With no Sample position open, choose **Long** or **Short**
 for 1 simulated SOL. **Close practice position** closes the same Sample
 position you see in Terminal. If you reopen the panel, check the selected
@@ -478,7 +487,7 @@ practice Long or Short charges your exit for free. A practice profit at
 the finish powers your chosen equipment. The hunter gets one chance to
 pick a runner and counter their equipment.
 
-**Optional live charge.** A verified full entry or full close before
+**Optional live charge.** A verified SOL-PERP full entry or full close before
 matchmaking on any [manual desk](#trading-with-real-funds) can provide
 one exit charge for 24 hours. Check its expiry in **Verified SOL-PERP fills**.
 Select it before creating or joining a chase as a runner. A finished chase uses it
@@ -539,7 +548,7 @@ It cannot confirm liquidation, close a position or change your practice pet.
 ## Trading with real funds
 
 Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
-**Terminal → Live → SOL-PERP**. Other wallets can use the read-only account view. Use your own USDC
+**Terminal → Live**. SOL-PERP, BTC-PERP and ETH-PERP can accept new entries when enabled. Check availability before depositing. Other wallets can use the read-only account view. Use your own USDC
 for collateral and SOL for fees and any registration rent. Review and sign every action separately.
 The desk supports registration, deposit, long or short entry, full reduce-only exit and withdrawal.
 Check current availability in the game. If the desk cannot manage your position, use [Phoenix](https://www.phoenix.trade/trade).
@@ -551,7 +560,7 @@ Terminal, Free Roam, Dead Drop and Player worlds beacons share one manual
 Phoenix account. Checking your position needs no signature. Each live
 transaction needs separate wallet approval. Your Survival account is separate.
 
-Open **Verified SOL-PERP fills** to see up to ten newly verified entries
+Open **Verified SOL-PERP fills** to see up to ten newly verified SOL-PERP entries
 and full closes from the past seven days across the four manual desks.
 Times show when each fill was verified. Practice and Survival are excluded.
 In the 3D city, enable **Pilot effects on fills** and choose **Replay**
@@ -618,7 +627,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r102.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r103.json).
+
+Practice BTC and ETH in [Open Gates](#frontier).
+
+[Release 102](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r102.json)
 
 Check the room artwork with the [release checker](https://github.com/perpimons/.github#compare-releases).
 

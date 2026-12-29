@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 103](profile/desk-2026-12-29-r103.json) · Light the city trails with practice trades
+
+In [Free Roam](profile/README.md#frontier), press **G** or choose **Open Gates**.
+Try a simulated BTC or ETH trade and move through the 3D city. BTC lights
+a cyan trail and ETH a violet one. New live BTC and ETH entries were
+closed at release.
+
 ### [Release 102](profile/desk-2026-12-29-r102.json) · Verify the room artwork alongside the workshop
 
 The room script and title landscape share the same artwork version again.
