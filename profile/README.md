@@ -243,6 +243,12 @@ Your pet uses its saved lessons on recorded SOL prices while you’re away. If y
 it stops after three. Open **Flight log** to see what it traded, what it skipped and what it found.
 Choose **Continue flight** to finish the ten turns or **Recall** to bring it home.
 
+Where available, sign in and open **Telegram flight report** during a solo
+flight. Pair a private chat, tick the box and choose **Enable report**.
+After turn ten, the report shows your number of finds and total signal.
+Each flight needs its own request. Pairing alone leaves Survival reminders
+off. See [what the game records](https://perpimons.com/privacy#reminder-data).
+
 For a two-pet run, choose **Flight squad** and share a single-use code privately.
 A guard sits out when the pets disagree. A navigator gets the final say.
 Both modes are practice only.
