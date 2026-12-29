@@ -43,6 +43,25 @@ credited days and the qualifying time recorded at the last update.
 Refresh after a position changes. The reading expires within a minute.
 Viewing a pet gives you no control over it or its funds.
 
+### Beacon Crossing
+
+[Open the 3D crossing](https://perpimons.com/game#beacon-crossing) in a
+WebGL 2 browser or choose **Beacon Crossing** in Phoenix City. For a
+simulation, select **Try a practice run**, then **Long 1 SOL** or
+**Short 1 SOL**. After the accelerated clock reaches four hours, choose
+**Settle next day** and **Cross the bridge**. You can also walk with
+WASD or the arrow keys. Switching views clears the simulation.
+
+For the live route, choose **Check live pet**. The first finalized
+Survival score for a day with four qualifying hours unlocks Beacon armor
+and the crossing. Scoring starts 1 January 2027 UTC. The first possible
+settlement is 2 January. Practice and ordinary Terminal trades cannot
+unlock this route. A claim or streak reset leaves the crossing open.
+
+You can also look up a qualifying [Live pet](#live-pet) and choose
+**Enter the 2D crossing**. Tap the deck or use the left and right arrows
+to reach the tower. Visiting either route gives you no points or tokens.
+
 ### Private wallet
 
 Where available, sign in with a Solana account and open **Player profile → Private wallet**.
