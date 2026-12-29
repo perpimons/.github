@@ -17,8 +17,11 @@ RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0
 ASSET = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+")
 ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
           "terms.html": "/terms", "privacy.html": "/privacy"}
-ROOM_ART = re.compile(r"landing-art/(?:(?:loft|belvedere|atelier)(?:-night)?|reef|"
-                      r"(?:decor|view|preview|postcard|rock-egg|practice-recap)-[a-z0-9-]+)\.webp")
+VERSIONED_ART = re.compile(
+    r"landing-art/(?:(?:cosmic-trailer|hatchery-playthrough|phoenix-city)\.mp4|social-card\.png|"
+    r"(?:(?:loft|belvedere|atelier)(?:-night)?|reef|"
+    r"(?:decor|view|preview|postcard|rock-egg|practice-recap|frontier)-[a-z0-9-]+)\.webp)"
+)
 
 
 def archive():
@@ -70,7 +73,7 @@ def compare(before, after):
 
 
 def art_paths(html, names):
-    # The room loader shares the title landscape's version across its generated image URLs.
+    # The room and city galleries, films and link previews share the title artwork version.
     tags = re.findall(r'\b(?:src|href)=["\'](room-activities\.js|landing-art/view-starfall\.webp)'
                       r'([^"\']*)["\']', html)
     queries = {query for _, query in tags}
@@ -81,7 +84,7 @@ def art_paths(html, names):
     query = queries.pop()
     if not re.fullmatch(r"\?v=[A-Za-z0-9_-]{1,64}", query):
         raise ValueError("Invalid room artwork version in game.html")
-    return {name: name + query for name in names if ROOM_ART.fullmatch(name)}
+    return {name: name + query for name in names if VERSIONED_ART.fullmatch(name)}
 
 
 def check(name, expected):
