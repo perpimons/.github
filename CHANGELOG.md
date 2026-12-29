@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Try Beacon Crossing in Free Roam
+
+Open [Beacon Crossing](https://perpimons.com/game#beacon-crossing) and choose
+**Try a practice run**. Go long or short, watch the helmet light change
+and settle the simulated day to open the bridge. This run uses no wallet
+and earns no live progress.
+
 ### [Release 98](profile/desk-2026-12-29-r98.json) · Look up a Live pet
 
 Choose **View live pet** on the home page or open [Live pet](https://perpimons.com/game#live-pet).
