@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 96](profile/desk-2026-12-29-r96.json) · Sky Arena community playtest
+
+[Walk to Sky Arena](https://perpimons.com/game#sky-arena) in the current world.
+On 30 December the queue opens at 12:55 UTC. The first free-for-alls
+start automatically at 13:00. New rounds rotate between Walker and Hover
+until the queue closes at 13:30. Guests can join with a hatched pet.
+
 ### [Release 95](profile/desk-2026-12-29-r95.json) · Dead Drop runner charges
 
 In [Dead Drop](profile/README.md#dead-drop), a practice Long or Short
