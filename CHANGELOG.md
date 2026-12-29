@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 79](profile/desk-2026-12-29-r79.json) · Refresh the daylight views
+
+The epoch picker and room windows now load the same daylight paintings,
+even on a connection that cached an older view. The practice walkthrough
+and hatchery film use the updated scenery too.
+
 ### [Release 78](profile/desk-2026-12-29-r78.json) · Smoother movement in Free Roam and the Scorched Lands
 
 In [Free Roam](https://perpimons.com/game), watch another pilot take a corner.
