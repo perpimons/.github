@@ -22,6 +22,10 @@ Tap the egg, name your pet and open the PC. In **Practice**, place a simulated o
 or sample data. Check the fill on your receipt and open **Positions** to see your size and average entry price. You can do all of this without a wallet or a deposit.
 Practice orders carry no fees, earn no tokens and never reach the exchange.
 
+Your first practice fill each UTC day earns **8 points**. Top up oil and rest your pet
+on the same day for **2 more**. At **10 lifetime points**, open the wardrobe and
+try on **Fault Surveyor**.
+
 Your guest pet and room stay in this browser. Online modes keep [separate records](https://perpimons.com/privacy#district-duels).
 To keep your pet across devices, sign in with a Solana wallet. If your profile has no pet,
 choose **Bring [pet name] to this profile**.
