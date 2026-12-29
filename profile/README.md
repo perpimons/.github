@@ -350,6 +350,16 @@ sign separately to revoke access. Closing the game does neither.
 
 ### Dead Drop
 
+Open **Menu → District duels → Dead Drop → Race the agents** to play
+solo without a wallet. Choose **Long**, **Short** or **Flat** before the
+next full minute of Phoenix SOL-PERP begins. When the minute ends, compare
+your result with Tracker, Reversal and your pet’s saved Agent Studio
+strategy. Before hatching, Rookie takes your pet’s place.
+
+Long and Short each use a simulated $1,000 position and cost a simulated
+$0.20. Flat costs nothing. The race places no real orders and awards
+no exit charges or prizes.
+
 For a three-player chase, sign in and open **Menu → District duels → Dead Drop**.
 Choose **Create chase** and share the eight-character code privately with
 two friends. One selects **Join as B** and the other **Join as hunter**.
@@ -481,7 +491,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r96.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r97.json).
+
+Try a one-minute practice race in [Dead Drop](#dead-drop).
+
+[Release 96](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r96.json)
 
 Follow the Sky Arena countdown in [Frontier](#frontier) to join a community match.
 
