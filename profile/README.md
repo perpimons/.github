@@ -220,6 +220,23 @@ Saved lessons never place live orders.
 Use **Inheritance → Reserve for another pet** to pass one lesson to another
 hatchling on this profile. Each pet can inherit once.
 
+### Agent Studio
+
+Open [Agent Studio](https://perpimons.com/game#agent-studio) to build a trading strategy
+for your pet. Choose **After a rise → Flat** and test it. On the second sample turn a
+new pet skips a losing long. Compare the other nine turns before deciding whether to save.
+
+Use **Exchange** to share a strategy for free or test another player’s rules on your pet.
+Each listing lasts seven days. You can also save a file to share directly. **History**
+lets you compare earlier versions and test a change the game suggests. Only the version
+you save changes how your pet trades in practice.
+
+Choose **Cup → Enter this cup** to test your saved strategy on three hidden
+sets of ten price moves. After the cup closes, choose **Refresh cup** to see
+your place and review all 30 decisions, including turns your pet sat out.
+Your score is your net result minus the largest drop from a peak.
+A new cup starts every three minutes.
+
 ### Night Shift
 
 Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
@@ -356,7 +373,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r90.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r91.json).
+
+[Agent Studio](#agent-studio) lets you build, test and share practice strategies.
+
+[Release 90](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r90.json)
 
 Take the lift in [Frontier](#frontier) to play Sky Arena at Pier 09
 or watch a match from the gallery.

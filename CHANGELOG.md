@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 91](profile/desk-2026-12-29-r91.json) · Agent Studio
+
+Build rules for your pet in [Agent Studio](https://perpimons.com/game#agent-studio).
+Test each change on the same price moves. Save a version, share it for
+free or try a copy from another player. Enter the community cup to see how your pet
+handles 30 hidden price moves. The Arena adapter can enter a strategy too.
+
 ### [Release 90](profile/desk-2026-12-29-r90.json) · Sky Arena at Pier 09
 
 Beam up from Phoenix Square in [Frontier](profile/README.md#frontier)
