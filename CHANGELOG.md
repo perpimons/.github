@@ -9,9 +9,10 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ### [Release 72](profile/desk-2026-12-29-r72.json) · Moving together in the Scorched Lands
 
-In the Scorched Lands, your next move no longer waits for the server to confirm
-the last one. Other pilots move more smoothly between updates. If the connection
-drops, the game reconnects without sending the same shot twice.
+Take the South Gate from Lumen Hollow to the Scorched Lands. The game can now
+send several moves before the first reply arrives. Other pilots move more smoothly
+between updates. If the movement stream drops, the game sends one move at a time
+while it reconnects, without repeating your last shot.
 
 ### Check the city gallery and films
 
