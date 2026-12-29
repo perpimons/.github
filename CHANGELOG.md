@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 89](profile/desk-2026-12-29-r89.json) · Private sprints in District Duels
+
+In Classic city, challenge a nearby pilot and select **Private sprint**
+where available. Both pilots have 60 seconds to trade with simulated
+positions. Moves stay hidden until the bell, then become public.
+The [duel guide](profile/README.md#district-duels) explains how to
+keep playing and when you can send an optional tip.
+
 ### [Release 88](profile/desk-2026-12-29-r88.json) · Clearer discovery notices on phones and tablets
 
 In [Frontier](https://perpimons.com/game), discovery messages and route prompts

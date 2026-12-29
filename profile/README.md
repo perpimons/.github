@@ -237,6 +237,28 @@ In **Night Shift → Live · SOL**, **Stop & request exit** asks for an exit.
 Check Phoenix for open orders and positions. Confirm the account is flat and
 sign separately to revoke access. Closing the game does neither.
 
+### District Duels
+
+Meet another pilot in the same Classic city epoch. Open their profile and
+choose **Challenge to a match**. Standard duels start on acceptance and
+show both scores. Entry is free. Long and Short open simulated $1,000
+positions. Flat closes your position.
+
+If both pilots have signed in with wallets and **Private sprint** is
+available, select it before sending the invitation. After acceptance,
+you have 15 seconds to get ready and 60 seconds to play. Keep the
+original tab open. Reloading prevents you from making more moves.
+
+MagicBlock hides your moves during the sprint. Both pilots’ trade histories
+become public after the bell. Scores appear after verification. A round
+that cannot be verified earns no chest. See the [duel rules](https://perpimons.com/terms#district-duels)
+and [what becomes public](https://perpimons.com/privacy#district-duels).
+
+After a finished sprint, **Tip** appears if your opponent shares their
+address on that network. A tip is a separate, optional [Private wallet](#private-wallet)
+transfer requiring your approval. Devnet uses test tokens. Mainnet sends
+real funds and incurs network fees.
+
 ### Player guides
 
 - [District Duels](https://perpimons.com/#battle-board) · [Compare practice and funded matches](https://perpimons.com/rewards#battles)
@@ -325,7 +347,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r88.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r89.json).
+
+In [District Duels](#district-duels), private sprints keep both pilots’
+moves hidden until the bell.
+
+[Release 88](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r88.json)
+
 The district name stays in the corner of [Frontier](#frontier)
 while a discovery message is on screen.
 
