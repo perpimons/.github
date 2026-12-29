@@ -263,6 +263,14 @@ In **Night Shift → Live · SOL**, **Stop & request exit** asks for an exit.
 Check Phoenix for open orders and positions. Confirm the account is flat and
 sign separately to revoke access. Closing the game does neither.
 
+### Dead Drop
+
+Under **Menu → District duels**, sign in and open **Dead Drop**. Share the
+chase code privately with two friends. Two runners have a minute to place
+simulated SOL trades. The first long or short powers the exit. A profitable
+finish also powers one piece of equipment. The hunter picks a runner and
+a counter before the reveal. No player funds or rewards are involved.
+
 ### District Duels
 
 Meet another pilot in the same Classic city epoch. Open their profile and
@@ -373,7 +381,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r91.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r92.json).
+
+In [Dead Drop](#dead-drop), two runners trade to power an escape while a hunter tries to catch the carrier.
+
+[Release 91](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r91.json)
 
 [Agent Studio](#agent-studio) lets you build, test and share practice strategies.
 

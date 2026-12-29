@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 92](profile/desk-2026-12-29-r92.json) · Dead Drop
+
+Open **Menu → District duels → Dead Drop** and invite two friends.
+Both runners make practice trades on SOL. The hunter gets one attempt to
+catch the runner carrying the core. [See how the chase works](profile/README.md#dead-drop).
+
 ### [Release 91](profile/desk-2026-12-29-r91.json) · Agent Studio
 
 Build rules for your pet in [Agent Studio](https://perpimons.com/game#agent-studio).
