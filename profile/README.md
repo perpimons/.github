@@ -225,8 +225,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r69.json).
-Choose a landscape on the home page or explore Frontier in Free Roam.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r70.json).
+Read the [Frontier sailing guide](https://perpimons.com/hatch#frontier) and check [Night Shift permissions](https://perpimons.com/hatch#live).
+
+[Release 69](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r69.json) added three landscapes and a Frontier gallery to the home page.
 
 [Release 68](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r68.json) added shared scenery across the three rooms. Choose an epoch in the hatchery, then visit the terrace to see the same landscape beyond the gate.
 
