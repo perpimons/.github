@@ -15,11 +15,17 @@ drops, the game reconnects without sending the same shot twice.
 
 ### [Release 71](profile/desk-2026-12-29-r71.json) · Pilot equipment and the Frontier atlas
 
-Pick a stop on the [Frontier atlas](https://perpimons.com/#district) to see the city
-from street level. The new films show how a practice fill earns eight points and
-how oil and rest unlock the first set of armor.
+Choose a landscape from the three thumbnails on the [home page](https://perpimons.com/).
+Pick any of the five markers on the [Frontier atlas](https://perpimons.com/#district)
+to see the city from street level. In Classic city, look for new icons for Wave,
+Heart, Cheer and Good game.
+
+The new films follow a guest pilot from their first practice fill to the wardrobe.
+Your first fill of the UTC day earns eight points. Top up oil and rest your pet
+that day for two more. At ten lifetime points you can wear Fault Surveyor armor.
 
 The hatchery has four woven rugs, starting with the arches of Viaduct Harbor.
+On wide screens, the travel buttons sit beside the status panel so you can see the rug.
 Look for the same pilot equipment in the wardrobe, on postcards and in flight.
 Frontier crews have new helmets, and the salvage, forge and rescue tools now
 show the working parts that pilots use.
