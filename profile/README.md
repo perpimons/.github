@@ -220,6 +220,45 @@ Saved lessons never place live orders.
 Use **Inheritance → Reserve for another pet** to pass one lesson to another
 hatchling on this profile. Each pet can inherit once.
 
+### Scout Flights
+
+Choose a first move and a turn limit in [Scout Flights](https://perpimons.com/game#scout-flights).
+Your pet uses its saved lessons on recorded SOL prices while you’re away. If you give it three turns,
+it stops after three. Open **Flight log** to see what it traded, what it skipped and what it found.
+Choose **Continue flight** to finish the ten turns or **Recall** to bring it home.
+
+For a two-pet run, choose **Flight squad** and share a single-use code privately.
+A guard sits out when the pets disagree. A navigator gets the final say.
+Both modes are practice only.
+
+### Perpimon Passport
+
+Open [Perpimon Passport](https://perpimons.com/game#perpimon-passport) to see what your
+pet earned. Try **Open Scout Flights**, go long on Sample SOL and give an untrained pet
+three turns. The first rise and the pet’s later short earn enough signal for the survey
+chart. Choose **Open passport** to see it recorded.
+
+**Timeline** shows your latest 256 practice milestones. **Record** shows the lessons
+your pet inherited or passed on and how many of its last 30 days’ flights it finished
+or recalled. **Share** saves a signed file with achievement counts and a stable pilot
+code. Another player can check the signature without seeing your wallet or trade log.
+Files from the same pilot can be linked.
+
+### Trading Copilot
+
+Try a [practice proposal](https://perpimons.com/game#trading-copilot). Your pet has $100.
+The agent suggests buying 1 SOL at $150. Check it with the 1× cap, then try half a SOL.
+The second proposal fits your limit. The screen shows how much a 1% move against you
+would cost before fees and funding.
+
+Choose **Save receipt** to keep a signed decision on your device. Save the fingerprint
+separately and compare it when you reopen the file. The signature checks the record.
+It doesn’t identify the agent or prove a fill.
+
+Choose **Shadow trade** to compare your call with your pet’s. Both moves lock before
+the next minute starts. Come back after it closes to see how each did on the same
+public prices. Your pet uses its saved lessons. Neither practice tool places orders.
+
 ### Agent Studio
 
 Open [Agent Studio](https://perpimons.com/game#agent-studio) to build a trading strategy
@@ -381,7 +420,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r92.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r93.json).
+
+Send a pet on [Scout Flights](#scout-flights), check its [passport](#perpimon-passport) and review proposals with [Trading Copilot](#trading-copilot).
+
+[Release 92](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r92.json)
 
 In [Dead Drop](#dead-drop), two runners trade to power an escape while a hunter tries to catch the carrier.
 

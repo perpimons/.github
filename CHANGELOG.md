@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 93](profile/desk-2026-12-29-r93.json) · Scout Flights, Perpimon Passport and Trading Copilot
+
+Give your pet a turn limit in [Scout Flights](https://perpimons.com/game#scout-flights).
+Check its flight log when you return and save a signed record of what it earned
+in [Perpimon Passport](https://perpimons.com/game#perpimon-passport).
+
+In [Trading Copilot](https://perpimons.com/game#trading-copilot), test a proposal
+against your limits or compare your decision with your pet’s on the next candle.
+These practice runs cannot place live orders.
+
 ### [Release 92](profile/desk-2026-12-29-r92.json) · Dead Drop
 
 Open **Menu → District duels → Dead Drop** and invite two friends.
