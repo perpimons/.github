@@ -368,6 +368,15 @@ A new cup starts every three minutes.
 
 ### Night Shift
 
+In Phoenix City, choose **Night Shift → Practice with Eleven**, or press
+**T** and choose **Night Shift · Practice flight**. Pick Long, Short or
+Flat for ten historical one-minute Phoenix SOL-PERP candles. If you break
+even or better, each gate gives you ten seconds instead of eight.
+
+Choose **Fly in Free Roam 3D**. Tap, drag or steer with WASD or the
+arrow keys. Press **E** to follow the guide. This practice flight places
+no live orders and grants no inherited skill.
+
 Open [Night Shift](https://perpimons.com/game#night-shift) and meet a pilot. Your ten
 practice decisions affect how much time you get to fly through the gates.
 If you have a [verified passport](https://perpimons.com/terms#shift-passport), open
@@ -554,7 +563,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100a.json).
+
+Fly with Eleven in [Night Shift](#night-shift) after ten practice decisions.
+
+[Release 100](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100.json)
 
 Check a [Dead Drop](#dead-drop) charge again after closing the Free Roam desk.
 

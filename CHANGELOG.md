@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 100a](profile/desk-2026-12-29-r100a.json) · Fly with Eleven over Phoenix City
+
+Choose **Night Shift → Practice with Eleven** in [Free Roam](profile/README.md#night-shift).
+Pick Long, Short or Flat over ten historical SOL-PERP candles. Finish at
+$0 or above to get ten seconds at each gate instead of eight.
+
 ### [Release 100](profile/desk-2026-12-29-r100.json) · Clear an outdated Dead Drop exit hint
 
 Closing **Free Roam → SOL-PERP** now clears the **Dead Drop · Exit ready**
