@@ -211,6 +211,9 @@ after signing. Never send tokens to an address to unlock an item.
   Builder plot, that brings your three free slots to 12. Five pilots can
   raise an island at Mist Harbor by winning practice calls at the beacon.
   Land earns no income.
+- **Weapons and upgrades.** Equip Arc Lance EX at Vesper Steps to hit up
+  to three more targets per shot. Flux capacitor cuts reload time by 20%
+  in the Scorched Lands.
 
 ### Daily Liquidator
 

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Try workshop gear at Vesper Steps
+
+Open the [workshop](profile/README.md#perpi-workshop) to check weapon
+and upgrade prices. Equip Arc Lance EX at Vesper Steps to hit up to
+three more targets per shot. Flux capacitor cuts reload time by 20%.
+
 ### Expand a world at Sky Ridge
 
 Choose **Land → Open Player worlds** in the [workshop](profile/README.md#perpi-workshop).
