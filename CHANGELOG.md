@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 90](profile/desk-2026-12-29-r90.json) · Sky Arena at Pier 09
+
+Beam up from Phoenix Square in [Frontier](profile/README.md#frontier)
+for a free-for-all with two to four pilots. Sprint and slide with Walker
+or glide above the deck with Hover. Each class carries two weapons.
+Switch between them as you fight and take cover to recharge your shield.
+
+Watch a match from the gallery or try **Solo practice** against a drone.
+After the match, see the standings on the podium. Choose **Beam down**
+in the hangar to return to Phoenix Square.
+
 ### [Release 89](profile/desk-2026-12-29-r89.json) · Private sprints in District Duels
 
 In Classic city, challenge a nearby pilot and select **Private sprint**
