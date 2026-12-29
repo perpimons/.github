@@ -7,6 +7,19 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 78](profile/desk-2026-12-29-r78.json) · Smoother movement in Free Roam and the Scorched Lands
+
+In [Free Roam](https://perpimons.com/game), watch another pilot take a corner.
+Their footsteps now arrive between full plaza updates. The game adjusts how
+it draws movement as the connection changes and switches back to regular
+requests if the stream drops.
+
+In the Scorched Lands, a quick jump can go out even when movement updates
+are waiting for replies. A stale tap expires during a stall. Pilots in other
+worlds can keep moving while the game saves progress. In World Bosses,
+a queued dodge goes out as soon as the previous reply arrives. Opening a
+group activity directly also skips loading the Classic plaza until you visit it.
+
 ### [Release 77](profile/desk-2026-12-29-r77.json) · Seven skies after dark
 
 Watch the lights of the Viaduct Harbor train cross the water, or follow the
