@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 70](profile/desk-2026-12-29-r70.json) · Frontier routes and trading permissions
+
+The [Frontier guide](https://perpimons.com/hatch#frontier) explains the free first hour
+at Copper Pier, practice orders on the Helios yacht and how to open the Chime Vault.
+The game and [live guide](https://perpimons.com/hatch#live) now distinguish individual
+Terminal signatures from the trading permission you grant and revoke for Night Shift.
+
 ### [Release 69](profile/desk-2026-12-29-r69.json) · From Viaduct Harbor to the Scorched Lands
 
 Explore three landscapes on the home page and open the Frontier gallery to see five stops in Phoenix City. The hatchery, trading, token and rewards guides now share the same controls and artwork.
