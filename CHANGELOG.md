@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Check a pet’s Survival progress at the bridge
+
+From 1 January 2027 UTC, open [Beacon Crossing](profile/README.md#beacon-crossing)
+and select **View Survival progress**. Check how a matching position adds
+to the four-hour estimate. The pet still needs a settled day to earn armor.
+
 ### [Release 105](profile/desk-2026-12-29-r105.json) · Fly to the tower for free
 
 Open [Beacon Crossing](https://perpimons.com/game#beacon-crossing) and
