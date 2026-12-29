@@ -225,7 +225,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r70.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r71.json).
+Release 71 adds a five-stop city atlas, new pilot gear and four woven rugs.
+See how a practice fill, oil and rest unlock Fault Surveyor in the [trailer](https://perpimons.com/).
+
+[Release 70](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r70.json)
+
 Read the [Frontier sailing guide](https://perpimons.com/hatch#frontier) and check [Night Shift permissions](https://perpimons.com/hatch#live).
 
 [Release 69](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r69.json) added three landscapes and a Frontier gallery to the home page.

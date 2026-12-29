@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 71](profile/desk-2026-12-29-r71.json) · Pilot equipment and the Frontier atlas
+
+Pick a stop on the [Frontier atlas](https://perpimons.com/#district) to see the city
+from street level. The new films show how a practice fill earns eight points and
+how oil and rest unlock the first set of armor.
+
+The hatchery has four woven rugs, starting with the arches of Viaduct Harbor.
+Look for the same pilot equipment in the wardrobe, on postcards and in flight.
+Frontier crews have new helmets, and the salvage, forge and rescue tools now
+show the working parts that pilots use.
+
 ### [Release 70](profile/desk-2026-12-29-r70.json) · Frontier routes and trading permissions
 
 The [Frontier guide](https://perpimons.com/hatch#frontier) explains the free first hour
