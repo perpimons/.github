@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 95](profile/desk-2026-12-29-r95.json) · Dead Drop runner charges
+
+In [Dead Drop](profile/README.md#dead-drop), a practice Long or Short
+charges your exit for free. A verified fill through the optional live
+desk can give you the same charge for 24 hours. Select it before you
+create or join a chase as a runner. Live orders risk real USDC.
+
 ### Get a private Scout Flight report
 
 In [Scout Flights](profile/README.md#scout-flights), signed-in pilots can

@@ -339,11 +339,26 @@ sign separately to revoke access. Closing the game does neither.
 
 ### Dead Drop
 
-Under **Menu → District duels**, sign in and open **Dead Drop**. Share the
-chase code privately with two friends. Two runners have a minute to place
-simulated SOL trades. The first long or short powers the exit. A profitable
-finish also powers one piece of equipment. The hunter picks a runner and
-a counter before the reveal. No player funds or rewards are involved.
+For a three-player chase, sign in and open **Menu → District duels → Dead Drop**.
+Choose **Create chase** and share the eight-character code privately with
+two friends. One selects **Join as B** and the other **Join as hunter**.
+Keep the original tab open. Entry is free and there’s no cash prize.
+
+Both runners have a minute to make simulated SOL trades. Your first
+practice Long or Short charges your exit for free. A practice profit at
+the finish powers your chosen equipment. The hunter gets one chance to
+pick a runner and counter their equipment.
+
+**Optional live charge.** Before joining, eligible players can open
+**Live · SOL-PERP** in Dead Drop. A verified full entry or full close
+through that desk can provide one exit charge for 24 hours. Select it
+before creating or joining a chase as a runner. A finished chase uses it
+even if you lose or carry the decoy. A void releases an unexpired charge.
+It cannot stack with a practice charge or power your equipment.
+
+Live orders are public, require separate wallet approval and risk real
+USDC. A chase never closes your position. Manage it in **Terminal → Live**.
+Read the [Dead Drop rules](https://perpimons.com/terms#dead-drop).
 
 ### District Duels
 
@@ -455,7 +470,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r94.json)
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r95.json).
+
+Dead Drop added a runner charge for verified Phoenix fills.
+
+[Release 94](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r94.json)
 
 In [Daily Liquidator](#daily-liquidator), yesterday’s SOL candles set Moonveil’s attack pattern.
 
