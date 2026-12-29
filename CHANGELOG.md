@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 82](profile/desk-2026-12-29-r82.json) · Refresh cached artwork and repair the landing pad
+
+The epoch views, Frontier guide and films now load under a fresh version.
+An older server can no longer cache its paintings under an incoming art
+version during rollout. Classic also draws the sides of the octagonal
+landing pad under its painted deck.
+
 ### [Release 81](profile/desk-2026-12-29-r81.json) · Seven worlds from the window to the street
 
 Choose an epoch in the hatchery and follow the view outside. Look for the
