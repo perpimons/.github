@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### When the Solar Regent Heart appears
+
+The [Frontier guide](profile/README.md#frontier) now follows the phase
+counter at the Temple of Noon. It also explains when to land a hit and
+how close to stay for the daily reward.
+
 ### [Release 86](profile/desk-2026-12-29-r86.json) · Fight the Solar Regent Heart
 
 Choose two of nine weapons at the Scorched Lands armory. Hold the
