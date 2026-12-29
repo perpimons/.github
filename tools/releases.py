@@ -17,6 +17,8 @@ RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0
 ASSET = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+")
 ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
           "terms.html": "/terms", "privacy.html": "/privacy"}
+ROOM_ART = re.compile(r"landing-art/(?:(?:loft|belvedere|atelier)(?:-night)?|reef|"
+                      r"(?:decor|view|preview|postcard|rock-egg|practice-recap)-[a-z0-9-]+)\.webp")
 
 
 def archive():
@@ -67,6 +69,21 @@ def compare(before, after):
             print(f"  {name}")
 
 
+def art_paths(html, names):
+    # The room loader shares the title landscape's version across its generated image URLs.
+    tags = re.findall(r'\b(?:src|href)=["\'](room-activities\.js|landing-art/view-starfall\.webp)'
+                      r'([^"\']*)["\']', html)
+    queries = {query for _, query in tags}
+    if not queries or queries == {""}:
+        return {}
+    if len({name for name, _ in tags}) != 2 or len(queries) != 1:
+        raise ValueError("Inconsistent room artwork versions in game.html")
+    query = queries.pop()
+    if not re.fullmatch(r"\?v=[A-Za-z0-9_-]{1,64}", query):
+        raise ValueError("Invalid room artwork version in game.html")
+    return {name: name + query for name in names if ROOM_ART.fullmatch(name)}
+
+
 def check(name, expected):
     connection = HTTPSConnection("perpimons.com", timeout=15)
     try:
@@ -78,10 +95,15 @@ def check(name, expected):
         if response.status != 200:
             raise ValueError(f"{name} returned HTTP {response.status}")
         digest = hashlib.sha256()
+        page = bytearray()
         while chunk := response.read(65536):
             digest.update(chunk)
+            if name == "game.html":
+                page.extend(chunk)
         if digest.hexdigest() != expected:
             raise ValueError(f"{name} SHA-256 mismatch, expected {expected}, got {digest.hexdigest()}")
+        if name == "game.html":
+            return page.decode()
     except (HTTPException, OSError) as exc:
         raise ValueError(f"Cannot fetch {name} ({type(exc).__name__})") from exc
     finally:
@@ -92,8 +114,11 @@ def verify(latest):
     raw = (PROFILE / latest).read_bytes()
     entries = files(raw)
     check("release.json", hashlib.sha256(raw).hexdigest())
+    page = check("game.html", entries["game.html"]) if "game.html" in entries else ""
+    art = art_paths(page, entries)
+    paths = {art.get(name, name): digest for name, digest in entries.items() if name != "game.html"}
     with ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(check, entries, entries.values()))
+        list(pool.map(check, paths, paths.values()))
     print(f"Verified {latest} and {len(entries)} public files on perpimons.com")
 
 

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Verify the artwork you see in the game
+
+Run [the release checker](README.md#compare-releases) with `--live` to check the
+version of each room and landscape image the game requests. Older copies can
+remain in caches at addresses without a version.
+
 ### [Release 68](profile/desk-2026-12-29-r68.json) · From the hatchery to Lantern Deep
 
 Pick an epoch to change the view from the hatchery, studio and terrace.
