@@ -246,7 +246,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r77.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r78.json).
+Follow a friend through [Free Roam](https://perpimons.com/game) to see their turns sooner. A jump that expires during a connection stall no longer fires on recovery.
+
+[Release 77](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r77.json)
+
 Open the epoch picker in the [hatchery](https://perpimons.com/game) to compare
 all seven landscapes by day and night. Select a painting to see it full size.
 
