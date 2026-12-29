@@ -87,7 +87,18 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
-In Phoenix Square, step onto the **Sky Arena** pad and choose **Beam up**.
+[Sky Arena](https://perpimons.com/game#sky-arena) is a first-person PvP arena
+above Phoenix City. You need a browser with WebGL enabled.
+After hatching, use **Sky Arena** in the room menu
+to walk to the pad in the current world. Choose **Beam up** and open the
+hangar terminal. Two to four pilots compete on Pier 09. First to 15
+eliminations wins, or take the lead when four minutes are up.
+
+For the **30 December 2026 community playtest**, select **Join event**
+from 12:55 UTC. Matches start automatically from 13:00. Return to the
+terminal between rounds. The queue closes at 13:30 UTC.
+
+You can also play a regular match at any time.
 At the hangar terminal, choose **Walker** or **Hover** for the match and
 select **Create game**. Friends in the same world choose **Join**, then
 **Accept seat**. Once everyone is ready, the host selects **Start match**.
@@ -470,7 +481,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r95.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r96.json).
+
+Follow the Sky Arena countdown in [Frontier](#frontier) to join a community match.
+
+[Release 95](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r95.json)
 
 Dead Drop added a runner charge for verified Phoenix fills.
 
