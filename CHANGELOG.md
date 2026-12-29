@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 74](profile/desk-2026-12-29-r74.json) · Aurora Rally
+
+Open [Community events](https://perpimons.com/game#aurora-rally) to check the
+rally schedule. Predict whether the next sample SOL price will rise or fall.
+Your call helps light the aurora and unlocks the Signal Runner outfit on your
+first accepted prediction, even if you miss. Save the group photo at the finale.
+
 ### [Release 73](profile/desk-2026-12-29-r73.json) · Inside the hatchery
 
 Spend points from a filled practice order on a tide gauge, a diver’s locker or

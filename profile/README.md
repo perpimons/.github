@@ -63,6 +63,23 @@ and the Ember bell to the east. Touch the seal to reach Lumen Hollow, then
 go through the South Gate to the Scorched Lands. Buying gear is optional.
 Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
+### Aurora Rally
+
+Open [Menu → Community events](https://perpimons.com/game#aurora-rally) to check
+the schedule. The lobby opens 15 minutes before a rally. Up to 48 pilots can join,
+including guests. The SOL prices are simulated. You need no wallet.
+The rally places no orders and pays no money.
+
+Choose **Up** or **Down** in the first 20 seconds of each round. The next 10 seconds
+show the result. A correct call adds three energy to the aurora and a miss adds one.
+Your first accepted call unlocks **Signal Runner**, regardless of the group’s score.
+Choose **Wear for photo** for the rally or equip the outfit in Frontier under
+**Quests → Skins → Travel wardrobe**.
+
+Contributors can save the group photo during the finale and for 24 hours afterward.
+Other players can [save and share the picture](https://perpimons.com/privacy#aurora-rally)
+with your pet in it, even if you leave. Names and wallet addresses stay out of the picture.
+
 ### Player worlds
 
 Open [Classic city → Worlds](https://perpimons.com/game#worlds) and choose **Create world**.
@@ -229,7 +246,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r73.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r74.json).
+Make a practice call in [Aurora Rally](#aurora-rally) to unlock Signal Runner.
+
+[Release 73](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r73.json)
+
 The workshop has twenty new designs for your room. Try a tide gauge and dive
 lights, or pair a frost bonsai with the Starfall pod.
 
