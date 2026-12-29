@@ -548,10 +548,18 @@ It cannot confirm liquidation, close a position or change your practice pet.
 ## Trading with real funds
 
 Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
-**Terminal → Live**. SOL-PERP, BTC-PERP and ETH-PERP can accept new entries when enabled. Check availability before depositing. Other wallets can use the read-only account view. Use your own USDC
+**Terminal → Live**. Check availability before depositing. New BTC-PERP
+and ETH-PERP entries are closed. SOL-PERP is open to eligible players.
+Other wallets can use the read-only account view. Use your own USDC
 for collateral and SOL for fees and any registration rent. Review and sign every action separately.
 The desk supports registration, deposit, long or short entry, full reduce-only exit and withdrawal.
-Check current availability in the game. If the desk cannot manage your position, use [Phoenix](https://www.phoenix.trade/trade).
+The manual desk supports one open position. Close it in full before
+switching markets. Check the [order guide](https://perpimons.com/hatch#orders)
+for size increments and cross-margin risk. If the desk cannot manage your
+position, use [Phoenix](https://www.phoenix.trade/trade).
+
+Only SOL-PERP counts for Dead Drop charges, world goals and fill replays.
+Survival and live Night Shift also use SOL-PERP only.
 
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
 to Phoenix fees. Manual trades earn no PERPI. No game token is required.
