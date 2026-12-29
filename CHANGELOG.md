@@ -41,6 +41,13 @@ share the selected skyline.
 
 Practice fills still earn points for your room. Changing the view is free.
 
+### [Release 76b](profile/desk-2026-12-29-r76b.json) · Check a pending payment
+
+In **Player profile → Private wallet**, payment reviews expire after 45 seconds.
+If another tab changes the receipt, the wallet locks. Reopen it in the original
+browser on the same network and choose **Refresh** to check the payment before
+considering another attempt.
+
 ### [Release 76a](profile/desk-2026-12-29-r76a.json) · Restore a world together
 
 In [Player worlds](https://perpimons.com/game#worlds), add a piece and choose
