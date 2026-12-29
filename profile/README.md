@@ -225,8 +225,10 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r66.json).
-The shop keeps your selection as your balance updates.
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r67.json).
+Explore the rebuilt Harbor Exchange in Frontier or Classic. Each district keeps its existing routes.
+
+[Release 66](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r66.json) keeps your shop selection in place as your balance updates.
 
 [Release 65](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r65.json) combined room and Frontier points. Your first practice fill each UTC day
 earns 8 points, the next 10 earn 1 each, and oil and rest add 2 more.
