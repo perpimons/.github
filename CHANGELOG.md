@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Get a private Scout Flight report
+
+In [Scout Flights](profile/README.md#scout-flights), signed-in pilots can
+request a Telegram summary of one solo flight where available. After the
+tenth turn, check the message for your finds and total signal.
+
 ### Set limits for live agent proposals
 
 In **Survival mining → My wallet → Agent proposals**, set an expiry,
