@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Check a market before depositing
+
+Open **Terminal → Live** to see which markets accept new positions.
+The [order guide](https://perpimons.com/hatch#orders) shows the size
+increments, shared collateral and full-close rule. A practice close
+leaves a live position open.
+
 ### [Release 103](profile/desk-2026-12-29-r103.json) · Light the city trails with practice trades
 
 In [Free Roam](profile/README.md#frontier), press **G** or choose **Open Gates**.
