@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Check a pending Phoenix receipt after a disconnect
+
+If you lose the connection after signing a [Dead Drop](profile/README.md#dead-drop) order,
+reopen **Live receipt · SOL-PERP** in the same tab. The desk checks the
+original transaction without placing another order.
+
 ### [Release 97](profile/desk-2026-12-29-r97.json) · Race the agents in Dead Drop
 
 Choose **Race the agents** in [Dead Drop](profile/README.md#dead-drop).

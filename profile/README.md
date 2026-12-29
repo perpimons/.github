@@ -381,6 +381,11 @@ Live orders are public, require separate wallet approval and risk real
 USDC. A chase never closes your position. Manage it in **Terminal → Live**.
 Read the [Dead Drop rules](https://perpimons.com/terms#dead-drop).
 
+If the connection drops after you sign, reopen **Live receipt · SOL-PERP**
+in the same tab. Choose **Check again** if the receipt is still pending.
+Don’t send the order again. After a void or a change in another tab,
+check the available charge and select it again before joining.
+
 ### District Duels
 
 Meet another pilot in the same Classic city epoch. Open their profile and
