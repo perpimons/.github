@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 76](profile/desk-2026-12-29-r76.json) · Three rooms above the harbor
+
+Watch the market at the curved hatchery window. Your practice fills still earn
+points for furnishings. In the studio, a mechanical arm holds a fin above the
+paint bench. Tap the illuminated blueprint to fit a wrap. Out on the terrace,
+tap the departure gate or its Free Roam label to head into the city.
+
+Each room has its own day and night lighting. Change the epoch to see another
+landscape through the windows and the open gate. On small screens the wardrobe,
+drafting table and boarding pad stay clear of the controls.
+
 ### [Release 75](profile/desk-2026-12-29-r75.json) · Homepage spacing
 
 Each [homepage](https://perpimons.com/#hatchery) section now has even spacing
