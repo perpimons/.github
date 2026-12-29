@@ -13,7 +13,7 @@ from http.client import HTTPException, HTTPSConnection
 from pathlib import Path
 
 PROFILE = Path(__file__).resolve().parents[1] / "profile"
-RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0-9]*))?\.json")
+RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0-9]*)([a-z]?))?\.json")
 ASSET = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+")
 ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
           "terms.html": "/terms", "privacy.html": "/privacy"}
@@ -34,8 +34,8 @@ def archive():
             continue
         if path.is_symlink() or not path.is_file():
             raise ValueError("Expected a regular release file")
-        kind, day, revision = match.groups()
-        entries.append((date.fromisoformat(day), int(revision or 1), kind == "desk", path.name))
+        kind, day, revision, suffix = match.groups()
+        entries.append((date.fromisoformat(day), int(revision or 1), suffix or "", kind == "desk", path.name))
     return [entry[-1] for entry in sorted(entries)]
 
 

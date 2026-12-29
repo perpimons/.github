@@ -30,6 +30,21 @@ Your guest pet and room stay in this browser. Online modes keep [separate record
 To keep your pet across devices, sign in with a Solana wallet. If your profile has no pet,
 choose **Bring [pet name] to this profile**.
 
+### Private wallet
+
+Where available, sign in with a Solana account and open **Player profile → Private wallet**.
+Devnet uses test assets. Mainnet uses real funds and alpha software. This balance
+is separate from practice points, Phoenix collateral and Survival rewards.
+
+Both wallet addresses, the fee and the transaction signature stay public.
+Deposits and withdrawals also show the asset and amount. Check the
+[transfer terms](https://perpimons.com/terms#rings) and confirm the network,
+token, amount and full address with the recipient.
+
+Receiving by username requires registration and [address lookup](https://perpimons.com/privacy#rings)
+on that network. Lookup starts off. If you enable it, signed-in players who
+know your username can find your address. Changing your name turns lookup off.
+
 ### Solo missions
 
 Hatch a pet and open the room menu. The solo missions use sample prices and save
@@ -268,6 +283,10 @@ all seven landscapes by day and night. Select a painting to see it full size.
 
 Visit the [hatchery](https://perpimons.com/game), try a wrap at the studio bench,
 or take the gate on the terrace to Free Roam.
+
+[Release 75a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r75a.json)
+
+See [Private wallet](#private-wallet) for networks, transfer visibility and username lookup.
 
 [Release 75](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r75.json)
 
