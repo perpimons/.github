@@ -87,6 +87,15 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
+In Phoenix Square, step onto the **Sky Arena** pad and choose **Beam up**.
+At the hangar terminal, choose **Walker** or **Hover** for the match and
+select **Create game**. Friends in the same world choose **Join**, then
+**Accept seat**. Once everyone is ready, the host selects **Start match**.
+
+Choose **Roam hangar** to explore while you wait. Press **E** to reopen
+the ready room away from the return pad. **Beam down** takes you back
+to Phoenix Square and releases your seat.
+
 Meet a friend at Copper Pier in the same Free Roam world. Press **F** or
 tap **Board** to join their two-seat skiff or five-seat yacht. Open the helm
 and choose **Crew & chat**. The pilot can select **Give helm** beside a
@@ -347,7 +356,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r89.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r90.json).
+
+Take the lift in [Frontier](#frontier) to play Sky Arena at Pier 09
+or watch a match from the gallery.
+
+[Release 89](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r89.json)
 
 In [District Duels](#district-duels), private sprints keep both pilots’
 moves hidden until the bell.
