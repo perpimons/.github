@@ -618,7 +618,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r101.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r102.json).
+
+Check the room artwork with the [release checker](https://github.com/perpimons/.github#compare-releases).
+
+[Release 101](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r101.json)
 
 Compare a practice fill in the [PERPI workshop](#perpi-workshop).
 
