@@ -25,6 +25,11 @@ Approach the pier at Compass Wreck in third person. The camera moves
 closer when a stone support would block your view of the boat and pulls
 back again under the open arch.
 
+### Read the district name while sailing
+
+Sail into another district in Free Roam on desktop. The arrival title
+now appears below the helm, leaving the controls in view.
+
 ### [Release 83](profile/desk-2026-12-29-r83.json) · Sail with a friend
 
 Meet at a dock in [Free Roam](https://perpimons.com/game). Press **F** or tap
