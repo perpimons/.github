@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 67](profile/desk-2026-12-29-r67.json) · Phoenix City
+
+Frontier and Classic now share ceramic towers, graphite fittings and illuminated route markers.
+The atlas, quest panels and touch controls have new layouts. Seven illustrated city scenes
+let you keep exploring when 3D graphics are unavailable.
+
 ### [Release 66](profile/desk-2026-12-29-r66.json) · Room shop selection
 
 You can select a furnishing while your points refresh. The shop keeps your
