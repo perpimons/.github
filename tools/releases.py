@@ -20,7 +20,7 @@ ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
 VERSIONED_ART = re.compile(
     r"landing-art/(?:(?:cosmic-trailer|hatchery-playthrough|phoenix-city)\.mp4|social-card\.png|"
     r"(?:(?:loft|belvedere|atelier)(?:-night)?|reef|"
-    r"(?:decor|view|preview|postcard|rock-egg|practice-recap|yard|frontier)-[a-z0-9-]+)\.webp)"
+    r"(?:decor|view|preview|postcard|rock-egg|practice-recap|yard|frontier|rock-city)-[a-z0-9-]+)\.webp)"
 )
 
 

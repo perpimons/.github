@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 81](profile/desk-2026-12-29-r81.json) · Seven worlds from the window to the street
+
+Choose an epoch in the hatchery and follow the view outside. Look for the
+saltworks in Saltglass Basin, the cliff furnaces in Ember Kilns and the
+telescope above Cloud Observatory. Each world has its own day and night
+paintings, machinery, street surfaces and light over the Scorched Lands.
+
+The room clock and Free Roam now share your choice of day or night. Frontier
+also remembers Auto and Sunset. On the illustrated map, tap the stone terrace
+to move. The title scenes, room views, activity screens and player guide
+carry the same landscapes.
+
 ### Tune the camera in Phoenix City
 
 Open **Controls** in Free Roam to change how quickly the camera turns
