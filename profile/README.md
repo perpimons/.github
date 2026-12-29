@@ -105,8 +105,13 @@ Choose a second gun you own and tap **Set reserve**. Switch with **V**,
 the mouse wheel or the reserve button. Both weapons share power cells
 but keep separate magazines.
 
-At the Temple of Noon, breaking the Solar Regent’s armor starts the
-second phase. Watch for the flying Heart and jump its shock wave.
+At the Temple of Noon, fight through the Solar Regent’s three numbered
+phases. Break its frame to expose the flying Heart. Jump the shock wave
+and move clear of marked strikes.
+
+To earn 36 game points, use your own gear, land a hit in the last
+18 seconds and stay within 105 m of the Heart when it falls. You can earn
+this reward once per UTC day across all worlds. Trial gear earns no points.
 
 Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
