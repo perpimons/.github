@@ -123,6 +123,28 @@ mainnet. If you return to your flight while the order is pending, choose
 Live trades are public onchain, incur fees and put real USDC at risk.
 Leaving a world keeps positions open. Trading is optional and earns no tokens.
 
+#### Shared goals
+
+In the editor, place a piece and choose **Goals → Add goal**. Pick a change
+such as raising an island or restoring a hatchery. Set a target of 1–12 pilots.
+Use **Preview goal** and win a practice call to see the result for free.
+Previews and saved editions leave public progress unchanged.
+
+In a published edition, each pilot can contribute once. A correct practice call
+counts as much as a verified live SOL-PERP entry or full close at that beacon.
+Trade size and leverage give no extra credit. If a live receipt is pending,
+check the original receipt before leaving. Never repeat a trade to claim credit.
+
+A price gate waits for a fresh SOL mark during a visit. **Market weather** uses
+funding for wind, open interest for passing ships and volatility for rain.
+A fast move can open a temporary flight lane.
+
+Open **Pilot log, portals & replays** in the atlas. Two hosts can approve a
+portal between their restored worlds. A host can also share a completed or
+recalled SOL Night Shift as a ten-candle practice replay. Earned flight skills
+work without a signature. The optional Solana passport makes the wallet and
+skill flags public and costs a network fee.
+
 ### Battle Board
 
 Play [ten sample SOL candles](https://perpimons.com/battle) against Pilot Brass or a recorded
@@ -278,6 +300,10 @@ Follow a friend through [Free Roam](https://perpimons.com/game) to see their tur
 
 Open the epoch picker in the [hatchery](https://perpimons.com/game) to compare
 all seven landscapes by day and night. Select a painting to see it full size.
+
+[Release 76a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76a.json)
+
+Try a free [world goal](#player-worlds) preview before publishing.
 
 [Release 76](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76.json)
 

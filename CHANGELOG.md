@@ -41,6 +41,14 @@ share the selected skyline.
 
 Practice fills still earn points for your room. Changing the view is free.
 
+### [Release 76a](profile/desk-2026-12-29-r76a.json) · Restore a world together
+
+In [Player worlds](https://perpimons.com/game#worlds), add a piece and choose
+**Goals → Add goal → Preview goal**. Call the next move in practice to see a
+viaduct rebuild or a storm clear. Publish a goal for up to twelve pilots to
+complete together. Visit **Pilot log, portals & replays** to connect restored
+worlds, review flight skills or try a shared Night Shift replay.
+
 ### [Release 76](profile/desk-2026-12-29-r76.json) · Three rooms above the harbor
 
 Watch the market at the curved hatchery window. Your practice fills still earn
