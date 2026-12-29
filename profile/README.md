@@ -30,6 +30,19 @@ Your guest pet and room stay in this browser. Online modes keep [separate record
 To keep your pet across devices, sign in with a Solana wallet. If your profile has no pet,
 choose **Bring [pet name] to this profile**.
 
+### Live pet
+
+Open [Live pet](https://perpimons.com/game#live-pet) from the home page
+or the room menu. Enter the Survival owner’s public Solana address and
+choose **View pet**. No sign-in or signature is needed. PublicNode receives
+your IP address and the public account lookups.
+
+The pilot reflects the dedicated Survival account. The side light turns
+mint for a long, coral for a short and blue for a flat position. Check the
+credited days and the qualifying time recorded at the last update.
+Refresh after a position changes. The reading expires within a minute.
+Viewing a pet gives you no control over it or its funds.
+
 ### Private wallet
 
 Where available, sign in with a Solana account and open **Player profile → Private wallet**.
@@ -496,7 +509,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r97.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r98.json).
+
+See a Survival pilot’s recorded position in [Live pet](#live-pet).
+
+[Release 97](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r97.json)
 
 Try a one-minute practice race in [Dead Drop](#dead-drop).
 
