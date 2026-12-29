@@ -246,7 +246,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r79.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r80.json).
+Preview an epoch on a phone in landscape and the health gauge stays visible
+beside the room clock.
+
+[Release 79](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r79.json)
+
 In the [hatchery](https://perpimons.com/game), open the epoch picker and
 look for the red train crossing Viaduct Harbor by day.
 
