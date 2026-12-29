@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 84](profile/desk-2026-12-29-r84.json) · New crossings in all seven epochs
+
+Walk through Harbor Exchange in [Frontier](https://perpimons.com/game).
+In Ember Kilns, cross the lava channel between the furnaces. In Canopy
+Exchange, follow the central walk between two ravines. Switch to Coral Tidelocks
+and take the staggered bridges past the falls.
+
+Every epoch now has its own street plan in both Classic and Frontier.
+Frontier also opens two covered passages in each of the nine waterfront
+districts. Look inside the workshops, climb the Vesper Steps or head out
+to the new gantries in the Scorched Lands.
+
 ### [Release 83](profile/desk-2026-12-29-r83.json) · Sail with a friend
 
 Meet at a dock in [Free Roam](https://perpimons.com/game). Press **F** or tap
