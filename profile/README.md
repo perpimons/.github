@@ -541,7 +541,9 @@ real funds and incurs network fees.
 
 In **Terminal → Live**, select **View project account** for a read-only look at the project's
 Flight account without connecting a wallet. Choose **View Phoenix account** for your connected
-wallet, or **View risk only** on the signed-in trading desk. The visor reflects Phoenix risk tiers.
+wallet, or **View risk only** on the signed-in trading desk. With an open
+position, check the market symbol and size in its own units against the
+receipt. The visor reflects Phoenix risk tiers.
 It cannot confirm liquidation, close a position or change your practice pet.
 [Check the account source and mainnet receipts](https://perpimons.com/stats#live-account).
 

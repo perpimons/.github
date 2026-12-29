@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Read the market on your risk screen
+
+In **Terminal → Live**, choose **View risk only**. The [account view](https://perpimons.com/stats#live-account)
+follows your open position. Check its market and size against the receipt
+before placing another order.
+
 ### Check a market before depositing
 
 Open **Terminal → Live** to see which markets accept new positions.
