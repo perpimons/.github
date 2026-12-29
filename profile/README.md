@@ -99,6 +99,15 @@ practice order fills. Each crew member keeps a separate position.
 Sail to Vesper Steps. Inside the Chime Vault, ring the Tide bell to the west
 and the Ember bell to the east. Touch the seal to reach Lumen Hollow, then
 go through the South Gate to the Scorched Lands. Buying gear is optional.
+
+Spend points from practice fills at Sora’s **Armory** in Vesper Steps.
+Choose a second gun you own and tap **Set reserve**. Switch with **V**,
+the mouse wheel or the reserve button. Both weapons share power cells
+but keep separate magazines.
+
+At the Temple of Noon, breaking the Solar Regent’s armor starts the
+second phase. Watch for the flying Heart and jump its shock wave.
+
 Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
 ### Aurora Rally
@@ -311,7 +320,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r85.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r86.json).
+In the [Scorched Lands](https://perpimons.com/game), bring two weapons to the
+Temple of Noon. Scroll, press **V** or tap the reserve weapon to switch.
+Each magazine keeps the rounds you left in it.
+
+[Release 85](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r85.json)
+
 Board a skiff in [Frontier](#frontier) to see the passenger controls.
 Anyone who joins the crew can read recent messages in **Crew & chat**.
 
