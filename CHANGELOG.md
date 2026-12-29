@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 94](profile/desk-2026-12-29-r94.json) · Daily Liquidator
+
+Yesterday’s SOL chart sets the attacks in [Daily Liquidator](https://perpimons.com/game#daily-liquidator).
+Read the next candle, dodge Moonveil in three lanes and time your parry to
+finish faster. Fight alone or with up to three other pilots. A flawless win
+unlocks Breakwater fins. Guests can play without a wallet.
+
 ### [Release 93](profile/desk-2026-12-29-r93.json) · Scout Flights, Perpimon Passport and Trading Copilot
 
 Give your pet a turn limit in [Scout Flights](https://perpimons.com/game#scout-flights).

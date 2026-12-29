@@ -124,6 +124,22 @@ this reward once per UTC day across all worlds. Trial gear earns no points.
 
 Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
+### Daily Liquidator
+
+Open **World Bosses → Daily Liquidator** or [play as a guest](https://perpimons.com/game#daily-liquidator).
+Fight Moonveil solo or start a public crew for two to four pilots. Everyone faces
+the same 24 hourly SOL candles from the last complete UTC day.
+
+A green candle sends a rising surge. Red sends a shockwave. Watch for lasers
+on long wicks and meteors on large moves with heavy volume. An unusually wide
+range puts two lanes in danger. The game uses price and volume to signal a
+cascade. It does not track actual liquidations or place orders.
+
+Tap a safe lane or press **1**, **2** or **3** to reflect three damage.
+Tap **Parry** or press **Space** when the prompt lights up to add two.
+You get one attempt per wave. Keep all five hearts in a winning run to unlock
+**Breakwater fins**. Compare times against crews of the same size until midnight UTC.
+
 ### Aurora Rally
 
 Open [Menu → Community events](https://perpimons.com/game#aurora-rally) to check
@@ -420,7 +436,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r93.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r94.json)
+
+In [Daily Liquidator](#daily-liquidator), yesterday’s SOL candles set Moonveil’s attack pattern.
+
+[Release 93](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r93.json).
 
 Send a pet on [Scout Flights](#scout-flights), check its [passport](#perpimon-passport) and review proposals with [Trading Copilot](#trading-copilot).
 
