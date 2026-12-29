@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### [Release 77](profile/desk-2026-12-29-r77.json) · Seven skies after dark
+
+Watch the lights of the Viaduct Harbor train cross the water, or follow the
+aurora from one relay to the next. All seven epochs have new daylight and
+night paintings. Open the epoch picker to change the light, enlarge a view
+or follow the daily rotation. The hatchery, studio, terrace and Classic city
+share the selected skyline.
+
+Practice fills still earn points for your room. Changing the view is free.
+
 ### [Release 76](profile/desk-2026-12-29-r76.json) · Three rooms above the harbor
 
 Watch the market at the curved hatchery window. Your practice fills still earn

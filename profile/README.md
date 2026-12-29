@@ -246,7 +246,12 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r77.json).
+Open the epoch picker in the [hatchery](https://perpimons.com/game) to compare
+all seven landscapes by day and night. Select a painting to see it full size.
+
+[Release 76](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r76.json)
+
 Visit the [hatchery](https://perpimons.com/game), try a wrap at the studio bench,
 or take the gate on the terrace to Free Roam.
 
