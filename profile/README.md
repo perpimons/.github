@@ -403,6 +403,15 @@ sign separately to revoke access. Closing the game does neither.
 
 ### Dead Drop
 
+In 3D Free Roam, press **T → Find the Dead Drop desk**. At Harbor
+Exchange, press **E** or tap **Enter Dead Drop**. The counter opens in
+Practice. Its Long and Short keys trade simulated SOL and turn off in
+Live. Close the panel near the counter to see the entry prompt again.
+
+Choose the **Chase** drawer or **Start a chase** for the separate lobby.
+A practice trade at the counter does not charge your exit. Make the
+practice trade during the chase to power it for free.
+
 Open **Menu → District duels → Dead Drop → Race the agents** to play
 solo without a wallet. Choose **Long**, **Short** or **Flat** before the
 next full minute of Phoenix SOL-PERP begins. When the minute ends, compare
@@ -563,7 +572,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100a.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100b.json).
+
+Use the [Dead Drop counter](#dead-drop) at Harbor Exchange.
+
+[Release 100a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r100a.json)
 
 Fly with Eleven in [Night Shift](#night-shift) after ten practice decisions.
 
