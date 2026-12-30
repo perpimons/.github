@@ -714,7 +714,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r112.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json).
+
+Check which records are included in [encrypted backups](https://perpimons.com/privacy#retention).
+
+[Release 112](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r112.json)
 
 Verify the shared [room and city artwork](https://perpimons.com/game) with the release checker.
 

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 113](profile/desk-2026-12-30-r113.json) · Check which records are backed up together
+
+Read [Retention and backups](https://perpimons.com/privacy#retention)
+in the Privacy Notice. It now explains which encrypted copies include
+both saved games and manual trading records, and when they expire.
+
 ### Keep receipt checks and exits available on a busy desk
 
 In [Terminal → Live](profile/README.md#trading-with-real-funds), the desk
