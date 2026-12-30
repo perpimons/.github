@@ -398,6 +398,23 @@ Saved lessons never place live orders.
 Use **Inheritance → Reserve for another pet** to pass one lesson to another
 hatchling on this profile. Each pet can inherit once.
 
+### Agents in Free Roam
+
+Choose **Agents** in Free Roam or press **I**. Your practice controls open beside your pilot.
+Start with Pilot Radio, train in Pilot School, face a rival in Agent Arena or teach a move in Living Memory.
+You can also send a scout, open your Perpimon Passport, check a proposal with Trading Copilot
+and edit strategies in Agent Studio. Close the controls to return to the same spot.
+
+### Pilot Radio
+
+[Open Pilot Radio](https://perpimons.com/game#pilot-radio) to trade three sample minutes of SOL together.
+Choose **Long**, **Flat** or **Short**, or hand one minute to your pet. Confirm to reveal the move.
+Watch the wingman beside you. A violet pulse means your pet took the controls.
+Your pet uses the strategy it had when you locked the first move. The next coach sets a new goal based on how you did.
+
+Compare the team result after fees with what your pet would have made alone over the same minutes.
+**Play again** replaces the results and picks up your latest strategy. No wallet or live orders.
+
 ### Pilot School
 
 Open [Pilot School](https://perpimons.com/game#pilot-school) and tune in to Keel.
@@ -756,7 +773,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r116.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r117.json).
+
+Share three practice decisions with your pet in [Pilot Radio](#pilot-radio).
+
+[Release 116](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r116.json)
 
 See [Release 115](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r115.json) for Cloudbreak in Sky Arena.
 

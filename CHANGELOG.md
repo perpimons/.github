@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 117](profile/desk-2026-12-30-r117.json) · Trade as a team in Pilot Radio
+
+Choose **Agents** or press **I** in Free Roam to open all eight [practice activities](profile/README.md#agents-in-free-roam).
+In [Pilot Radio](https://perpimons.com/game#pilot-radio), decide who takes each of three practice rounds.
+Make the call yourself or hand it to your pet. See where taking over helped or cost you
+by comparing each round with the same pet trading solo.
+
 ### Follow a Practice position from Harbor Exchange to the Terminal
 
 Try the [NVDA exercise](https://perpimons.com/hatch#terminal) or open
