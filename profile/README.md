@@ -575,6 +575,11 @@ Eligible adults can sign in with a single MetaMask Solana account, open the PC a
 and ETH-PERP entries are closed. SOL-PERP is open to eligible players.
 Other wallets can use the read-only account view. Use your own USDC
 for collateral and SOL for fees and any registration rent. Review and sign every action separately.
+
+If the selected market is paused, the desk may suggest **Live market → SOL-PERP**.
+Switch there to check whether you can deposit USDC for all three markets.
+Changing the selection places no order and leaves paused entries closed.
+
 The desk supports registration, deposit, long or short entry, full reduce-only exit and withdrawal.
 The manual desk supports one open position. Close it in full before
 switching markets. Check the [order guide](https://perpimons.com/hatch#orders)

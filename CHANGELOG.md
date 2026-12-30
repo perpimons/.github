@@ -5,6 +5,14 @@
 Each release link opens the list of browser files and their SHA-256 hashes. The notes describe
 what changed at the time. For current availability, see the [player guide](profile/README.md).
 
+## 30 December 2026
+
+### Find shared USDC deposits when a market is paused
+
+In [Terminal → Live](profile/README.md#trading-with-real-funds), look for the
+SOL-PERP hint if your selected market is paused. It shows where to check
+deposit availability without placing an order.
+
 ## 29 December 2026
 
 ### Match Phoenix fills to the right trader
