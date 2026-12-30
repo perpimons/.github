@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 112](profile/desk-2026-12-30-r112.json) · Keep Phoenix City and the hatchery on the same artwork version
+
+The [game](https://perpimons.com/game) now identifies the same artwork version
+on the title screen and in the room. This lets the release checker verify
+the paintings used when you return from Free Roam.
+
 ### [Release 111](profile/desk-2026-12-30-r111.json) · Practice trading with three radio coaches
 
 In [Pilot School](https://perpimons.com/game#pilot-school), lock in a move
