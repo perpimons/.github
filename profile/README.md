@@ -687,7 +687,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r107.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r108.json).
+
+Check when you can leave a [live Night Shift](https://perpimons.com/hatch#live).
+
+[Release 107](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r107.json)
 
 Switch markets at the [Trading Desk in Free Roam](#trading-desk).
 
