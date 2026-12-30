@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 115](profile/desk-2026-12-30-r115.json) · Cloudbreak in Sky Arena
+
+Open the [Sky Arena](https://perpimons.com/game#sky-arena) hangar terminal
+and choose **Cloudbreak**. Two to 24 pilots race to 50 eliminations with
+no time limit. When the leader reaches 30, everyone teams up to defeat the
+Regent’s three forms. Then the race resumes with the same scores.
+
 ### Play Sky Arena after the community playtest
 
 The playtest queue closed at 13:30 UTC. At the [Sky Arena](https://perpimons.com/game#sky-arena)

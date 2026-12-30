@@ -172,13 +172,21 @@ panel, switching to Practice or leaving Free Roam keeps live positions open.
 above Phoenix City. You need a browser with WebGL enabled.
 After hatching, use **Sky Arena** in the room menu
 to walk to the pad in the current world. Choose **Beam up** and open the
-hangar terminal. Two to four pilots compete on Pier 09. First to 15
-eliminations wins, or take the lead when four minutes are up.
+hangar terminal. Pick an arena and choose **Walker** or **Hover**.
 
-At the hangar terminal, choose **Walker** or **Hover**, then **Create game**.
+- **Cloudbreak** takes 2 to 24 pilots. Select **Host Cloudbreak** to start a
+  room. When one pilot reaches 30 eliminations, scoring pauses. Team up
+  to defeat all three forms of the Regent and its escorts. After a
+  five-second countdown, the scores carry over and the first pilot to 50
+  wins. There’s no time limit.
+- **Pier 09** takes 2 to 4 pilots. Select **Create game**. Reach 15
+  eliminations first or hold the lead when four minutes are up.
+
 Friends in the same world select **Join** under **Open games**, then
 **Accept seat**. Once everyone is ready, the host selects **Start match**.
-To play alone, choose **Solo practice**.
+If Cloudbreak is already underway, choose **Spectate event** to watch
+or **Join now** to take an open seat. **Solo practice** lets you train
+against a drone without earning City points.
 
 Choose **Roam hangar** to explore while you wait. Press **E** to reopen
 the ready room away from the return pad. **Beam down** takes you back
@@ -718,9 +726,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r114.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r115.json).
 
-See [Release 113](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json) for the prior version.
+See [Release 114](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r114.json) for the prior version.
+Open the same [Trading Desk](#frontier) from Open Gates or Harbor Exchange.
+
+[Release 113](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json)
+
 Check which records are included in [encrypted backups](https://perpimons.com/privacy#retention).
 
 [Release 112](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r112.json)
