@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 120](profile/desk-2026-12-30-r120.json) · Trained Perpimons
+
+Open [Perpimon agents](https://perpimons.com/game#pet-agent) in your room to review a
+trained pilot or replay ten Sample SOL turns with one you own. [Minting and transfers](profile/README.md#perpimon-agents)
+use real SOL. The pilot’s lessons and XP travel with it. Your private save and signed
+Passport stay with you.
+
 ### Find your practice activities in Free Roam
 
 The [Agents guide](profile/README.md#agents-in-free-roam) now shows how to

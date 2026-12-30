@@ -469,6 +469,22 @@ or recalled. **Share** saves a signed file with achievement counts and a stable 
 code. Another player can check the signature without seeing your wallet or trade log.
 Files from the same pilot can be linked.
 
+### Perpimon agents
+
+Open [Perpimon agents](https://perpimons.com/game#pet-agent) from your room menu,
+Agent Studio or Perpimon Passport. Sign in with MetaMask on Solana to open a pilot you
+own. Choose **Run practice** to see how it handles ten Sample SOL turns. Pick a move
+and choose **Teach & replay** to see how the lesson changes its decisions and results.
+The pilot cannot spend funds or place live orders.
+
+To mint a pilot, save a lesson in Living Memory or finish a Scout Flight with your
+saved pet first. **Review mint** shows the public training record and real SOL cost.
+After minting, training moves to Perpimon agents. A gift or sale transfers the pilot’s
+lessons and XP. Your private save, signed Passport, inventory and wallet access stay
+with you. Check the recipient, price and network fee before signing. Finalized transfers
+are permanent. See [transfer terms](https://perpimons.com/terms#pet-agent) and
+[public training data](https://perpimons.com/privacy#pet-agent).
+
 ### Trading Copilot
 
 Try a [practice proposal](https://perpimons.com/game#trading-copilot). Your pet has $100.
@@ -783,7 +799,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r119.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r120.json).
+
+[Release 119](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r119.json) · Twinfall opens in Sky Arena
 
 [Release 118](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r118.json) · Practice orders across tabs
 
