@@ -150,17 +150,29 @@ for the input you’re editing.
 
 Free Roam opens by default. Tap **Trading Desk** or press **T**. The **G**
 shortcut and Hourkeeper’s Open Gates counter open the same desk. Each visit
-starts in **Practice**. The market buttons show your open sample positions.
+starts in **Practice**. Open **Stocks → NVDA**, check the bid and ask, and
+press **Long**. Fly across the city to see your pilot leave a coral trail.
+Open the desk again and close the position. The most recent open market
+with a trail sets its color. Reduced motion keeps the tint.
 
-Choose SOL, BTC or ETH and press **Long** or **Short**. Move through the 3D
-city after a sample fill to see a cyan BTC or violet ETH trail. The most
-recently traded open BTC or ETH position sets the color. Close both to
-clear it. Reduced motion keeps the color without the moving trail.
+| Practice group | Markets | 3D trail |
+|---|---|---|
+| Crypto | SOL, BTC, ETH | Cyan for BTC, violet for ETH |
+| Stocks | NVDA, AAPL, TSLA | Coral |
+| Metals | GOLD, SILVER | Ice blue |
+| FX | EURUSD, USDJPY | Mint |
 
-Select **Terminal · Orders & history** to manage the same sample market.
-Practice positions using Phoenix prices are separate. A resting entry
-order can reopen a position after you close. Practice triggers run only
-while Terminal Practice is visible.
+The seven new markets use Phoenix perpetual prices. A Practice buy uses
+the best ask and a sell uses the best bid. The mark values the position.
+Fills are simulated and omit depth, fees and funding. **After hours**
+indicates the underlying market is closed. A stale Phoenix quote pauses
+orders on that feed. Crypto in Free Roam Practice uses sample prices.
+
+**Sample** and **Phoenix** keep separate Practice positions. Return to the
+same feed to close. **Terminal · Orders & history** carries over your market
+and feed. Check resting orders after a close because they can reopen a
+position. Practice triggers run only while Terminal Practice is visible.
+Refresh older tabs before editing a saved position.
 
 Look for **Practice · Filled** or **Live · Finalized** when you return
 to the city. These messages also appear without 3D effects.
@@ -737,9 +749,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r115.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r116.json).
 
-See [Release 114](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r114.json) for the prior version.
+See [Release 115](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r115.json) for Cloudbreak in Sky Arena.
+
+[Release 114](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r114.json)
 Open the same [Trading Desk](#frontier) from Open Gates or Harbor Exchange.
 
 [Release 113](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json)
