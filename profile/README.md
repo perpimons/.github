@@ -620,9 +620,10 @@ It cannot confirm liquidation, close a position or change your practice pet.
 
 ## Trading with real funds
 
-Eligible adults can sign in with a single MetaMask Solana account, open the PC and choose
-**Terminal → Live**. Check availability before depositing. New BTC-PERP
-and ETH-PERP entries are closed. SOL-PERP is open to eligible players.
+Eligible adults can trade SOL-PERP, BTC-PERP and ETH-PERP with a single
+MetaMask Solana account. In Free Roam, choose **Open Gates → Live · Real funds**.
+You can also use **Terminal → Live**. Check **Live market** for available
+entries before depositing. All three markets share the same collateral.
 Other wallets can use the read-only account view. Use your own USDC
 for collateral and SOL for fees and any registration rent. Review and sign every action separately.
 

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Trade BTC-PERP and ETH-PERP in Open Gates
+
+Eligible players can now choose BTC-PERP or ETH-PERP alongside SOL-PERP
+in [Terminal → Live](profile/README.md#trading-with-real-funds) or **Open Gates → Live · Real funds**.
+Check the selected market before signing. Practice orders still use simulated funds.
+
 ### Find the practice terminal after hatching
 
 The [first-trade guide](https://perpimons.com/hatch#terminal) now starts
