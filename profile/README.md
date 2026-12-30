@@ -643,6 +643,10 @@ single fill summary that matches your reviewed trader. If it can’t
 verify the fill, check the original receipt and your position before
 placing another order.
 
+When the desk is busy, it reserves capacity for returning traders,
+receipt checks, full closes and withdrawals. If a signed order is still
+pending, use **Check again** on the original receipt. An exit can still fail.
+
 Open **Verified SOL-PERP fills** to see up to ten newly verified SOL-PERP entries
 and full closes from the past seven days across the four manual desks.
 Times show when each fill was verified. Practice and Survival are excluded.
