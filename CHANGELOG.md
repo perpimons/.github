@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Dash forward and adjust your aim in both Sky Arena maps
+
+Try **Solo practice** on Pier 09 or Cloudbreak in [Sky Arena](https://perpimons.com/game#sky-arena).
+Walker can now dash forward on the ground. Turn on **Aim assist** for finer
+control over visible targets. Hip fire kicks up less and Prism Burst fires
+a tighter spread from the hip. Shields now recharge at 25 points per second
+instead of 50 after five seconds without a hit.
+
 ### [Release 115](profile/desk-2026-12-30-r115.json) · Cloudbreak in Sky Arena
 
 Open the [Sky Arena](https://perpimons.com/game#sky-arena) hangar terminal
