@@ -461,7 +461,7 @@ The record permanently links [both wallets and the route](https://perpimons.com/
 [Live Phoenix shifts](https://perpimons.com/terms#shift-trial) use real funds.
 Multiple wallets can run shifts at once, with one shift per wallet subject to capacity.
 A review reserves capacity for up to 55 seconds. Cancel to release it, or approve
-a separate trading signer for that shift. Its permission lasts until you revoke it.
+a separate trading signer for that shift. Its permission lasts until revocation succeeds.
 If the review shows an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
 
@@ -473,9 +473,19 @@ pet ranks momentum, reversal and breakout. It can wait instead of trading.
 Practice shifts never count. Choosing another strategy skips this history.
 
 Each live shift needs fresh approval. Learning cannot extend a grant.
-In **Night Shift → Live · SOL**, **Stop & request exit** asks for an exit.
-Check Phoenix for open orders and positions. Confirm the account is flat and
-sign separately to revoke access. Closing the game does neither.
+By default, stay through closing. **Stop & request exit** requests an exit.
+Check Phoenix for open orders and positions. Once the account is flat,
+sign separately to revoke access.
+
+To run a shift while away, choose **Let my pet trade while I’m away**.
+Review the rent and fees. Sign the grant, then sign a one-use revocation.
+Wait for **Automatic revocation is ready** before leaving. If you cancel
+the second step after granting access, stop and revoke manually.
+
+Keep SOL for fees and leave the nonce account untouched. The service tries
+to close your position and revoke access once the account is flat. Either
+step can fail. On return, read your shift report. Check orders, positions
+and trading permissions on Phoenix. Finish any outstanding recovery yourself.
 
 ### Dead Drop
 
@@ -668,7 +678,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r105.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r106.json).
+
+Review the two signatures for [Night Shift while away](#night-shift).
+
+[Release 105](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r105.json)
 
 Fly across [Beacon Crossing](#beacon-crossing) during the free preview.
 
