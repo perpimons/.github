@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Play Sky Arena after the community playtest
+
+The playtest queue closed at 13:30 UTC. At the [Sky Arena](https://perpimons.com/game#sky-arena)
+hangar terminal, choose **Create game** to host a match for two to four
+pilots, **Join** to take an open seat or **Solo practice** to train alone.
+
 ### [Release 114](profile/desk-2026-12-30-r114.json) · One Trading Desk in Free Roam
 
 Tap **Trading Desk** or press **T**. Open Gates, the **G** shortcut and
