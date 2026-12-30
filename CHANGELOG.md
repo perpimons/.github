@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 109](profile/desk-2026-12-30-r109.json) · Review the overnight option in Night Shift
+
+[Night Shift](https://perpimons.com/game#night-shift) now offers a separate overnight
+review for eligible players. Check the duration and trade limit before signing.
+Existing approvals keep their original limits.
+
 ### [Release 108](profile/desk-2026-12-30-r108.json) · Check when you can leave a live Night Shift
 
 The [homepage](https://perpimons.com/#night-shift) and [live trading guide](https://perpimons.com/hatch#live)
