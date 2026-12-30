@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Keep receipt checks and exits available on a busy desk
+
+In [Terminal → Live](profile/README.md#trading-with-real-funds), the desk
+now reserves room for returning traders, full closes, withdrawals and
+receipt checks during busy periods. Use **Check again** on a pending
+receipt before starting another order.
+
 ### [Release 112](profile/desk-2026-12-30-r112.json) · Keep Phoenix City and the hatchery on the same artwork version
 
 The [game](https://perpimons.com/game) now identifies the same artwork version
