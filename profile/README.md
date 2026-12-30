@@ -551,11 +551,17 @@ the 3D city, choose **Find the Trading Desk**. At Harbor Exchange, press
 **E** or tap **Enter Trading Desk**. Each visit to the counter starts
 in **Practice**.
 
-Choose SOL-PERP, BTC-PERP or ETH-PERP on the market board. Press Long
-or Short to open a simulated position. Watch your pilot react to the fill
-and check the position in the Terminal’s Sample ledger.
+Choose **Metals → GOLD**. The board follows your selected Practice chart.
+Press **Short** to sell at the bid and fly to see an ice blue trail.
+Choose **Terminal · Orders & history** to check the fill and close at the ask.
 
-Choose **Live · USDC** to check your [manual Phoenix account](#trading-with-real-funds).
+For stocks, metals and FX, the Terminal calls the Phoenix feed **Auto**
+and the Sample feed **Simulator**. Wait for a fresh quote to close on Phoenix.
+Switching feeds leaves the original position open. USDJPY uses $1 of
+simulated profit or loss per point per unit. No currency is converted.
+Check the price source in **Fill lab** or on a practice recap.
+
+Choose **Crypto → Live · USDC** to check your [manual Phoenix account](#trading-with-real-funds).
 The physical Long and Short keys switch off. The order panel shows
 available markets. Live trades risk real funds and require wallet approval.
 Leaving the desk or closing a practice position leaves a live position open.
@@ -647,7 +653,8 @@ It cannot confirm liquidation, close a position or change your practice pet.
 ## Trading with real funds
 
 Eligible adults can trade SOL-PERP, BTC-PERP and ETH-PERP with a single
-MetaMask Solana account. In Free Roam, choose **Trading Desk → Live · USDC**.
+MetaMask Solana account. In Free Roam, open **Trading Desk** and select
+**Crypto** before **Live · USDC**. Stocks, metals and FX stay in Practice.
 You can also use **Terminal → Live**. Check **Live market** for available
 entries before depositing. All three markets share the same collateral.
 Other wallets can use the read-only account view. Use your own USDC
