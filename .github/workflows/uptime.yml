@@ -203,3 +203,44 @@ jobs:
               print(path, "FAILED" if path in failed else "OK")
           raise SystemExit(1 if failed else 0)
           PY
+      - name: Check Hetzner recovery
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import re
+          import ssl
+          import time
+          from http.client import HTTPSConnection, HTTPException
+
+          # Trust only the recovery host. A stopped monitor must not leave a permanent green signal.
+          context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+          context.load_verify_locations(cadata="""-----BEGIN CERTIFICATE-----
+          MIIBqTCCAU6gAwIBAgIUThmNw3T8iIYeH9BARKwsd3mm2jswCgYIKoZIzj0EAwIw
+          ITEfMB0GA1UEAwwWUGVycGltb25zIGF2YWlsYWJpbGl0eTAeFw0yNjEyMzAwMDQ2
+          NDVaFw0yODEyMjkwMDQ2NDVaMCExHzAdBgNVBAMMFlBlcnBpbW9ucyBhdmFpbGFi
+          aWxpdHkwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASN9UuBOqDZRjiRM2vZWM36
+          Y5F8b++ZQgKtl2ZRWsv6n6ZfB2g4zaFJVnbsQKwr9oLtbobw8ORd1MfFIzSuImsL
+          o2QwYjAdBgNVHQ4EFgQUkwxZ3uYuEFgqKuBiDIHwqq/PObIwHwYDVR0jBBgwFoAU
+          kwxZ3uYuEFgqKuBiDIHwqq/PObIwDwYDVR0TAQH/BAUwAwEB/zAPBgNVHREECDAG
+          hwQCHODfMAoGCCqGSM49BAMCA0kAMEYCIQCJP23Bs0MJj7OF/FUwkZfLGhPecEZb
+          aX7hw5jWcZOr5QIhAMEERGlTWcZLpyKyXHMF9WQt8GmKl04sUL5zTpLG78cJ
+          -----END CERTIFICATE-----
+          """)
+
+          for delay in (0, 5, 15):
+              time.sleep(delay)
+              conn = HTTPSConnection("2.28.224.223", timeout=8, context=context)
+              try:
+                  conn.request("GET", "/ok")
+                  response = conn.getresponse()
+                  stamp = response.read(12)
+                  if response.status == 200 and re.fullmatch(rb"[0-9]{10}\n", stamp) and 0 <= time.time() - int(stamp) <= 180:
+                      print("Hetzner recovery OK")
+                      break
+              except (OSError, HTTPException):
+                  continue
+              finally:
+                  conn.close()
+          else:
+              raise SystemExit("Hetzner recovery unavailable or stale")
+          PY
