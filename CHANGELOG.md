@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 29 December 2026
 
+### Match Phoenix fills to the right trader
+
+In [Terminal → Live](profile/README.md#trading-with-real-funds), check
+the receipt for an entry or exit. The desk now matches the fill to your
+trader even when the transaction includes another trader’s summary.
+
 ### Check a pet’s Survival progress at the bridge
 
 From 1 January 2027 UTC, open [Beacon Crossing](profile/README.md#beacon-crossing)

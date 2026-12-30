@@ -591,6 +591,11 @@ Terminal, Free Roam, Dead Drop and Player worlds beacons share one manual
 Phoenix account. Checking your position needs no signature. Each live
 transaction needs separate wallet approval. Your Survival account is separate.
 
+When a Phoenix receipt lists several traders, the desk looks for a
+single fill summary that matches your reviewed trader. If it can’t
+verify the fill, check the original receipt and your position before
+placing another order.
+
 Open **Verified SOL-PERP fills** to see up to ten newly verified SOL-PERP entries
 and full closes from the past seven days across the four manual desks.
 Times show when each fill was verified. Practice and Survival are excluded.
