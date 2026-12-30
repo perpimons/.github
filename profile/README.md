@@ -487,16 +487,27 @@ to close your position and revoke access once the account is flat. Either
 step can fail. On return, read your shift report. Check orders, positions
 and trading permissions on Phoenix. Finish any outstanding recovery yourself.
 
+### Trading Desk
+
+In Free Roam, press **T** or tap **Trading Desk**. For directions in
+the 3D city, choose **Find the Trading Desk**. At Harbor Exchange, press
+**E** or tap **Enter Trading Desk**. Each visit to the counter starts
+in **Practice**.
+
+Choose SOL-PERP, BTC-PERP or ETH-PERP on the market board. Press Long
+or Short to open a simulated position. Watch your pilot react to the fill
+and check the position in the Terminal’s Sample ledger.
+
+Choose **Live · USDC** to check your [manual Phoenix account](#trading-with-real-funds).
+The physical Long and Short keys switch off. The order panel shows
+available markets. Live trades risk real funds and require wallet approval.
+Leaving the desk or closing a practice position leaves a live position open.
+
 ### Dead Drop
 
-In 3D Free Roam, press **T → Find the Dead Drop desk**. At Harbor
-Exchange, press **E** or tap **Enter Dead Drop**. The counter opens in
-Practice. Its Long and Short keys trade simulated SOL and turn off in
-Live. Close the panel near the counter to see the entry prompt again.
-
-Choose the **Chase** drawer or **Start a chase** for the separate lobby.
-A practice trade at the counter does not charge your exit. Make the
-practice trade during the chase to power it for free.
+Open the chase from **Menu → District duels → Dead Drop**. A practice trade
+at the Trading Desk does not charge your exit. Make the practice trade
+during the chase to power it for free.
 
 Open **Menu → District duels → Dead Drop → Race the agents** to play
 solo without a wallet. Choose **Long**, **Short** or **Flat** before the
@@ -518,16 +529,10 @@ practice Long or Short charges your exit for free. A practice profit at
 the finish powers your chosen equipment. The hunter gets one chance to
 pick a runner and counter their equipment.
 
-**Optional live charge.** A verified SOL-PERP full entry or full close before
-matchmaking on any [manual desk](#trading-with-real-funds) can provide
-one exit charge for 24 hours. Check its expiry in **Verified SOL-PERP fills**.
-Select it before creating or joining a chase as a runner. A finished chase uses it
-even if you lose or carry the decoy. A void releases an unexpired charge.
-It cannot stack with a practice charge or power your equipment.
-
-Closing the Free Roam desk clears its **Dead Drop · Exit ready** hint.
-This does not use up your charge. Reopen **Verified SOL-PERP fills**
-to see whether the charge is still available.
+**Optional live charge.** Look for **Exit charge ready** in Dead Drop.
+Select the charge before creating or joining a chase as a runner. A finished
+chase uses it even if you lose or carry the decoy. A void releases an
+unexpired charge. It cannot stack with a practice charge or power your equipment.
 
 Live orders are public, require separate wallet approval and risk real
 USDC. A chase never closes your position. Manage it in **Terminal → Live**.
@@ -678,7 +683,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r106.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r107.json).
+
+Switch markets at the [Trading Desk in Free Roam](#trading-desk).
+
+[Release 106](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r106.json)
 
 Review the two signatures for [Night Shift while away](#night-shift).
 

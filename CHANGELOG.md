@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 107](profile/desk-2026-12-30-r107.json) · Switch markets at the Harbor Exchange Trading Desk
+
+In [Free Roam](profile/README.md#trading-desk), press **T** or tap **Trading Desk**.
+Pick SOL, BTC or ETH at the counter and try a practice trade. The market
+board shows your selection. Open Dead Drop separately from District duels.
+
 ### [Release 106](profile/desk-2026-12-30-r106.json) · Approve Night Shift revocation before leaving
 
 In [Night Shift → Live · SOL](profile/README.md#night-shift), eligible players
