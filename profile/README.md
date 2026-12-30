@@ -118,6 +118,15 @@ records in this browser. They leave your Terminal balance and points unchanged.
 
 ### Frontier
 
+After you hatch and save or skip your pet’s name, you enter Phoenix City.
+Other pilots can see your name here. Returning pilots choose **Enter Free Roam**.
+Choose **Private room** to start alone or visit The Pilot House to go home.
+
+Choose **Shops** to walk to a counter, then press **E** or tap its action.
+Bell & Balance opens the trading terminal and Hourkeeper opens Open Gates.
+Close either panel to continue where you stopped. In the illustrated city,
+open **City actions** and choose **Shops** to use the services directly.
+
 In Phoenix City, click the scenery to look around with the mouse. Move
 with **WASD** or the arrow keys, hold **Shift** to sprint and press **C**
 to switch between first and third person. **Esc** frees the cursor. Press
@@ -687,7 +696,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r109.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r110.json).
+
+Find the trading counters and 18 storefronts in [Phoenix City](#frontier).
+
+[Release 109](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r109.json)
 
 Review the new overnight option in [Night Shift](#night-shift).
 
