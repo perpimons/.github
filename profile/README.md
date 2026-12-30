@@ -191,6 +191,9 @@ hangar terminal. Pick an arena and choose **Walker** or **Hover**.
   to defeat all three forms of the Regent and its escorts. After a
   five-second countdown, the scores carry over and the first pilot to 50
   wins. There’s no time limit.
+- **Twinfall** takes 2 to 4 pilots and follows the Pier 09 rules. Choose
+  **Host Twinfall** to play across the tram and gardens between Jade and Ember,
+  or **Practice Twinfall** to learn the map against a drone.
 - **Pier 09** takes 2 to 4 pilots. Select **Create game**. Reach 15
   eliminations first or hold the lead when four minutes are up.
 
@@ -200,7 +203,7 @@ If Cloudbreak is already underway, choose **Spectate event** to watch
 or **Join now** to take an open seat. **Solo practice** lets you train
 against a drone without earning City points.
 
-**Controls in both arenas**
+**Controls in all three arenas**
 
 - On the ground, press **Q** or tap **↑** on a Walker to dash forward.
   It costs one pack charge. In the air, **Q** and **E** dash left and right.
@@ -773,7 +776,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r118.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r119.json).
+
+[Release 118](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r118.json) · Practice orders across tabs
 
 The Terminal checks the selected market again when two tabs share a Practice ledger.
 If the ticket changes or expires, review the price before trying again.
