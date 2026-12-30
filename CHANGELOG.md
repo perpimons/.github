@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 119](profile/desk-2026-12-30-r119.json) · Twinfall opens in Sky Arena
+
+Choose **Twinfall** at the [Sky Arena](https://perpimons.com/game#sky-arena)
+terminal. Cross the Line 07 tram between Jade and Ember or flank through the
+gardens. Select **Practice Twinfall** to face a drone or **Host Twinfall**
+to play with up to three other pilots.
+
 ### [Release 118](profile/desk-2026-12-30-r118.json) · Practice orders across tabs
 
 When another tab is saving, the Terminal can now fill a Practice order at the latest Sample price
