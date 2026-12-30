@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Follow a Practice position from Harbor Exchange to the Terminal
+
+Try the [NVDA exercise](https://perpimons.com/hatch#terminal) or open
+[Metals → GOLD](profile/README.md#trading-desk) and sell at the bid.
+The guides now show how to spot your trail, find the same price feed in
+the Terminal and close the position. Choose **Crypto** to access Live.
+
 ### [Release 116](profile/desk-2026-12-30-r116.json) · Seven new Practice markets at Harbor Exchange
 
 Press **T** in [Free Roam](https://perpimons.com/game) and choose **Stocks**,
