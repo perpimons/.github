@@ -175,14 +175,10 @@ to walk to the pad in the current world. Choose **Beam up** and open the
 hangar terminal. Two to four pilots compete on Pier 09. First to 15
 eliminations wins, or take the lead when four minutes are up.
 
-For the **30 December 2026 community playtest**, select **Join event**
-from 12:55 UTC. Matches start automatically from 13:00. Return to the
-terminal between rounds. The queue closes at 13:30 UTC.
-
-You can also play a regular match at any time.
-At the hangar terminal, choose **Walker** or **Hover** for the match and
-select **Create game**. Friends in the same world choose **Join**, then
+At the hangar terminal, choose **Walker** or **Hover**, then **Create game**.
+Friends in the same world select **Join** under **Open games**, then
 **Accept seat**. Once everyone is ready, the host selects **Start match**.
+To play alone, choose **Solo practice**.
 
 Choose **Roam hangar** to explore while you wait. Press **E** to reopen
 the ready room away from the return pad. **Beam down** takes you back
