@@ -188,6 +188,17 @@ If Cloudbreak is already underway, choose **Spectate event** to watch
 or **Join now** to take an open seat. **Solo practice** lets you train
 against a drone without earning City points.
 
+**Controls in both arenas**
+
+- On the ground, press **Q** or tap **↑** on a Walker to dash forward.
+  It costs one pack charge. In the air, **Q** and **E** dash left and right.
+- Press **M** during a match or open Free Roam **Controls** to turn on
+  **Aim assist**. It starts off. While you hold Aim, it slows mouse or touch
+  movement over a visible target by up to 16%. You still steer the reticle.
+- Take cover after a hit. Both rigs recover 25 shield points per second
+  after five seconds without damage. An empty shield takes four more
+  seconds to refill.
+
 Choose **Roam hangar** to explore while you wait. Press **E** to reopen
 the ready room away from the return pad. **Beam down** takes you back
 to Phoenix Square and releases your seat.
