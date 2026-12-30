@@ -18,8 +18,16 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 ## Practice now
 
 If you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility), choose **Play as guest**.
-Tap the egg, name your pet and open the PC. In **Practice**, place a simulated order using Phoenix prices
-or sample data. Check the fill on your receipt and open **Positions** to see your size and average entry price. You can do all of this without a wallet or a deposit.
+Tap the egg, then save or skip the name to enter Phoenix City. Other pilots can see
+your pet’s name. For a solo start, choose **Private room** on the title screen.
+
+In the 3D city, choose **Shops → Bell & Balance**. At the counter, press **E** or tap
+**Open** to use the trading terminal. In the illustrated city, choose **City actions →
+Shops → Trading terminal**. In a private room, tap the PC.
+
+Choose **Practice** and place a simulated order using Phoenix prices or sample data.
+Check the fill on your receipt and open **Positions** to see your size and average
+entry price. You can do all of this without a wallet or a deposit.
 Practice orders carry no fees, earn no tokens and never reach the exchange.
 
 Your first practice fill each UTC day earns **8 points**. Top up oil and rest your pet

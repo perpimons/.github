@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Find the practice terminal after hatching
+
+The [first-trade guide](https://perpimons.com/hatch#terminal) now starts
+in Phoenix City. Follow **Shops** to Bell & Balance, place a practice order
+and check the fill in **Positions**. The private room still has a PC.
+
 ### [Release 113](profile/desk-2026-12-30-r113.json) · Check which records are backed up together
 
 Read [Retention and backups](https://perpimons.com/privacy#retention)
