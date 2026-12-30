@@ -773,9 +773,13 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r117.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r118.json).
 
-Share three practice decisions with your pet in [Pilot Radio](#pilot-radio).
+The Terminal checks the selected market again when two tabs share a Practice ledger.
+If the ticket changes or expires, review the price before trying again.
+
+[Release 117](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r117.json)
+added three practice decisions with your pet in [Pilot Radio](#pilot-radio).
 
 [Release 116](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r116.json)
 

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 118](profile/desk-2026-12-30-r118.json) · Practice orders across tabs
+
+When another tab is saving, the Terminal can now fill a Practice order at the latest Sample price
+on the same market. Switching markets or feeds cancels the queued order. If a practice ticket
+expires, the receipt asks you to review the new price. Live orders are unchanged.
+
 ### [Release 117](profile/desk-2026-12-30-r117.json) · Trade as a team in Pilot Radio
 
 Choose **Agents** or press **I** in Free Roam to open all eight [practice activities](profile/README.md#agents-in-free-roam).
