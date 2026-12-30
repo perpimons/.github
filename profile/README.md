@@ -529,7 +529,11 @@ practice Long or Short charges your exit for free. A practice profit at
 the finish powers your chosen equipment. The hunter gets one chance to
 pick a runner and counter their equipment.
 
-**Optional live charge.** Look for **Exit charge ready** in Dead Drop.
+**Optional live charge.** Before matchmaking, open **Dead Drop → Live · SOL-PERP**.
+A verified full entry or full close reviewed with a Dead Drop ticket can
+charge one exit for 24 hours. Ordinary Terminal, Trading Desk and beacon
+fills carry no ticket. Look for **Exit charge ready** and the expiry in
+Dead Drop.
 Select the charge before creating or joining a chase as a runner. A finished
 chase uses it even if you lose or carry the decoy. A void releases an
 unexpired charge. It cannot stack with a practice charge or power your equipment.

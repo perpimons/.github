@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Check the Dead Drop ticket before using a live fill
+
+Open [Dead Drop → Live · SOL-PERP](profile/README.md#dead-drop) before
+matchmaking to review a trade with a ticket. Ordinary manual fills no
+longer earn an exit charge. A practice Long or Short during the chase
+still charges your exit for free.
+
 ### [Release 107](profile/desk-2026-12-30-r107.json) · Switch markets at the Harbor Exchange Trading Desk
 
 In [Free Roam](profile/README.md#trading-desk), press **T** or tap **Trading Desk**.
