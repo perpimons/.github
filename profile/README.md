@@ -364,6 +364,20 @@ Saved lessons never place live orders.
 Use **Inheritance → Reserve for another pet** to pass one lesson to another
 hatchling on this profile. Each pet can inherit once.
 
+### Pilot School
+
+Open [Pilot School](https://perpimons.com/game#pilot-school) and tune in to Keel.
+Your goal is to avoid a loss. Choose **Flat**, then **Lock move**. As sample SOL
+falls from $141.52 to $141.18, a new pet loses $2.60 going long. You break even.
+
+Sable asks you to earn at least $1 after fees. Rook starts Flat, then takes
+the opposite of your last move on his channel. Beat his result to win.
+Three straight wins with a coach earn a [passport](#perpimon-passport) milestone.
+
+Use [Living Memory](#living-memory) to compare your move with your pet’s
+over ten sample turns. Choose **Save lesson** to change its practice strategy.
+The school never places live orders.
+
 ### Scout Flights
 
 Choose a first move and a turn limit in [Scout Flights](https://perpimons.com/game#scout-flights).
@@ -696,7 +710,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r110.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r111.json).
+
+Compare your practice trades with your pet’s in [Pilot School](#pilot-school).
+
+[Release 110](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r110.json)
 
 Find the trading counters and 18 storefronts in [Phoenix City](#frontier).
 

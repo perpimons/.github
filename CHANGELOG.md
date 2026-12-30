@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 111](profile/desk-2026-12-30-r111.json) · Practice trading with three radio coaches
+
+In [Pilot School](https://perpimons.com/game#pilot-school), lock in a move
+before the next sample SOL price appears. Compare your result with your pet’s,
+then preview a lesson in Living Memory. Win three in a row with a coach to
+earn a practice passport milestone.
+
 ### [Release 110](profile/desk-2026-12-30-r110.json) · Start in Phoenix City
 
 [Enter Free Roam](https://perpimons.com/game) after hatching. Choose **Shops** to walk
