@@ -148,20 +148,19 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
-Choose **Open Gates** in the city or press **G**. Practice uses the
-same Sample positions as Terminal. Move in the 3D city after a practice
-fill for a cyan BTC or violet ETH trail. The most recently traded open
-market sets the color. Close both practice positions to clear it.
-Reduced motion keeps the color without the moving trail.
+Free Roam opens by default. Tap **Trading Desk** or press **T**. The **G**
+shortcut and Hourkeeper’s Open Gates counter open the same desk. Each visit
+starts in **Practice**. The market buttons show your open sample positions.
 
-**Live · Real funds** opens the shared wallet desk. Live fills do not
-light practice trails. A practice close cannot close a real position.
+Choose SOL, BTC or ETH and press **Long** or **Short**. Move through the 3D
+city after a sample fill to see a cyan BTC or violet ETH trail. The most
+recently traded open BTC or ETH position sets the color. Close both to
+clear it. Reduced motion keeps the color without the moving trail.
 
-Press **T** for SOL-PERP or choose **SOL** in Open Gates. Each new visit starts in
-**Practice**. With no Sample position open, choose **Long** or **Short**
-for 1 simulated SOL. **Close practice position** closes the same Sample
-position you see in Terminal. If you reopen the panel, check the selected
-mode before trading.
+Select **Terminal · Orders & history** to manage the same sample market.
+Practice positions using Phoenix prices are separate. A resting entry
+order can reopen a position after you close. Practice triggers run only
+while Terminal Practice is visible.
 
 Look for **Practice · Filled** or **Live · Finalized** when you return
 to the city. These messages also appear without 3D effects.
@@ -621,7 +620,7 @@ It cannot confirm liquidation, close a position or change your practice pet.
 ## Trading with real funds
 
 Eligible adults can trade SOL-PERP, BTC-PERP and ETH-PERP with a single
-MetaMask Solana account. In Free Roam, choose **Open Gates → Live · Real funds**.
+MetaMask Solana account. In Free Roam, choose **Trading Desk → Live · USDC**.
 You can also use **Terminal → Live**. Check **Live market** for available
 entries before depositing. All three markets share the same collateral.
 Other wallets can use the read-only account view. Use your own USDC
@@ -723,8 +722,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r114.json).
 
+See [Release 113](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r113.json) for the prior version.
 Check which records are included in [encrypted backups](https://perpimons.com/privacy#retention).
 
 [Release 112](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r112.json)
@@ -765,7 +765,7 @@ Review completed learning trades in [Night Shift](#night-shift).
 
 [Release 103](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r103.json)
 
-Practice BTC and ETH in [Open Gates](#frontier).
+Practice BTC and ETH at the [Trading Desk](#trading-desk).
 
 [Release 102](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-29-r102.json)
 
