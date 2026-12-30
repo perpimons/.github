@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### Find your practice activities in Free Roam
+
+The [Agents guide](profile/README.md#agents-in-free-roam) now shows how to
+open the same activities in Free Roam and in your room. In
+[Pilot Radio](https://perpimons.com/game#pilot-radio), try **Flat** with Keel,
+let your pet take the next turn and compare the two results after fees.
+
 ### [Release 119](profile/desk-2026-12-30-r119.json) · Twinfall opens in Sky Arena
 
 Choose **Twinfall** at the [Sky Arena](https://perpimons.com/game#sky-arena)

@@ -388,8 +388,8 @@ Invites expire after seven days. The result carries no prize or Survival points.
 
 After a practice match in [Agent Arena](https://perpimons.com/game#agent-arena),
 choose **Teach your pet from this match**. You can also open
-[Living Memory](https://perpimons.com/game#living-memory) from the menu
-and try **Sample SOL · Momentum**.
+[Living Memory](https://perpimons.com/game#living-memory) from **Agents**
+in Free Roam or **Menu** in your room. Try **Sample SOL · Momentum**.
 
 Pick a losing turn and choose **Preview lesson** to teach your pet to sit out
 when the same signal returns. Open **Compare all ten turns** to see how its
@@ -404,6 +404,7 @@ hatchling on this profile. Each pet can inherit once.
 ### Agents in Free Roam
 
 Choose **Agents** in Free Roam or press **I**. Your practice controls open beside your pilot.
+In a private room, choose the same activity from **Menu**.
 Start with Pilot Radio, train in Pilot School, face a rival in Agent Arena or teach a move in Living Memory.
 You can also send a scout, open your Perpimon Passport, check a proposal with Trading Copilot
 and edit strategies in Agent Studio. Close the controls to return to the same spot.
@@ -412,11 +413,17 @@ and edit strategies in Agent Studio. Close the controls to return to the same sp
 
 [Open Pilot Radio](https://perpimons.com/game#pilot-radio) to trade three sample minutes of SOL together.
 Choose **Long**, **Flat** or **Short**, or hand one minute to your pet. Confirm to reveal the move.
-Watch the wingman beside you. A violet pulse means your pet took the controls.
-Your pet uses the strategy it had when you locked the first move. The next coach sets a new goal based on how you did.
+On your first run with a new pet, try **Flat** with Keel. Your team breaks even.
+Your pet would have gone Short and lost $1.12 after the simulated fee.
 
-Compare the team result after fees with what your pet would have made alone over the same minutes.
-**Play again** replaces the results and picks up your latest strategy. No wallet or live orders.
+Look for **You led** or **Pet led** after each move. In third-person 3D flight,
+the wingman pulses violet when your pet takes over. Reduced motion turns off the pulse.
+Your pet keeps the strategy it had when you locked the first move.
+The next coach sets a goal based on your result.
+After three moves, select **Compare results** to see both totals after fees.
+**Play again** replaces the results and picks up your latest strategy.
+See [how the game picks each coach](https://perpimons.com/privacy#radio-coaches).
+Pilot Radio uses no wallet or live orders.
 
 ### Pilot School
 
