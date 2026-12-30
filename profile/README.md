@@ -710,7 +710,11 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r111.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r112.json).
+
+Verify the shared [room and city artwork](https://perpimons.com/game) with the release checker.
+
+[Release 111](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r111.json)
 
 Compare your practice trades with your pet’s in [Pilot School](#pilot-school).
 
