@@ -7,10 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 114](profile/desk-2026-12-30-r114.json) · One Trading Desk in Free Roam
+
+Tap **Trading Desk** or press **T**. Open Gates, the **G** shortcut and
+Harbor Exchange now share the same controls. See all open sample positions
+and their sizes, then close from the counter or on the move. Choose
+**Live · USDC** separately to review a real transaction.
+
 ### Trade BTC-PERP and ETH-PERP in Open Gates
 
 Eligible players can now choose BTC-PERP or ETH-PERP alongside SOL-PERP
-in [Terminal → Live](profile/README.md#trading-with-real-funds) or **Open Gates → Live · Real funds**.
+in [Terminal → Live](profile/README.md#trading-with-real-funds) or **Trading Desk → Live · USDC**.
 Check the selected market before signing. Practice orders still use simulated funds.
 
 ### Find the practice terminal after hatching
