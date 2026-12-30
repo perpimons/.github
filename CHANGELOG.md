@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 116](profile/desk-2026-12-30-r116.json) · Seven new Practice markets at Harbor Exchange
+
+Press **T** in [Free Roam](https://perpimons.com/game) and choose **Stocks**,
+**Metals** or **FX**. Try NVDA, AAPL, TSLA, GOLD, SILVER, EURUSD and USDJPY
+with Phoenix perp prices or sample data. Open a Practice position and fly
+to see your trail change. Close at the counter or in the Terminal on the
+same feed. These trades are simulated. Live markets remain SOL, BTC and ETH.
+
 ### Dash forward and adjust your aim in both Sky Arena maps
 
 Try **Solo practice** on Pier 09 or Cloudbreak in [Sky Arena](https://perpimons.com/game#sky-arena).
