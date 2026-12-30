@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 110](profile/desk-2026-12-30-r110.json) · Start in Phoenix City
+
+[Enter Free Roam](https://perpimons.com/game) after hatching. Choose **Shops** to walk
+to one of 18 storefronts or the Trading Desk. At Hourkeeper, open a practice BTC
+position and fly back outside to see your cyan exhaust. Choose **Private room**
+on the title screen for a solo start.
+
 ### [Release 109](profile/desk-2026-12-30-r109.json) · Review the overnight option in Night Shift
 
 [Night Shift](https://perpimons.com/game#night-shift) now offers a separate overnight
