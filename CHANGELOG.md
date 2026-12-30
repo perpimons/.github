@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 106](profile/desk-2026-12-30-r106.json) · Approve Night Shift revocation before leaving
+
+In [Night Shift → Live · SOL](profile/README.md#night-shift), eligible players
+can opt in to trading while away. Sign both steps and wait for confirmation
+before leaving. The shift can trade real funds while the game is closed.
+Check Phoenix on return because closing or revocation can fail.
+
 ### Find shared USDC deposits when a market is paused
 
 In [Terminal → Live](profile/README.md#trading-with-real-funds), look for the
