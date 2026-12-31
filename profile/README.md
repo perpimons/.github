@@ -17,7 +17,8 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 
 ## Practice now
 
-If you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility), choose **Play as guest**.
+On the [game title screen](https://perpimons.com/game), choose **Play as guest**
+if you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility).
 Tap the egg, then save or skip the name to enter Phoenix City. Other pilots can see
 your pet’s name. For a solo start, choose **Private room** on the title screen.
 
@@ -104,8 +105,10 @@ trying again. Signing requires a browser with Web Locks and writable site storag
 
 ### Solo missions
 
-Hatch a pet and open the room menu. The solo missions use sample prices and save
-records in this browser. They leave your Terminal balance and points unchanged.
+Choose a mission below or open it from the room menu. If you need a pet, the
+hatchery shows the mission under **UP NEXT**. Tap the egg, then save or skip the
+name to start the mission. Solo missions use sample prices and save records in
+this browser. They leave your Terminal balance and points unchanged.
 
 - [Frost Relay](https://perpimons.com/game#frost-relay) links your pet’s power to the
   price of one simulated SOL. Set a stop at $136 on Icefall to sell before the
@@ -126,7 +129,7 @@ records in this browser. They leave your Terminal balance and points unchanged.
 
 ### Frontier
 
-After you hatch and save or skip your pet’s name, you enter Phoenix City.
+On a first visit through **Play as guest**, hatch and save or skip your pet’s name to enter Phoenix City.
 Other pilots can see your name here. Returning pilots choose **Enter Phoenix City**.
 Choose **Private room** to start alone or visit The Pilot House to go home.
 
@@ -324,8 +327,11 @@ with your pet in it, even if you leave. Names and wallet addresses stay out of t
 
 ### Player worlds
 
-Open [Classic city → Worlds](https://perpimons.com/game#worlds) and choose **Create world**.
-Place up to 24 pieces and choose **Set beacon** on your landmark.
+Open the [world atlas](https://perpimons.com/game#worlds) as a guest or choose
+**Classic city → Worlds**. Shared visits, builder invitations and saved editions
+open directly from their links. A visit link doesn’t give you editing access.
+
+Choose **Create world**, place up to 24 pieces and choose **Set beacon** on your landmark.
 Save a draft or invite up to three friends through **Crew → Invite a friend**.
 Each invitation works once and expires in an hour. Only the host can publish.
 Where Solana publishing is enabled, choose **Publish → Review fee** and connect
@@ -735,8 +741,11 @@ A new cup starts every three minutes.
 
 ### Night Shift
 
-New guest? Open the [3D flight](https://perpimons.com/game#night-shift/3d),
-hatch your pet and give it a name. The game takes you straight to Eleven.
+[Night Shift](https://perpimons.com/game#night-shift) opens directly in Practice.
+You can browse pilots without a pet or wallet. Opening a pilot link doesn’t start a shift.
+
+For your first [3D flight](https://perpimons.com/game#night-shift/3d),
+hatch a practice pet and save or skip its name. The game takes you straight to Eleven.
 
 In Phoenix City, choose **Night Shift → Practice with Eleven**, or press
 **T** and choose **Night Shift · Practice flight**. Pick Long, Short or
@@ -1002,7 +1011,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r130.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131.json).
+
+[Release 130](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r130.json) · Save both pilots
 
 [Release 129](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r129.json) · Trade against trained Perpimons
 

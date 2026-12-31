@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 131](profile/desk-2026-12-31-r131.json) · Open game links as a guest
+
+[Browse Night Shift pilots](https://perpimons.com/game#night-shift),
+[visit player worlds](https://perpimons.com/game#worlds) or
+[meet the Daily Liquidator](https://perpimons.com/game#daily-liquidator)
+without signing in or hatching a pet. If a practice activity needs a pet,
+the hatchery shows where you’re headed and takes you there after you hatch.
+
+The website footer now links to [Perpimons on Telegram](https://t.me/perpimonsonSOL).
+
 ### [Release 130](profile/desk-2026-12-31-r130.json) · Save both pilots
 
 Open a [Practice trade](https://perpimons.com/game), then choose **Percolator** at the Trading Desk.
