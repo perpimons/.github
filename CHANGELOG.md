@@ -5,6 +5,15 @@
 Each release link opens the list of browser files and their SHA-256 hashes. The notes describe
 what changed at the time. For current availability, see the [player guide](profile/README.md).
 
+## 31 December 2026
+
+### [Release 122](profile/desk-2026-12-31-r122.json) · Portable pilot records
+
+Perpimon agents now carry skills and XP in a verifiable Solana record. The
+[record format](https://perpimons.com/agents/record.md) explains how to read it.
+In Free Roam, open **Agents → Perpimon agents · Solana**. [Preview a lesson](profile/README.md#perpimon-agents)
+for free. Saving it requires your signature and a real SOL network fee.
+
 ## 30 December 2026
 
 ### [Release 121](profile/desk-2026-12-30-r121.json) · Meet two trading mentors in Free Roam
