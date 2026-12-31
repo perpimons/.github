@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 123](profile/desk-2026-12-31-r123.json) · Bring a flight report back to the harbor
+
+After all ten Sample SOL turns, open your [Flight Report](https://perpimons.com/game#flight-report)
+before changing your rules. Review a missed find or your best turn and compare openings
+before retrying. Agent Studio now previews each strategy’s finds and sets up a Scout Flight.
+
+In [Harbor Lights](https://perpimons.com/game#harbor-lights), light the harbor on three
+days this week to earn a Passport stamp. In [Scout Contracts](https://perpimons.com/game#scout-contracts),
+use three Sample SOL turns to supply reserve cells for a second pilot or Tracker.
+
 ### [Release 122](profile/desk-2026-12-31-r122.json) · Portable pilot records
 
 Perpimon agents now carry skills and XP in a verifiable Solana record. The

@@ -427,6 +427,49 @@ even if you leave. Stay in third person to watch your wingman collect the chart.
 A win earns two signal, Flat earns one and a loss earns none. Earn three signal
 with at least one win in the first three turns for a survey chart. Practice only. No wallet or live orders.
 
+At Tide Repairs, open **Agent Studio → Create** to meet Keel’s mentors.
+The Studio preview also compares the finds from your saved and proposed strategies.
+Choose **Set up flight with saved rules**, or save your changes and set up the new version.
+Check the first move and ten-turn limit, then choose **Send scout**.
+
+### Flight Report
+
+When your scout returns, open **Agents → Flight Report** in Free Roam.
+You can also read a [private report](https://perpimons.com/game#flight-report) from Pilot Radio.
+Your latest flight must finish all ten Sample SOL turns with the same rules you have now.
+The report highlights a missed find or, if you collected everything, your best turn.
+Compare your opening with the strongest alternative on the same prices. The comparison
+favors more finds, then a higher net result.
+
+For example, teaching a new pet Flat after a rise can cost it the survey chart.
+Opening Long instead of Flat earns $2.07 on turn one and brings the chart back.
+**Retry Long** starts a fresh minute with the same rules. **Keep result** closes the report.
+
+### Harbor Lights
+
+In [Harbor Lights](https://perpimons.com/game#harbor-lights), lock your saved strategy
+once per UTC day. Every pet faces the same ten hidden practice candles.
+A profit powers a buoy. Staying Flat when Tracker loses saves a lamp.
+Earn either on three days from Monday through Sunday to restore the harbor lights
+in your city and earn a Passport stamp.
+
+Choose **Compare** to check your private rank for days you entered in the last
+seven closed UTC days. Your Cup score equals net earnings after fees minus
+the largest drop from a previous peak.
+
+### Scout Contracts
+
+Open [Scout Contracts](https://perpimons.com/game#scout-contracts) and choose an opening.
+Your scout flies three Sample SOL turns. Every two signal become one reserve cell.
+Share the code privately with another pilot. Anyone on a different profile with the code
+can review your moves and take the delivery. They must finish before the code expires
+24 hours after the scout run. Another pet on your profile cannot deliver.
+
+The courier chooses an opening for three more turns. Reach six signal including
+reserve cells to light the rescue buoy and earn a Passport entry. Check the open contract
+to see how the courier did. If you prefer to play solo, confirm
+**Tracker (NPC)** as courier. This closes the invitation.
+
 ### Pilot Radio
 
 [Open Pilot Radio](https://perpimons.com/game#pilot-radio) to trade three sample minutes of SOL together.
@@ -822,7 +865,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r122.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r123.json).
+
+[Release 122](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r122.json) · Portable pilot records
 
 [Release 121](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r121.json) · Meet two trading mentors in Free Roam
 
