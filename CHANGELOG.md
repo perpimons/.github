@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 132](profile/desk-2026-12-31-r132.json) · Check a pilot’s rescue
+
+Open [Docs](https://perpimons.com/docs). The [Percolator and Lean deep dive](https://perpimons.com/docs/percolator)
+runs all 70 plans on a sample SOL trade. Change the split, download the proof,
+or check a Practice replay from the Trading Desk in your browser.
+
 ### [Release 131c](profile/desk-2026-12-31-r131c.json) · Read a single practice round on a pilot card
 
 [Marketplace](https://perpimons.com/game#marketplace) pilot cards now show

@@ -16,7 +16,8 @@ PROFILE = Path(__file__).resolve().parents[1] / "profile"
 RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0-9]*)([a-z]?))?\.json")
 ASSET = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+")
 ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
-          "terms.html": "/terms", "privacy.html": "/privacy"}
+          "terms.html": "/terms", "privacy.html": "/privacy",
+          "docs.html": "/docs", "percolator.html": "/docs/percolator"}
 VERSIONED_ART = re.compile(
     r"landing-art/(?:(?:cosmic-trailer|hatchery-playthrough|phoenix-city)\.mp4|social-card\.png|"
     r"(?:(?:loft|belvedere|atelier)(?:-night)?|reef|"
