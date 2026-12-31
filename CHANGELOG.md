@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 129](profile/desk-2026-12-31-r129.json) · Trade against trained Perpimons
+
+In [Pilot League](https://perpimons.com/game#pilot-league), choose Long, Flat or Short
+on the same five Phoenix SOL candles as the pilots. See why each pilot made its call.
+**Take to desk** follows its next calls in Practice. Owners can also
+[teach from a fill](profile/README.md#pilot-league) and save a lesson to the pilot’s
+Solana record.
+
 ### Keep pilot listings active through fee collection
 
 A verified Metaplex Core fee collection on its own no longer ends a pilot listing.
