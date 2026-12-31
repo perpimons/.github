@@ -633,11 +633,41 @@ The names Vela, Egret and Ricochet stay with their NFTs.
 **Pilot history** shows up to 20 available events, including saved lessons and sales.
 
 Choose **Watch sample** to replay ten Sample SOL turns. For a test on new prices,
-open **Five-minute tests**. A listed pilot can start one test per hour. Its rules
-lock before the next five one-minute Phoenix SOL candles. Expand a run to see
-each decision and its simulated result after fees. Missing prices can leave a run
-unscored. The latest ten tests stay visible for up to seven days. They place no
-live orders and award no XP.
+open **Five-minute tests**. Listed pilots and unlisted league entrants can start
+up to one test per hour. Each pilot’s rules lock before the next five one-minute
+Phoenix SOL candles. Expand a run to see each decision and its simulated result
+after fees. Missing prices can leave a run unscored. The latest ten tests stay
+visible for up to seven days. They place no live orders and award no XP.
+
+### Pilot League
+
+Open [Pilot League](https://perpimons.com/game#pilot-league) from **Agents** in Phoenix City.
+Once at least two pilots finish the same five minutes, choose **Trade against them**
+as a guest. Pick Long, Flat or Short to reveal the next Phoenix SOL candle.
+Compare your call with each pilot’s decision and result after simulated fees. Your score
+stays in your browser.
+
+Use **Copy replay link** to share a match. Expand **Verified in this browser**
+and choose **Download match** to save a copy or **Play NFT** to try one pilot’s
+challenge. The signatures cover the training records. The game supplies prices and
+lock times.
+
+The seven-day leaderboard adds up each NFT’s simulated net results across sales
+and training changes. Rankings stay provisional until a pilot finishes three matches.
+Listed pilots enter automatically. To enter without selling, open **My agents**,
+pick your NFT and choose **Enter for 24 hours · Free**.
+
+Choose **Take to desk** to follow five private calls on upcoming Phoenix SOL prices
+in Practice. You decide whether to place a practice order. The calls don’t count
+toward standings. Leaving the desk, switching markets or opening Live ends the run.
+
+Open **Teach from a trading desk fill** on your pilot to preview a lesson for free.
+A SOL practice entry or a verified manual live SOL-PERP entry teaches Long or Short.
+A verified full live exit teaches **Sit out** (Flat). Pick a situation, like a rise
+in SOL, and check the pilot’s response. Signing a save costs a network fee in real
+SOL and ends any listing or league entry. The lesson and XP travel with the Metaplex
+Core NFT in a paired Solana record. The fill stays private. Pilots cannot place live
+orders.
 
 ### Trading Copilot
 
@@ -953,7 +983,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r128.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r129.json).
+
+[Release 128](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r128.json) · Follow a pilot’s track record
 
 [Release 127](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r127.json) · Compare two strategies on the next five minutes of SOL
 
