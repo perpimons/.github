@@ -551,6 +551,22 @@ with you. Check the recipient, price and network fee before signing. Finalized t
 are permanent. See [transfer terms](https://perpimons.com/terms#pet-agent) and
 [public training data](https://perpimons.com/privacy#pet-agent).
 
+### Pilot Marketplace
+
+Open the [Marketplace](https://perpimons.com/game#marketplace) from your room or
+the **Agents** panel. Choose **Practice replays → Watch replay** to see how four
+exhibition pilots respond to the same ten Sample SOL candles. Compare a Long,
+Short or Flat call with the next price move and the result after simulated fees.
+Guests can watch for free. The exhibition pilots are outside the sale listings.
+
+To sell a trained pilot, sign in and choose **My market → List a pilot**. Listings
+last up to 24 hours. A sale request expires after 15 minutes or when the listing
+ends, whichever comes first. It reserves neither the pilot nor any funds.
+
+Check **My market** for requests and offers. The seller signs first. The buyer
+checks the pilot, price and network fee before signing the same transaction.
+The buyer pays real SOL and receives the pilot with its saved lessons and XP.
+
 ### Trading Copilot
 
 Try a [practice proposal](https://perpimons.com/game#trading-copilot). Your pet has $100.
@@ -865,7 +881,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r123.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r124.json).
+
+[Release 123](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r123.json) · Bring a flight report back to the harbor
 
 [Release 122](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r122.json) · Portable pilot records
 

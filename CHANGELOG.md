@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 124](profile/desk-2026-12-31-r124.json) · Watch trained pilots in the Marketplace
+
+Open the [Marketplace](https://perpimons.com/game#marketplace) to compare pilots.
+Watch a replay to see how a pilot’s calls on ten Sample SOL candles affect its
+practice result. Replays use simulated funds. Listing a pilot or requesting a sale
+moves no funds. A [completed sale](profile/README.md#pilot-marketplace) uses real SOL
+and requires both players’ signatures.
+
 ### [Release 123](profile/desk-2026-12-31-r123.json) · Bring a flight report back to the harbor
 
 After all ten Sample SOL turns, open your [Flight Report](https://perpimons.com/game#flight-report)
