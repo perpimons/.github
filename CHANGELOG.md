@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 131b](profile/desk-2026-12-31-r131b.json) · Count down to Survival scoring
+
+Look for **Survival scoring** on the [home page](https://perpimons.com/) or game
+title screen. The countdown ends when scoring opens on 1 January 2027 at 00:00 UTC.
+
 ### [Release 131a](profile/desk-2026-12-31-r131a.json) · Try a lesson and verify a pilot’s training
 
 In the [Marketplace](https://perpimons.com/game#marketplace), choose **Try a lesson**
