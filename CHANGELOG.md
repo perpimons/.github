@@ -7,6 +7,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 131c](profile/desk-2026-12-31-r131c.json) · Read a single practice round on a pilot card
+
+[Marketplace](https://perpimons.com/game#marketplace) pilot cards now show
+**Round** for one practice round and **Rounds** for zero or more than one.
+
 ### [Release 131b](profile/desk-2026-12-31-r131b.json) · Count down to Survival scoring
 
 Look for **Survival scoring** on the [home page](https://perpimons.com/) or game

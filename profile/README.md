@@ -1037,7 +1037,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131b.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131c.json).
+
+[Release 131b](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131b.json) · Count down to Survival scoring
 
 [Release 131a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131a.json) · Try a lesson and verify a pilot’s training
 
