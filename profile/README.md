@@ -660,6 +660,9 @@ Check Solana separately for current ownership and the latest training.
 
 ### Save both pilots
 
+[Run the Percolator and Lean experiment](https://perpimons.com/docs/percolator)
+to compare all 70 plans and check a replay without opening the game.
+
 Open a simulated position in **Practice**, reopen the [Trading Desk](https://perpimons.com/game)
 and choose **Percolator**. Echo takes the opposite side of a copy of your trade.
 Keep as much open as you can without either pilot facing liquidation in a rally or a drop.
@@ -1037,7 +1040,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131c.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r132.json).
+
+[Release 131c](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131c.json) · Read a single practice round on a pilot card
 
 [Release 131b](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131b.json) · Count down to Survival scoring
 
