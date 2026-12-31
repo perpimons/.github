@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 131a](profile/desk-2026-12-31-r131a.json) · Try a lesson and verify a pilot’s training
+
+In the [Marketplace](https://perpimons.com/game#marketplace), choose **Try a lesson**
+to see how one move changes a pilot’s ten Sample SOL trades. You can try it as a guest.
+Open **Track record → Verify training** to check a saved revision offline.
+
 ### Test a rescue and teach it to your pet
 
 The [Percolator guide](profile/README.md#save-both-pilots) now walks through

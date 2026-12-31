@@ -619,6 +619,12 @@ exhibition pilots respond to the same ten Sample SOL candles. Compare a Long,
 Short or Flat call with the next price move and the result after simulated fees.
 Guests can watch for free. The exhibition pilots are outside the sale listings.
 
+Choose **Try a lesson** on a listing, a track record or a free exhibition. Pick a
+turn and choose **Long**, **Short** or **Sit out**. Compare **Original** and
+**Preview** across all ten Sample SOL turns. A conflicting lesson can weaken an
+old rule first. Each choice starts from the original pilot. Nothing is signed,
+saved or traded, and the XP shown in the preview stays there.
+
 To sell a trained pilot, sign in and choose **My market → List a pilot**. Listings
 last up to 24 hours. A sale request expires after 15 minutes or when the listing
 ends, whichever comes first. It reserves neither the pilot nor any funds.
@@ -628,7 +634,8 @@ training or transferring the pilot ends it. Sending the pilot back does not reop
 
 Check **My market** for requests and offers. The seller signs first. The buyer
 checks the pilot, price and network fee before signing the same transaction.
-The buyer pays real SOL and receives the pilot with its saved lessons and XP.
+The buyer pays real SOL. **What transfers** shows the pilot’s saved moves and XP.
+Wallet balances, inventory and trading permissions stay with the seller.
 
 ### Pilot track records
 
@@ -644,6 +651,12 @@ up to one test per hour. Each pilot’s rules lock before the next five one-minu
 Phoenix SOL candles. Expand a run to see each decision and its simulated result
 after fees. Missing prices can leave a run unscored. The latest ten tests stay
 visible for up to seven days. They place no live orders and award no XP.
+
+Open **Verify training** and choose **Download training proof**. Save the file as
+`pilot.json` and the **Offline checker** as `pilot-proof.js`. Check the issuer
+against **Record format**, then run the command shown with Node.js 22 or later.
+The checker replays ten Sample SOL turns offline. The proof covers that revision.
+Check Solana separately for current ownership and the latest training.
 
 ### Save both pilots
 
@@ -685,6 +698,10 @@ The seven-day leaderboard adds up each NFT’s simulated net results across sale
 and training changes. Rankings stay provisional until a pilot finishes three matches.
 Listed pilots enter automatically. To enter without selling, open **My agents**,
 pick your NFT and choose **Enter for 24 hours · Free**.
+
+A replay uses the pilot’s training at match time. **View training** opens its
+current record. If the pilot has changed, **Take to desk** asks you to review
+the new training first.
 
 Choose **Take to desk** to follow five private calls on upcoming Phoenix SOL prices
 in Practice. You decide whether to place a practice order. The calls don’t count
@@ -1015,7 +1032,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131a.json).
+
+[Release 131](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131.json) · Open game links as a guest
 
 [Release 130](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r130.json) · Save both pilots
 
