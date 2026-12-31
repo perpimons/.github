@@ -208,11 +208,19 @@ against a drone without earning City points.
 
 **Controls in all three arenas**
 
-- On the ground, press **Q** or tap **↑** on a Walker to dash forward.
-  It costs one pack charge. In the air, **Q** and **E** dash left and right.
+- Press **Enter** or tap **Class**, then **Build your class**. Pick two of
+  the 12 weapons and a sight for each. Select **Equip class**. Arena gear
+  is free. Switch weapons with the wheel, **1** or **2**.
+- On a Walker, hold **Q** or **E** to lean. Double-tap **Q** on the ground
+  to dash forward. Tap **Q** or **E** in the air to dash left or right.
+  Press **C** while moving to slide or hold **Z** to dive. On a touch screen,
+  tap **↑** to dash forward or **⇠** and **⇢** to dash in the air.
+- Look for the item names above supply stations. Press **G** to throw
+  a grenade or set a Claymore, **H** to launch a Kite drone or hold **T**
+  to raise the hand shield. Face incoming fire. The shield can break.
 - Press **M** during a match or open Phoenix City **Controls** to turn on
-  **Aim assist**. It starts off. While you hold Aim, it slows mouse or touch
-  movement over a visible target by up to 16%. You still steer the reticle.
+  **Aim assist**. It starts off. It slows aim over visible opponents.
+  On a Walker it also helps you track them as you move.
 - Take cover after a hit. Both rigs recover 25 shield points per second
   after five seconds without damage. An empty shield takes four more
   seconds to refill.
@@ -238,6 +246,13 @@ Spend points from practice fills at Sora’s **Armory** in Vesper Steps.
 Choose a second gun you own and tap **Set reserve**. Switch with **V**,
 the mouse wheel or the reserve button. Both weapons share power cells
 but keep separate magazines.
+
+Open **Scopes** at an armory. Spend points earned from practice fills on
+Relay (20), Vector (35) or Recon (55). Buy an optic once and use it across
+your weapons. Choose a gun under **Fit to weapon** and fit the sight.
+Each gun remembers its own fitting.
+While aiming, scroll to cycle through available sights or hold **Shift** to
+focus. With Meridian, hold fire to charge and release to shoot.
 
 At the Temple of Noon, fight through the Solar Regent’s three numbered
 phases. Break its frame to expose the flying Heart. Jump the shock wave
@@ -1043,7 +1058,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r133.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r134.json).
+
+[Release 133](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r133.json) · See your destination before hatching
 
 [Release 132](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r132.json) · Check a pilot’s rescue
 

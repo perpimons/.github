@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 134](profile/desk-2026-12-31-r134.json) · Pick two weapons for Sky Arena
+
+Press **Enter** in [Sky Arena](https://perpimons.com/game#sky-arena) to pair two of 12 weapons
+and choose a sight for each. Walkers can lean around a corner, slide into cover or dash in the air.
+Collect grenades, a Claymore, a hand shield or a Kite drone at the marked stations.
+In the Scorched Lands, fit sights at an armory and try Faultline or Meridian against the Solar Regent.
+An optic bought with practice points works across your guns. Arena sights are free.
+When you follow a link to Frost Relay, Prism Forge, Salvage Dive or Storm Courier,
+press **Escape** to return to that mission’s button in the room menu.
+
 ### [Release 133](profile/desk-2026-12-31-r133.json) · See your destination before hatching
 
 Open [Perpimon agents](https://perpimons.com/game#pet-agent) as a new guest.
