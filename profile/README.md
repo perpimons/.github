@@ -995,6 +995,11 @@ and burned zero tokens from this purchase. Check the [token guide](https://perpi
 for the mint and original purchase. The [release schedule](https://perpimons.com/rewards#epochs)
 starts 31 December 2026 at 00:00 UTC. Scoring begins 24 hours later.
 
+Until 1 January 2027 at 00:00 UTC, **Survival scoring** counts down on the home
+page, on the game title screen and in **Room menu → Survival mining**. Select
+the timer on the home page to jump to [Survival rewards](https://perpimons.com/#mining).
+You can check the start time without signing in.
+
 - **Enrollment.** Check **Room menu → Survival mining → My wallet** for availability. Only the
   [dedicated SOL-PERP account](https://perpimons.com/hatch#survival) can earn points. Only the
   distributor can operate it. You cannot close that position directly on Phoenix.
@@ -1032,7 +1037,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131a.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131b.json).
+
+[Release 131a](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131a.json) · Try a lesson and verify a pilot’s training
 
 [Release 131](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131.json) · Open game links as a guest
 
