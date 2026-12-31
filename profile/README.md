@@ -471,6 +471,25 @@ reserve cells to light the rescue buoy and earn a Passport entry. Check the open
 to see how the courier did. If you prefer to play solo, confirm
 **Tracker (NPC)** as courier. This closes the invitation.
 
+### Agent Watch
+
+Open **Agents → Agent Watch** in Phoenix City or [start a watch](https://perpimons.com/game#agent-watch).
+Pick **Tracker** to follow the last SOL move, **Reversal** to take the opposite side,
+or **Previous** to compare your pet with its last saved strategy, when available.
+
+**Start watch** locks both strategies before the next UTC minute. They trade the same
+five one-minute SOL prices from Phoenix. Each long or short uses $1,000 in practice
+funds and costs $0.20. Flat costs nothing. After two losses in a row, your pet takes
+a minute off. The same pause applies to a previous version of your pet.
+
+You can leave and return. Pick a minute to see both calls, the price change and the
+result after fees. A missing minute can leave the watch unscored. Only the latest
+watch is shown, for up to seven days. Each pet can start one at a time and up to 24
+in 24 hours. Watch never changes training, requests a signature or places a live order.
+
+Finish your watch before minting the pilot. A pending mint blocks Agent Watch.
+Once the mint completes, any unfinished watch ends and training moves to Perpimon agents.
+
 ### Agent Trials
 
 Open **Agents → Agent Trials** in Phoenix City or [test a rule](https://perpimons.com/game#agent-trials).
@@ -916,7 +935,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r126.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r127.json).
+
+[Release 126](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r126.json) · Try a move before teaching it
 
 [Release 125](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r125.json) · Enter Phoenix City
 
