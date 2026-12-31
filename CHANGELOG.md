@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 130](profile/desk-2026-12-31-r130.json) · Save both pilots
+
+Open a [Practice trade](https://perpimons.com/game), then choose **Percolator** at the Trading Desk.
+Echo takes the opposite side. Move one cell of margin and a rally that would force
+Echo to close part of a short can leave both pilots clear. Find the smallest safe cut
+to teach your pet. [Try the rescue and check the proof](profile/README.md#save-both-pilots).
+
 ### [Release 129](profile/desk-2026-12-31-r129.json) · Trade against trained Perpimons
 
 In [Pilot League](https://perpimons.com/game#pilot-league), choose Long, Flat or Short

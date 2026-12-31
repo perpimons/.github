@@ -639,6 +639,25 @@ Phoenix SOL candles. Expand a run to see each decision and its simulated result
 after fees. Missing prices can leave a run unscored. The latest ten tests stay
 visible for up to seven days. They place no live orders and award no XP.
 
+### Save both pilots
+
+Open a simulated position in **Practice**, reopen the [Trading Desk](https://perpimons.com/game)
+and choose **Percolator**. Echo takes the opposite side of a copy of your trade.
+Keep as much open as you can without either pilot facing liquidation in a rally or a drop.
+Each cell adds 1% of the starting trade value to one pilot’s margin.
+
+Try **Updraft** with a 1 SOL long and a 50% cut. Split the six cells evenly.
+The 19% rally forces Echo to close part of the short. Give Echo four cells and
+keep two. Both pilots keep 0.5 SOL open through either move. Your pet remembers
+the rescue on this device. Choose **Next storm** and **Adapt with pet** to see
+how it adjusts the split and cut.
+
+[Percolator](https://github.com/aeyakovenko/percolator) simulates both price moves for
+each of 70 plans. **Save Lean proof** gives you a file you can check with
+`lean Keeper.lean` in Lean 4.36.0. It checks the best rescue against those readings.
+It cannot authenticate the original trade or verify the engine itself.
+The drill uses fictional price moves and changes no orders, points or wallet balances.
+
 ### Pilot League
 
 Open [Pilot League](https://perpimons.com/game#pilot-league) from **Agents** in Phoenix City.
@@ -983,7 +1002,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r129.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r130.json).
+
+[Release 129](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r129.json) · Trade against trained Perpimons
 
 [Release 128](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r128.json) · Follow a pilot’s track record
 
