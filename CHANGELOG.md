@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### Keep pilot listings active through fee collection
+
+A verified Metaplex Core fee collection on its own no longer ends a pilot listing.
+Check **My market** in the [Marketplace](https://perpimons.com/game#marketplace).
+The original price and expiry still apply. Transferring the pilot ends the listing,
+even if it returns to the same owner.
+
 ### [Release 128](profile/desk-2026-12-31-r128.json) · Follow a pilot’s track record
 
 Open the [Marketplace](https://perpimons.com/game#marketplace) and choose **Track record**

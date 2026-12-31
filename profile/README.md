@@ -617,6 +617,9 @@ To sell a trained pilot, sign in and choose **My market → List a pilot**. List
 last up to 24 hours. A sale request expires after 15 minutes or when the listing
 ends, whichever comes first. It reserves neither the pilot nor any funds.
 
+A verified Metaplex Core fee collection alone keeps the listing active. Saving new
+training or transferring the pilot ends it. Sending the pilot back does not reopen it.
+
 Check **My market** for requests and offers. The seller signs first. The buyer
 checks the pilot, price and network fee before signing the same transaction.
 The buyer pays real SOL and receives the pilot with its saved lessons and XP.
