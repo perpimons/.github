@@ -107,8 +107,9 @@ trying again. Signing requires a browser with Web Locks and writable site storag
 
 Choose a mission below or open it from the room menu. If you need a pet, the
 hatchery shows the mission under **UP NEXT**. Tap the egg, then save or skip the
-name to start the mission. Solo missions use sample prices and save records in
-this browser. They leave your Terminal balance and points unchanged.
+name to start the mission. Press **Escape** to return to its room menu button.
+Solo missions use sample prices and save records in this browser. They leave
+your Terminal balance and points unchanged.
 
 - [Frost Relay](https://perpimons.com/game#frost-relay) links your pet’s power to the
   price of one simulated SOL. Set a stop at $136 on Icefall to sell before the
@@ -208,16 +209,19 @@ against a drone without earning City points.
 
 **Controls in all three arenas**
 
-- Press **Enter** or tap **Class**, then **Build your class**. Pick two of
-  the 12 weapons and a sight for each. Select **Equip class**. Arena gear
-  is free. Switch weapons with the wheel, **1** or **2**.
+- Press **Enter** or tap **Class**, then **Build your class**. Pick two
+  different weapons from the 12 available and a sight for each. The slower
+  weapon sets your movement speed even when stowed. **Equip class** saves
+  the pair on this device. Arena gear is free. Switch with the wheel, **1** or **2**.
 - On a Walker, hold **Q** or **E** to lean. Double-tap **Q** on the ground
   to dash forward. Tap **Q** or **E** in the air to dash left or right.
   Press **C** while moving to slide or hold **Z** to dive. On a touch screen,
   tap **↑** to dash forward or **⇠** and **⇢** to dash in the air.
-- Look for the item names above supply stations. Press **G** to throw
-  a grenade or set a Claymore, **H** to launch a Kite drone or hold **T**
-  to raise the hand shield. Face incoming fire. The shield can break.
+- Check the labels above supply stations. A grenade and a Claymore share
+  one slot. Press **G** to throw or plant what you picked up. Press **H**
+  to launch a Kite drone or hold **T** to raise the hand shield. Face incoming
+  fire. The shield can break. In Cloudbreak, you can’t collect or use these
+  items during the cooperative Regent fight.
 - Press **M** during a match or open Phoenix City **Controls** to turn on
   **Aim assist**. It starts off. It slows aim over visible opponents.
   On a Walker it also helps you track them as you move.
@@ -244,15 +248,18 @@ go through the South Gate to the Scorched Lands. Buying gear is optional.
 
 Spend points from practice fills at Sora’s **Armory** in Vesper Steps.
 Choose a second gun you own and tap **Set reserve**. Switch with **V**,
-the mouse wheel or the reserve button. Both weapons share power cells
-but keep separate magazines.
+the reserve button or the wheel when you’re not aiming. Both weapons
+share power cells but keep separate magazines.
 
-Open **Scopes** at an armory. Spend points earned from practice fills on
-Relay (20), Vector (35) or Recon (55). Buy an optic once and use it across
-your weapons. Choose a gun under **Fit to weapon** and fit the sight.
-Each gun remembers its own fitting.
-While aiming, scroll to cycle through available sights or hold **Shift** to
-focus. With Meridian, hold fire to charge and release to shoot.
+Open **Scopes** at an armory, pick a sight and select a gun under
+**Fit to weapon**. Every gun includes Red dot. Anvil Railgun and Meridian come
+with Recon. To fit Recon to other guns, choose **Unlock for all guns** for
+55 points. Relay costs 20 points and Vector costs 35. Each unlock works
+across your collection.
+
+The armory saves each gun’s sight. In the Scorched Lands, right-click to
+aim, then scroll to cycle available sights for that trip or hold **Shift**
+to focus. With Meridian, hold fire to charge and release to shoot.
 
 At the Temple of Noon, fight through the Solar Regent’s three numbered
 phases. Break its frame to expose the flying Heart. Jump the shock wave
