@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### Check which sights your guns include
+
+Before spending practice points, open **Armory → Scopes** in
+[Frontier](profile/README.md#frontier). Anvil Railgun and Meridian come with
+Recon. The guide also explains how your second weapon affects movement in
+[Sky Arena](https://perpimons.com/game#sky-arena) and when supply stations close.
+
 ### [Release 134](profile/desk-2026-12-31-r134.json) · Pick two weapons for Sky Arena
 
 Press **Enter** in [Sky Arena](https://perpimons.com/game#sky-arena) to pair two of 12 weapons
