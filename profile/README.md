@@ -127,12 +127,12 @@ records in this browser. They leave your Terminal balance and points unchanged.
 ### Frontier
 
 After you hatch and save or skip your pet’s name, you enter Phoenix City.
-Other pilots can see your name here. Returning pilots choose **Enter Free Roam**.
+Other pilots can see your name here. Returning pilots choose **Enter Phoenix City**.
 Choose **Private room** to start alone or visit The Pilot House to go home.
 
-Choose **Shops** to walk to a counter, then press **E** or tap its action.
+Open **City Map → Shops** to walk to a counter, then press **E** or tap its action.
 Bell & Balance opens the trading terminal and Hourkeeper opens Open Gates.
-Close either panel to continue where you stopped. In the illustrated city,
+Choose **Back to Phoenix City** in the terminal to return to the counter. In the illustrated city,
 open **City actions** and choose **Shops** to use the services directly.
 
 In Phoenix City, click the scenery to look around with the mouse. Move
@@ -148,7 +148,7 @@ speed, invert the vertical axis or turn off tap-to-walk. This device saves
 mouse and touch preferences separately. **Reset** restores the defaults
 for the input you’re editing.
 
-Free Roam opens by default. Tap **Trading Desk** or press **T**. The **G**
+You start in Phoenix City. Tap **Trading Desk** or press **T**. The **G**
 shortcut and Hourkeeper’s Open Gates counter open the same desk. Each visit
 starts in **Practice**. Open **Stocks → NVDA**, check the bid and ask, and
 press **Long**. Fly across the city to see your pilot leave a coral trail.
@@ -166,7 +166,7 @@ The seven new markets use Phoenix perpetual prices. A Practice buy uses
 the best ask and a sell uses the best bid. The mark values the position.
 Fills are simulated and omit depth, fees and funding. **After hours**
 indicates the underlying market is closed. A stale Phoenix quote pauses
-orders on that feed. Crypto in Free Roam Practice uses sample prices.
+orders on that feed. The city’s Practice desk uses sample prices for crypto.
 
 **Sample** and **Phoenix** keep separate Practice positions. Return to the
 same feed to close. **Terminal · Orders & history** carries over your market
@@ -178,7 +178,7 @@ Look for **Practice · Filled** or **Live · Finalized** when you return
 to the city. These messages also appear without 3D effects.
 
 **[Live · USDC](#trading-with-real-funds)** uses real funds. Closing the
-panel, switching to Practice or leaving Free Roam keeps live positions open.
+panel, switching to Practice or leaving Phoenix City keeps live positions open.
 
 [Sky Arena](https://perpimons.com/game#sky-arena) is a first-person PvP arena
 above Phoenix City. You need a browser with WebGL enabled.
@@ -207,7 +207,7 @@ against a drone without earning City points.
 
 - On the ground, press **Q** or tap **↑** on a Walker to dash forward.
   It costs one pack charge. In the air, **Q** and **E** dash left and right.
-- Press **M** during a match or open Free Roam **Controls** to turn on
+- Press **M** during a match or open Phoenix City **Controls** to turn on
   **Aim assist**. It starts off. While you hold Aim, it slows mouse or touch
   movement over a visible target by up to 16%. You still steer the reticle.
 - Take cover after a hit. Both rigs recover 25 shield points per second
@@ -218,7 +218,7 @@ Choose **Roam hangar** to explore while you wait. Press **E** to reopen
 the ready room away from the return pad. **Beam down** takes you back
 to Phoenix Square and releases your seat.
 
-Meet a friend at Copper Pier in the same Free Roam world. Press **F** or
+Meet a friend at Copper Pier in the same instance of Phoenix City. Press **F** or
 tap **Board** to join their two-seat skiff or five-seat yacht. Open the helm
 and choose **Crew & chat**. The pilot can select **Give helm** beside a
 passenger’s name to let them steer.
@@ -248,7 +248,7 @@ Choose **Menu → Classic city** for Passport, Skyways and the original plaza.
 
 ### PERPI workshop
 
-In [Free Roam](#frontier), choose **PERPI workshop** in the city action bar.
+In [Phoenix City](#frontier), choose **PERPI workshop** in the city action bar.
 On small screens, open **City actions** first. In your room, choose
 **Practice pts**. Guests can browse. Sign in and choose **Check PERPI**
 to check your public Solana balance. Shopping requires at least 1,000 PERPI.
@@ -389,7 +389,7 @@ Invites expire after seven days. The result carries no prize or Survival points.
 After a practice match in [Agent Arena](https://perpimons.com/game#agent-arena),
 choose **Teach your pet from this match**. You can also open
 [Living Memory](https://perpimons.com/game#living-memory) from **Agents**
-in Free Roam or **Menu** in your room. Try **Sample SOL · Momentum**.
+in Phoenix City or **Menu** in your room. Try **Sample SOL · Momentum**.
 
 Pick a losing turn and choose **Preview lesson** to teach your pet to sit out
 when the same signal returns. Open **Compare all ten turns** to see how its
@@ -401,9 +401,9 @@ Saved lessons never place live orders.
 Use **Inheritance → Reserve for another pet** to pass one lesson to another
 hatchling on this profile. Each pet can inherit once.
 
-### Agents in Free Roam
+### Agents in Phoenix City
 
-Choose **Agents** in Free Roam or press **I**. Your practice controls open beside your pilot.
+Choose **Agents** in Phoenix City or press **I**. Your practice controls open beside your pilot.
 In a private room, choose the same activity from **Menu**.
 Start with Pilot Radio, train in Pilot School, face a rival in Agent Arena or teach a move in Living Memory.
 You can also send a scout, open your Perpimon Passport, check a proposal with Trading Copilot
@@ -411,7 +411,7 @@ and edit strategies in Agent Studio. Close the controls to return to the same sp
 
 ### Walk-up trading mentors
 
-In [Free Roam](https://perpimons.com/game#trading-mentors), choose **Agents → Trading Mentors**.
+In [Phoenix City](https://perpimons.com/game#trading-mentors), choose **Agents → Trading Mentors**.
 Walk to Tracker or Reversal by the Harbor Exchange clock. Press **E** or tap **Learn**.
 Tracker follows the last price move. Reversal takes the other side.
 In the illustrated city, choose **Meet** to start the same lesson.
@@ -434,7 +434,7 @@ Check the first move and ten-turn limit, then choose **Send scout**.
 
 ### Flight Report
 
-When your scout returns, open **Agents → Flight Report** in Free Roam.
+When your scout returns, open **Agents → Flight Report** in Phoenix City.
 You can also read a [private report](https://perpimons.com/game#flight-report) from Pilot Radio.
 Your latest flight must finish all ten Sample SOL turns with the same rules you have now.
 The report highlights a missed find or, if you collected everything, your best turn.
@@ -532,7 +532,7 @@ Files from the same pilot can be linked.
 
 ### Perpimon agents
 
-In Free Roam, open **Agents** (I) and choose **Perpimon agents · Solana**. You can
+In Phoenix City, open **Agents** (I) and choose **Perpimon agents · Solana**. You can
 also open [Perpimon agents](https://perpimons.com/game#pet-agent) from the room menu,
 Agent Studio or Perpimon Passport. Sign in with MetaMask on Solana to open a pilot by
 NFT address. **Run practice** replays ten Sample SOL turns. Pick a move and choose
@@ -622,7 +622,7 @@ In Phoenix City, choose **Night Shift → Practice with Eleven**, or press
 Flat for ten historical one-minute Phoenix SOL-PERP candles. If you break
 even or better, each gate gives you ten seconds instead of eight.
 
-Choose **Fly in Free Roam 3D**. Tap, drag or steer with WASD or the
+Choose **Fly in 3D**. Tap, drag or steer with WASD or the
 arrow keys. Press **E** to follow the guide. This practice flight places
 no live orders and grants no inherited skill.
 
@@ -671,7 +671,7 @@ and trading permissions on Phoenix. Finish any outstanding recovery yourself.
 
 ### Trading Desk
 
-In Free Roam, press **T** or tap **Trading Desk**. For directions in
+In Phoenix City, press **T** or tap **Trading Desk**. For directions in
 the 3D city, choose **Find the Trading Desk**. At Harbor Exchange, press
 **E** or tap **Enter Trading Desk**. Each visit to the counter starts
 in **Practice**.
@@ -778,7 +778,7 @@ It cannot confirm liquidation, close a position or change your practice pet.
 ## Trading with real funds
 
 Eligible adults can trade SOL-PERP, BTC-PERP and ETH-PERP with a single
-MetaMask Solana account. In Free Roam, open **Trading Desk** and select
+MetaMask Solana account. In Phoenix City, open **Trading Desk** and select
 **Crypto** before **Live · USDC**. Stocks, metals and FX stay in Practice.
 You can also use **Terminal → Live**. Check **Live market** for available
 entries before depositing. All three markets share the same collateral.
@@ -801,7 +801,7 @@ Survival and live Night Shift also use SOL-PERP only.
 Leverage can cause liquidation and loss of your collateral. Each routed fill costs **0.01%** in addition
 to Phoenix fees. Manual trades earn no PERPI. No game token is required.
 
-Terminal, Free Roam, Dead Drop and Player worlds beacons share one manual
+Terminal, Phoenix City, Dead Drop and Player worlds beacons share one manual
 Phoenix account. Checking your position needs no signature. Each live
 transaction needs separate wallet approval. Your Survival account is separate.
 
@@ -881,7 +881,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r124.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r125.json).
+
+[Release 124](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r124.json) · Watch trained pilots in the Marketplace
 
 [Release 123](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r123.json) · Bring a flight report back to the harbor
 

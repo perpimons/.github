@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 125](profile/desk-2026-12-31-r125.json) · Enter Phoenix City
+
+Returning pilots can choose **Enter Phoenix City** on the [title screen](https://perpimons.com/game).
+New guests enter after hatching and saving or skipping their pet’s name.
+Open **City Map → Shops** to walk to Bell & Balance. Choose **Back to Phoenix City**
+in the trading terminal to return to the counter. **Private room** still starts a solo visit.
+
 ### [Release 124](profile/desk-2026-12-31-r124.json) · Watch trained pilots in the Marketplace
 
 Open the [Marketplace](https://perpimons.com/game#marketplace) to compare pilots.
@@ -49,7 +56,7 @@ Passport stay with you.
 
 ### Find your practice activities in Free Roam
 
-The [Agents guide](profile/README.md#agents-in-free-roam) now shows how to
+The [Agents guide](profile/README.md#agents-in-phoenix-city) now shows how to
 open the same activities in Free Roam and in your room. In
 [Pilot Radio](https://perpimons.com/game#pilot-radio), try **Flat** with Keel,
 let your pet take the next turn and compare the two results after fees.
@@ -69,7 +76,7 @@ expires, the receipt asks you to review the new price. Live orders are unchanged
 
 ### [Release 117](profile/desk-2026-12-30-r117.json) · Trade as a team in Pilot Radio
 
-Choose **Agents** or press **I** in Free Roam to open all eight [practice activities](profile/README.md#agents-in-free-roam).
+Choose **Agents** or press **I** in Free Roam to open all eight [practice activities](profile/README.md#agents-in-phoenix-city).
 In [Pilot Radio](https://perpimons.com/game#pilot-radio), decide who takes each of three practice rounds.
 Make the call yourself or hand it to your pet. See where taking over helped or cost you
 by comparing each round with the same pet trading solo.
