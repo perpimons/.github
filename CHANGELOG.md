@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 30 December 2026
 
+### [Release 121](profile/desk-2026-12-30-r121.json) · Meet two trading mentors in Free Roam
+
+Walk to the Harbor Exchange clock and press **E** or tap **Learn**.
+[Compare Tracker and Reversal](https://perpimons.com/game#trading-mentors) on the same Sample SOL move.
+Test a lesson, then watch your wingman collect finds on a one-minute practice flight.
+
 ### [Release 120](profile/desk-2026-12-30-r120.json) · Trained Perpimons
 
 Open [Perpimon agents](https://perpimons.com/game#pet-agent) in your room to review a

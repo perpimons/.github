@@ -409,6 +409,24 @@ Start with Pilot Radio, train in Pilot School, face a rival in Agent Arena or te
 You can also send a scout, open your Perpimon Passport, check a proposal with Trading Copilot
 and edit strategies in Agent Studio. Close the controls to return to the same spot.
 
+### Walk-up trading mentors
+
+In [Free Roam](https://perpimons.com/game#trading-mentors), choose **Agents → Trading Mentors**.
+Walk to Tracker or Reversal by the Harbor Exchange clock. Press **E** or tap **Learn**.
+Tracker follows the last price move. Reversal takes the other side.
+In the illustrated city, choose **Meet** to start the same lesson.
+
+Watch turn two with Reversal. Sample SOL fell from $141.52 to $141.18 after a rise.
+A new pet went Long and lost $2.60. Reversal went Short and earned $2.20 after fees.
+Choose **Try a lesson → Test lesson** to see how going Short after a rise changes
+all ten practice turns and which items your pet recovers.
+
+**Keep & fly** uses your current rules. **Teach & fly** saves the lesson in Living Memory.
+A conflicting lesson can weaken an existing rule first. Both flights last one minute,
+even if you leave. Stay in third person to watch your wingman collect the chart.
+A win earns two signal, Flat earns one and a loss earns none. Earn three signal
+with at least one win in the first three turns for a survey chart. Practice only. No wallet or live orders.
+
 ### Pilot Radio
 
 [Open Pilot Radio](https://perpimons.com/game#pilot-radio) to trade three sample minutes of SOL together.
@@ -799,7 +817,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r120.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r121.json).
+
+[Release 120](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r120.json) · Trained Perpimons
 
 [Release 119](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-30-r119.json) · Twinfall opens in Sky Arena
 
