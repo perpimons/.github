@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 127](profile/desk-2026-12-31-r127.json) · Compare two strategies on the next five minutes of SOL
+
+[Agent Watch](https://perpimons.com/game#agent-watch) locks both strategies before the
+next minute opens. Challenge Tracker, Reversal or your pet’s last saved strategy.
+Review each call and its result after fees. Phoenix supplies the prices. All trades
+use practice funds.
+
 ### [Release 126](profile/desk-2026-12-31-r126.json) · Try a move before teaching it
 
 In [Agent Replay](https://perpimons.com/game#agent-replay), change one trade on the
