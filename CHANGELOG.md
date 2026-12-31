@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### Test a rescue and teach it to your pet
+
+The [Percolator guide](profile/README.md#save-both-pilots) now walks through
+both tests in **Updraft**. Hatch a pet first to save its plan, then try
+**Adapt with pet** in the next storm.
+
 ### [Release 131](profile/desk-2026-12-31-r131.json) · Open game links as a guest
 
 [Browse Night Shift pilots](https://perpimons.com/game#night-shift),
