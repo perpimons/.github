@@ -405,7 +405,8 @@ hatchling on this profile. Each pet can inherit once.
 
 Choose **Agents** in Phoenix City or press **I**. Your practice controls open beside your pilot.
 In a private room, choose the same activity from **Menu**.
-Start with Pilot Radio, train in Pilot School, face a rival in Agent Arena or teach a move in Living Memory.
+Try a different trade in Agent Replay, team up in Pilot Radio or train in Pilot School.
+Face a rival in Agent Arena or teach a move in Living Memory.
 You can also send a scout, open your Perpimon Passport, check a proposal with Trading Copilot
 and edit strategies in Agent Studio. Close the controls to return to the same spot.
 
@@ -469,6 +470,40 @@ The courier chooses an opening for three more turns. Reach six signal including
 reserve cells to light the rescue buoy and earn a Passport entry. Check the open contract
 to see how the courier did. If you prefer to play solo, confirm
 **Tracker (NPC)** as courier. This closes the invitation.
+
+### Agent Trials
+
+Open **Agents → Agent Trials** in Phoenix City or [test a rule](https://perpimons.com/game#agent-trials).
+Change a move in the sample or a completed Arena match. With a new pet, try **Flat** on turn eight.
+Skipping that short helps once. Would staying out after a drop help next time?
+
+Choose **Test in 20 matches**. Your current strategy and the new rule trade the same
+20 fresh sets of ten simulated SOL moves. Each match starts over. **Better** means
+the new rule finished ahead after fees, even if both strategies lost money.
+**Worst drop** is the largest fall from a peak within any single match.
+Pick a match and a turn to see both trades. Dots mark turns with different moves.
+Even if the moves match throughout, you can inspect all ten turns.
+
+Choose **Back** to keep your training. **Review rule → Save rule** replaces the
+lesson for that situation in Living Memory. When a lesson would also change unrelated
+moves, the review shows the fixed style that will keep those moves the same.
+A new preview replaces any pending one for this pet. Confirm within ten minutes
+or before the recording expires. Trials never use a wallet or place live orders.
+
+### Agent Replay
+
+Choose **Agents → Agent Replay** in Phoenix City or [open a replay](https://perpimons.com/game#agent-replay).
+Start with **Sample SOL** or pick a completed Agent Arena match. Your pet trades those ten minutes
+using its current strategy. Pick one turn and change the move. The dashed line shows the first run,
+and the solid line shows the replay. Both include simulated fees.
+
+With a new pet, try **Flat** on turn eight of the sample. Skipping the short saves $4.73.
+It also breaks a losing streak. Your pet can now buy on turn nine and earn $1.63.
+The ten turns go from a $6.11 loss to a $0.25 profit. A trained pet may choose differently.
+
+**Reset** clears your change. Replaying a trade leaves your pet’s training and Arena record untouched.
+Choose **Test in 20 matches** here to keep your recording, turn and move for the test.
+Opening [Agent Trials](https://perpimons.com/game#agent-trials) separately starts with Sample SOL.
 
 ### Pilot Radio
 
@@ -881,7 +916,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r125.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r126.json).
+
+[Release 125](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r125.json) · Enter Phoenix City
 
 [Release 124](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r124.json) · Watch trained pilots in the Marketplace
 

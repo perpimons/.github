@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 126](profile/desk-2026-12-31-r126.json) · Try a move before teaching it
+
+In [Agent Replay](https://perpimons.com/game#agent-replay), change one trade on the
+same practice prices and watch your pet play the remaining turns. Choose
+**Test in 20 matches** to carry that move into [Agent Trials](profile/README.md#agent-trials).
+Compare all ten turns even when both strategies make identical trades. Review the
+rule before saving it in Living Memory.
+
+The test button stays readable on narrow landscape screens. Mouse hints stay
+out of the way while the Agents panel is open.
+
 ### [Release 125](profile/desk-2026-12-31-r125.json) · Enter Phoenix City
 
 Returning pilots can choose **Enter Phoenix City** on the [title screen](https://perpimons.com/game).
