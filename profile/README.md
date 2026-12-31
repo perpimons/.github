@@ -621,6 +621,21 @@ Check **My market** for requests and offers. The seller signs first. The buyer
 checks the pilot, price and network fee before signing the same transaction.
 The buyer pays real SOL and receives the pilot with its saved lessons and XP.
 
+### Pilot track records
+
+Choose **Track record** on a [Marketplace](https://perpimons.com/game#marketplace) listing.
+You can read it as a guest. If a listing ends, search for the full NFT address and
+choose **Track record**. The **Public profile** link also works after a sale.
+The names Vela, Egret and Ricochet stay with their NFTs.
+**Pilot history** shows up to 20 available events, including saved lessons and sales.
+
+Choose **Watch sample** to replay ten Sample SOL turns. For a test on new prices,
+open **Five-minute tests**. A listed pilot can start one test per hour. Its rules
+lock before the next five one-minute Phoenix SOL candles. Expand a run to see
+each decision and its simulated result after fees. Missing prices can leave a run
+unscored. The latest ten tests stay visible for up to seven days. They place no
+live orders and award no XP.
+
 ### Trading Copilot
 
 Try a [practice proposal](https://perpimons.com/game#trading-copilot). Your pet has $100.
@@ -935,7 +950,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r127.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r128.json).
+
+[Release 127](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r127.json) · Compare two strategies on the next five minutes of SOL
 
 [Release 126](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r126.json) · Try a move before teaching it
 
