@@ -652,11 +652,15 @@ and choose **Percolator**. Echo takes the opposite side of a copy of your trade.
 Keep as much open as you can without either pilot facing liquidation in a rally or a drop.
 Each cell adds 1% of the starting trade value to one pilot’s margin.
 
-Try **Updraft** with a 1 SOL long and a 50% cut. Split the six cells evenly.
-The 19% rally forces Echo to close part of the short. Give Echo four cells and
-keep two. Both pilots keep 0.5 SOL open through either move. Your pet remembers
-the rescue on this device. Choose **Next storm** and **Adapt with pet** to see
-how it adjusts the split and cut.
+Hatch a pet first if you want to teach it a rescue. Try **Updraft** with a 1 SOL
+practice long. Set **Cut both positions** to 50% and **Your cells** to 3. Choose
+**Test both moves**. The 19% rally forces Echo to close part of the short.
+
+Change **Your cells** to 2, giving Echo four. Choose **Test both moves** again.
+Both pilots now keep 0.5 SOL open through either move. The browser saves the
+best plan for this pet and market on this device. Once your pet has learned
+a plan, choose **Next storm**, then **Adapt with pet** to see how it adjusts
+the split and cut.
 
 [Percolator](https://github.com/aeyakovenko/percolator) simulates both price moves for
 each of 70 plans. **Save Lean proof** gives you a file you can check with
