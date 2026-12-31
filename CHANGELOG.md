@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 133](profile/desk-2026-12-31-r133.json) · See your destination before hatching
+
+Open [Perpimon agents](https://perpimons.com/game#pet-agent) as a new guest.
+The hatchery now shows **UP NEXT → Perpimon agents** even if the room loads
+before the menu. Hatch a practice pet to continue to the pilot screen.
+
 ### [Release 132](profile/desk-2026-12-31-r132.json) · Check a pilot’s rescue
 
 Open [Docs](https://perpimons.com/docs). The [Percolator and Lean deep dive](https://perpimons.com/docs/percolator)

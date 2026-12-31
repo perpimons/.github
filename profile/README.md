@@ -594,8 +594,11 @@ Files from the same pilot can be linked.
 
 In Phoenix City, open **Agents** (I) and choose **Perpimon agents · Solana**. You can
 also open [Perpimon agents](https://perpimons.com/game#pet-agent) from the room menu,
-Agent Studio or Perpimon Passport. Sign in with MetaMask on Solana to open a pilot by
-NFT address. **Run practice** replays ten Sample SOL turns. Pick a move and choose
+Agent Studio or Perpimon Passport. If you open the link without a pet, look for
+**Perpimon agents** under **UP NEXT**. Hatch a practice pet to continue.
+
+Sign in with MetaMask on Solana to open a pilot by NFT address.
+**Run practice** replays ten Sample SOL turns. Pick a move and choose
 **Try lesson** to see how the lesson changes its decisions and results.
 
 Previews are free. To save a change, choose **Review save**. Saving skills and XP
@@ -1040,7 +1043,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r132.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r133.json).
+
+[Release 132](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r132.json) · Check a pilot’s rescue
 
 [Release 131c](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r131c.json) · Read a single practice round on a pilot card
 
