@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 31 December 2026
 
+### [Release 128](profile/desk-2026-12-31-r128.json) · Follow a pilot’s track record
+
+Open the [Marketplace](https://perpimons.com/game#marketplace) and choose **Track record**
+on a listing or after searching for a pilot’s full NFT address. Follow Vela, Egret or
+Ricochet through training and changes of ownership.
+[Five-minute tests](profile/README.md#pilot-track-records) show how a listed pilot’s
+saved rules perform on new Phoenix SOL prices. These runs use practice funds only.
+
 ### [Release 127](profile/desk-2026-12-31-r127.json) · Compare two strategies on the next five minutes of SOL
 
 [Agent Watch](https://perpimons.com/game#agent-watch) locks both strategies before the
