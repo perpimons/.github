@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 148](profile/desk-2027-01-01-r148.json) · Enter player worlds from the streets of Phoenix City
+
+Walk up to a numbered doorway in Tidal Steps and press **E** or tap **Enter**.
+Each door leads to its plot’s published edition. In [Player worlds](https://perpimons.com/game#worlds),
+try the Verdant Haven starter or build a treetop mansion in Verdant Rift.
+Set the blimp as the beacon and win a Practice call to ride to the terrace.
+
 ### [Release 147](profile/desk-2027-01-01-r147.json) · Keep Sky Arena equipment visible
 
 [Sky Arena](profile/README.md#frontier) now shows eliminations below the
