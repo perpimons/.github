@@ -65,9 +65,10 @@ For a separate simulation, select **Try a practice run**, then **Long 1 SOL** or
 **Settle next day** and **Cross the bridge**. You can also walk with
 WASD or the arrow keys. Switching views clears the simulation.
 
-When scoring starts on 1 January 2027 UTC, choose **View Survival progress**
-to see a public pet’s position and its estimated time toward four qualifying
-hours. The estimate alone grants no armor or access.
+Choose **View Survival progress**, enter a public Solana address and select
+**Check live pet**. You can see the pet’s position and estimated progress
+toward four qualifying hours. The estimate alone grants no armor or access.
+PublicNode receives the lookup and your IP address.
 
 From 2 January 2027 UTC, choose **Check bridge access**. If no completed
 day has a positive Survival total, the preview stays open. This check
@@ -1021,12 +1022,13 @@ about 15.14% of the original one billion tokens. The [funding transaction](https
 the entire first buy, including 287,609.019797 PERPI in Streamflow fees. The creator kept
 and burned zero tokens from this purchase. Check the [token guide](https://perpimons.com/token#supply)
 for the mint and original purchase. The [release schedule](https://perpimons.com/rewards#epochs)
-starts 31 December 2026 at 00:00 UTC. Scoring begins 24 hours later.
+began on 31 December 2026 at 00:00 UTC. Scoring began on 1 January 2027 at 00:00 UTC.
 
-Until 1 January 2027 at 00:00 UTC, **Survival scoring** counts down on the home
-page, on the game title screen and in **Room menu → Survival mining**. Select
-the timer on the home page to jump to [Survival rewards](https://perpimons.com/#mining).
-You can check the start time without signing in.
+Check a public pet’s estimated qualifying time in [Beacon Crossing](#beacon-crossing).
+If you’re enrolled, open **Room menu → Survival mining → My wallet**.
+Choose **Refresh Survival** after a minute or whenever your position changes.
+The first settlement window opens on 2 January at 00:00 UTC. For scores
+settled that day, claims open on 3 January at 00:00 UTC.
 
 - **Enrollment.** Check **Room menu → Survival mining → My wallet** for availability. Only the
   [dedicated SOL-PERP account](https://perpimons.com/hatch#survival) can earn points. Only the
@@ -1464,7 +1466,7 @@ These hashes cover the listed files only.
 The Phoenix [trader creation](https://explorer.solana.com/tx/33roGEu4yc4FH1FjPhjrPuU3ickXPyg65JfrFpDnXMh8kiA51ZziYBBPrzHuaCrTT7NWDMeNt6aUZxFvnd9Zfpgg)
 and [Flight registration](https://explorer.solana.com/tx/4ChxdVFTHTDvpyndnjfMHuodABvuEki7f4dUjVYF2zT2dxGVEG9HgtUhZbDkPijKH2V67KWFrzaMHz3yG45harWd)
 are public on Solana. Registration gives the builder no authority to trade from a player’s wallet.
-Survival scoring starts on 1 January 2027 at 00:00 UTC. The first claim window opens on 3 January.
+Survival scoring began on 1 January 2027 at 00:00 UTC. The earliest claims open on 3 January after settlement.
 The separate on-chain hatch, skin purchases and lineage burns remain unavailable.
 
 ### Solana mainnet · 26 December 2026
