@@ -14,6 +14,16 @@ In [Night Shift](profile/README.md#night-shift), **Live · SOL** can offer
 **What your pet learned** separates simulations from real fills. The December
 2026 replay lost money after estimated fees. Live orders use real funds.
 
+### [Release 151](profile/desk-2027-01-01-r151.json) · Recover a practice run after a connection drops
+
+If the connection drops as you start [Agent Watch](https://perpimons.com/game#agent-watch),
+the game checks for your run before you try again. After an interrupted save in
+[Agent Trials](https://perpimons.com/game#agent-trials), reload practice to see which rule stuck.
+
+Both squad pilots now see the same ten SOL price moves, even if the sample changes
+after the invite. If a Passport entry fails to save, Scout Flights holds the report
+reminder until the entry goes through.
+
 ### [Release 150](profile/desk-2027-01-01-r150.json) · See playable outfits in all seven homepage scenes
 
 The [homepage](https://perpimons.com/) now pairs each landscape with a pilot
