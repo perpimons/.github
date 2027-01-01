@@ -187,9 +187,16 @@ panel, switching to Practice or leaving Phoenix City keeps live positions open.
 
 [Sky Arena](https://perpimons.com/game#sky-arena) is a first-person PvP arena
 above Phoenix City. You need a browser with WebGL enabled.
-After hatching, use **Sky Arena** in the room menu
-to walk to the pad in the current world. Choose **Beam up** and open the
-hangar terminal. Pick an arena and choose **Walker** or **Hover**.
+After hatching, choose **Sky Arena** in the room menu to walk to the pad
+in the current world. If you walk there in a preview world, choose
+**Go to current pad** first. Select **Beam up** to see how many pilots are in the
+hangar and how many games are open. Hosts stay in the hangar until launch.
+In a crowd, you may see fewer pilots than the count shows.
+
+Choose **Open terminal**. You can find a friend’s game in the same world
+even if you can’t see their pilot. Look for the host’s name under
+**Open games**, select **Join**, then **Accept seat**.
+To host, pick an arena below the list and choose **Walker** or **Hover**.
 
 - **Cloudbreak** takes 2 to 24 pilots. Select **Host Cloudbreak** to start a
   room. When one pilot reaches 30 eliminations, scoring pauses. Team up
@@ -202,8 +209,7 @@ hangar terminal. Pick an arena and choose **Walker** or **Hover**.
 - **Pier 09** takes 2 to 4 pilots. Select **Create game**. Reach 15
   eliminations first or hold the lead when four minutes are up.
 
-Friends in the same world select **Join** under **Open games**, then
-**Accept seat**. Once everyone is ready, the host selects **Start match**.
+Once everyone is ready, the host selects **Start match**.
 If Cloudbreak is already underway, choose **Spectate event** to watch
 or **Join now** to take an open seat. **Solo practice** lets you train
 against a drone without earning City points.
@@ -1070,7 +1076,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r134.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r135.json).
+
+[Release 134](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r134.json) · Pick two weapons for Sky Arena
 
 [Release 133](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r133.json) · See your destination before hatching
 
