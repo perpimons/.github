@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Recover a scout flight and keep your finds
+
+The [Scout Flights guide](profile/README.md#scout-flights) shows how to retry an
+unreadable log or recall your scout without losing recovered finds. The
+[Harbor Lights guide](profile/README.md#harbor-lights) explains when you keep
+your daily entry.
+
 ### [Release 142](profile/desk-2027-01-01-r142.json) · Visit player-built plots in Phoenix City
 
 Open [City plots](https://perpimons.com/game#world-properties) at Nine Knot Sails
