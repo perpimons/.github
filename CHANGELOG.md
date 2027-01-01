@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Check the full PERPI amount for a City plot
+
+When sales are open, the [City plots](https://perpimons.com/game#world-properties)
+register uses fresh buy and sell quotes if the last price is over two minutes old.
+The game checks the full rounded amount before offering a review. If the
+quote expires, choose **Refresh price** in your published world.
+
 ### [Release 146](profile/desk-2027-01-01-r146.json) · Explore seven pilot scenes on the homepage
 
 Use the arrows or thumbnails on the [homepage](https://perpimons.com/)

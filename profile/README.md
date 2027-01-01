@@ -406,8 +406,11 @@ Try a Practice call at its beacon to help restore the world.
 
 When purchases are open, sign in before building. Publish with the same
 wallet and choose **World → Review $10 plot**. The game quotes $10 in
-PERPI, rounded up to a whole token. Check the burn and SOL costs before
-choosing **Burn & mint**. Use **Check plot status** after an interruption.
+PERPI, rounded up to a whole token. When the last price is over two minutes
+old, the game checks fresh buy and sell quotes and verifies the full burn
+amount. If the quote expires, choose **Refresh price**. Check the PERPI and
+SOL costs before choosing **Burn & mint**. If the reply goes missing,
+choose **Check plot status**.
 The NFT transfers that published edition and its address. The builder keeps
 the draft and crew access. Future edits and deletions leave the plot intact.
 
