@@ -15,7 +15,7 @@ from pathlib import Path
 PROFILE = Path(__file__).resolve().parents[1] / "profile"
 RELEASE = re.compile(r"(practice|desk)-([0-9]{4}-[0-9]{2}-[0-9]{2})(?:-r([1-9][0-9]*)([a-z]?))?\.json")
 ASSET = re.compile(r"(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)+")
-ROUTES = {"index.html": "/", "game.html": "/game", "battle.html": "/battle",
+ROUTES = {"index.html": "/", "game.html": "/game", "pilots.html": "/pilots", "battle.html": "/battle",
           "terms.html": "/terms", "privacy.html": "/privacy",
           "docs.html": "/docs", "percolator.html": "/docs/percolator"}
 VERSIONED_ART = re.compile(

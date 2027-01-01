@@ -738,6 +738,19 @@ Wallet balances, inventory and trading permissions stay with the seller.
 
 ### Pilot track records
 
+Open [Metaplex pilots](https://perpimons.com/pilots) and select a pilot or
+enter its NFT address. In the game choose **Track record → Verify and replay**.
+See up to seven days of Phoenix SOL practice tests, including solo runs.
+Choose a test and a turn, then try a different move on the same five prices.
+The chart shows simulated P&L after fees. **Download evidence** lets you
+check the signed rules and replay the arithmetic offline. Perpimons supplies
+the price history and timestamps.
+
+Choose **Load SOL prices** to compare your next practice move with the pilot.
+In the game, **Teach from a fill** previews how a practice or verified manual
+live trade would change the pilot’s rule, XP and ten-turn practice result.
+Only the holder can save a lesson. The fill and the player’s live P&L stay private.
+
 Choose **Track record** on a [Marketplace](https://perpimons.com/game#marketplace) listing.
 You can read it as a guest. If a listing ends, search for the full NFT address and
 choose **Track record**. The **Public profile** link also works after a sale.
@@ -1184,7 +1197,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r142.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r143.json).
+
+[Release 142](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r142.json) · Visit player-built plots in Phoenix City
 
 [Release 141](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r141.json) · See how players try your pilots
 
