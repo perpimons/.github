@@ -636,12 +636,26 @@ signature and a real SOL network fee. The transfer to your own address in a save
 confirms you still own the NFT. The pilot cannot spend funds or place live orders.
 
 To mint a pilot, save a lesson in Living Memory or finish a Scout Flight with your
-saved pet first. **Review mint** shows the public training record and real SOL cost.
+saved pet first. **Review mint** shows the public training record, Metaplex agent
+identity and real SOL cost. New pilots register when minted. Open **Metaplex Agent
+Registry** to check the identity address and **Agent profile JSON**. Registration
+gives the pilot no access to your wallet or live trading.
 After minting, training moves to Perpimon agents. A gift or sale transfers the pilot’s
 lessons, XP and saved medals. Your private save, signed Passport, inventory and wallet access stay
 with you. Check the recipient, price and network fee before signing. Finalized transfers
 are permanent. See [transfer terms](https://perpimons.com/terms#pet-agent) and
 [public training data](https://perpimons.com/privacy#pet-agent).
+
+You can keep training an older pilot without registering it. To review a move,
+open **My agents → Register this pilot with Metaplex → Review migration · Real SOL**.
+First remove any listing, leave Pilot League and let pending reviews, matches and
+rematches finish. Save any outstanding medals. Check both addresses, the recipient,
+training and total SOL cost before you sign.
+
+Migration permanently retires the original NFT as a collectible in your wallet.
+Only the new NFT can play. It keeps the saved moves, XP, medals and current weekly
+score. The new history starts at revision 1. Earlier match receipts, sales and
+final standings keep the original address.
 
 Choose **Bring to Free Roam** on a pilot you own. Open **Agents** in Phoenix
 City to see its next Phoenix SOL call and the last simulated result.
@@ -680,7 +694,8 @@ Wallet balances, inventory and trading permissions stay with the seller.
 Choose **Track record** on a [Marketplace](https://perpimons.com/game#marketplace) listing.
 You can read it as a guest. If a listing ends, search for the full NFT address and
 choose **Track record**. The **Public profile** link also works after a sale.
-The names Vela, Egret and Ricochet stay with their NFTs.
+For a retired collectible, choose **View the registered pilot** to open its new
+track record. The names Vela, Egret and Ricochet follow their pilots through migration.
 **Pilot history** shows up to 20 available events, including saved lessons and sales.
 When matching records are available, **Training carried over** links the revisions
 before and after a gift or sale. **Training rematches** shows up to five recent
@@ -1118,7 +1133,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r136.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r137.json).
+
+[Release 136](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r136.json) · Train a pilot on a Phoenix replay
 
 [Release 135](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r135.json) · Find pilots and open games in Sky Arena
 
