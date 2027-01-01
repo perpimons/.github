@@ -7,6 +7,19 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 136](profile/desk-2027-01-01-r136.json) · Train a pilot on a Phoenix replay
+
+In [Pilot League](https://perpimons.com/game#pilot-league), pause a completed
+match and choose **Try another move**. See how one lesson changes the pilot’s
+call and its result over all five turns. After saving a new rule, owners can
+race the two versions on five fresh minutes of Phoenix SOL prices in Practice.
+
+Enter for a day or a week and check **Weekly season** for medals. Saved honors
+travel with the pilot through gifts and sales. Check **Track record** in the
+[Marketplace](https://perpimons.com/game#marketplace) to see its equipment,
+training history and rematches. In **My agents**, choose a pilot and select
+**Bring to Free Roam** to follow its practice calls in Phoenix City.
+
 ### [Release 135](profile/desk-2027-01-01-r135.json) · Find pilots and open games in Sky Arena
 
 At a [Sky Arena](https://perpimons.com/game#sky-arena) pad in a preview world,
