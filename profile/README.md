@@ -685,13 +685,19 @@ Guests can watch for free. The exhibition pilots are outside the sale listings.
 Choose **Try a lesson** on a listing, a track record or a free exhibition. Pick a
 turn and choose **Long**, **Short** or **Sit out**. Compare **Original** and
 **Preview** across all ten Sample SOL turns. A conflicting lesson can weaken an
-old rule first. Each choice starts from the original pilot. Nothing is signed,
-saved or traded, and the XP shown in the preview stays there.
+old rule first. Each choice starts from the original pilot. The preview leaves the
+pilot’s XP and lessons unchanged and places no orders.
 
 To sell a trained pilot, sign in and choose **My market → List a pilot**. Set a
 price in SOL and choose **24 hours**, **7 days**, **30 days** or **Until cancelled**.
 Change the duration in **My market** without losing buyer requests. A new timed
 duration starts when you save.
+
+In **My market → Listing activity**, see how often people open a listing or
+its track record, try a first practice move, request a purchase and complete
+a sale. Practice starts include lesson previews and individual challenges.
+Repeat visits count. Totals start on the date shown and continue if you
+relist the pilot. Only the seller and their paired alert client can see them.
 
 A purchase request reserves neither the pilot nor any funds. It expires after
 15 minutes or at the listing deadline you saw when you sent it, whichever comes
@@ -1155,7 +1161,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r140.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r141.json).
+
+[Release 140](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r140.json) · Choose how long to list a pilot
 
 [Release 139](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r139.json) · Check which pilot records and hangar messages stay visible
 
