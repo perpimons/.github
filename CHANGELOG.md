@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 140](profile/desk-2027-01-01-r140.json) · Choose how long to list a pilot
+
+List a trained pilot in the [Marketplace](https://perpimons.com/game#marketplace)
+for 24 hours, 7 days, 30 days or until cancelled. Change the duration in
+**My market** without losing requests or changing your price. Buyers still
+need your approval. Saving new training or transferring the pilot ends the listing.
+
 ### [Release 139](profile/desk-2027-01-01-r139.json) · Check which pilot records and hangar messages stay visible
 
 The [Pilot League guide](https://perpimons.com/hatch#pilots) shows how to change

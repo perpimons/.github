@@ -688,9 +688,11 @@ turn and choose **Long**, **Short** or **Sit out**. Compare **Original** and
 old rule first. Each choice starts from the original pilot. Nothing is signed,
 saved or traded, and the XP shown in the preview stays there.
 
-To sell a trained pilot, sign in and choose **My market → List a pilot**. Listings
-last up to 24 hours. A sale request expires after 15 minutes or when the listing
-ends, whichever comes first. It reserves neither the pilot nor any funds.
+To sell a trained pilot, sign in and choose **My market → List a pilot**. Set a
+price in SOL and choose **24 hours**, **7 days**, **30 days** or **Until cancelled**.
+Change the duration in **My market** without losing buyer requests. A new timed
+duration starts when you save. A purchase request lasts up to 15 minutes or until
+the listing ends, whichever comes first. It reserves neither the pilot nor any funds.
 
 A verified Metaplex Core fee collection alone keeps the listing active. Saving new
 training or transferring the pilot ends it. Sending the pilot back does not reopen it.
@@ -1148,7 +1150,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r139.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r140.json).
+
+[Release 139](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r139.json) · Check which pilot records and hangar messages stay visible
 
 [Release 138](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r138.json) · Tune your aim and chat in the Sky Arena hangar
 
