@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 149](profile/desk-2027-01-01-r149.json) · Spot different visor lights on shells and evolutions
+
+Open the [wardrobe preview](https://perpimons.com/#companions) and compare
+Glacier Lens’s three horizontal lines with Fault Surveyor’s paired bars.
+In the game, **Menu → Pet Evolution** shows Vanguard’s stacked pixels,
+Tidewing’s blocks and Ember Drake’s narrow slits. Blinks and health
+warnings still use the same short bars across forms.
+
 ### [Release 148](profile/desk-2027-01-01-r148.json) · Enter player worlds from the streets of Phoenix City
 
 Walk up to a numbered doorway in Tidal Steps and press **E** or tap **Enter**.
