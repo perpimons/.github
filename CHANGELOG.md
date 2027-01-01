@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 146](profile/desk-2027-01-01-r146.json) · Explore seven pilot scenes on the homepage
+
+Use the arrows or thumbnails on the [homepage](https://perpimons.com/)
+to switch between seven landscapes. Select a place name to explore its
+activity. For example, Prism Yards takes you to Prism Forge. Refreshing
+the tab brings up a different scene when session storage is available.
+
 ### [Release 145](profile/desk-2027-01-01-r145.json) · Launch across Verdant Rift and dodge meteors on Emberline
 
 [Sky Arena](profile/README.md#frontier) adds two six-pilot maps. Set a goal
