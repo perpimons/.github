@@ -1002,9 +1002,12 @@ to repeat just the local effect.
 
 ### Phoenix battles
 
-From **1 January 2027, 00:00 UTC**, eligible pilots can open **District Duels → Phoenix battles**.
+Open **District Duels → Phoenix battles** and check for **Real funds · 18+** or **Closed**.
+Guests can read **How Phoenix battles work** without connecting a wallet.
+[Eligibility restrictions](https://perpimons.com/terms#eligibility) apply.
+
 The challenger locks 0.001 to 1 SOL and pays permanent receipt rent. The named opponent has
-15 minutes to match that stake. Both need funded Survival accounts without open positions.
+15 minutes to match that stake. Both need funded Survival accounts with no open position or active cooldown.
 Each trades 0.02 SOL-PERP and records entry and exit during the same hour. The better net
 USDC result wins both stakes. A sole finisher wins at timeout. A tie or no finishers refunds
 both stakes. An expired invitation refunds the challenger. Anyone can submit settlement.

@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Check Phoenix battle access
+
+Open **District Duels → [Phoenix battles](profile/README.md#phoenix-battles)**.
+The panel now shows **Real funds · 18+**. Guests can read **How Phoenix battles work**
+without connecting a wallet. District Duels remain free and use simulated positions.
+
 ### Track a pet’s Survival progress
 
 Survival scoring began at 00:00 UTC. In [Beacon Crossing](profile/README.md#beacon-crossing),
