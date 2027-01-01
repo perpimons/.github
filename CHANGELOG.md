@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Check a buyer’s deadline after a listing extension
+
+The [Pilot Marketplace guide](profile/README.md#pilot-marketplace) explains
+why extending a listing leaves existing request deadlines unchanged. Check
+**My market** for the time left on your request.
+
 ### [Release 140](profile/desk-2027-01-01-r140.json) · Choose how long to list a pilot
 
 List a trained pilot in the [Marketplace](https://perpimons.com/game#marketplace)

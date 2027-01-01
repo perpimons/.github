@@ -691,8 +691,13 @@ saved or traded, and the XP shown in the preview stays there.
 To sell a trained pilot, sign in and choose **My market → List a pilot**. Set a
 price in SOL and choose **24 hours**, **7 days**, **30 days** or **Until cancelled**.
 Change the duration in **My market** without losing buyer requests. A new timed
-duration starts when you save. A purchase request lasts up to 15 minutes or until
-the listing ends, whichever comes first. It reserves neither the pilot nor any funds.
+duration starts when you save.
+
+A purchase request reserves neither the pilot nor any funds. It expires after
+15 minutes or at the listing deadline you saw when you sent it, whichever comes
+first. If you send a request two minutes before expiry, the seller has two
+minutes to respond even if they extend the listing. Ending the listing clears
+pending requests.
 
 A verified Metaplex Core fee collection alone keeps the listing active. Saving new
 training or transferring the pilot ends it. Sending the pilot back does not reopen it.
