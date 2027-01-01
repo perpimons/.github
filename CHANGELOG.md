@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Recover a Scout Flight when a Passport save stalls
+
+In [Scout Flights](profile/README.md#scout-flights), use **Check again** if a
+solo report is waiting for a Passport entry. For a squad, try the same code
+before it expires. The [Agent Studio guide](profile/README.md#agent-studio)
+also explains how long you have to save a strategy from Exchange.
+
 ### [Release 152](profile/desk-2027-01-01-r152.json) · Ride the Galeglass Line to Highwind
 
 In 3D Phoenix City, open **Play → Galeglass Line → Salvage Docks**.
