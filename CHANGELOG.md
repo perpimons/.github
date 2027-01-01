@@ -5,6 +5,16 @@
 Each release link opens the list of browser files and their SHA-256 hashes. The notes describe
 what changed at the time. For current availability, see the [player guide](profile/README.md).
 
+## 1 January 2027
+
+### Track a pet’s Survival progress
+
+Survival scoring began at 00:00 UTC. In [Beacon Crossing](profile/README.md#beacon-crossing),
+choose **View Survival progress** to check a public pet’s estimated time toward four qualifying
+hours. The free crossing stays open until the first settled Survival day.
+[Settlement](profile/README.md#survival-rewards) opens on 2 January UTC. For scores settled
+that day, claims open on 3 January UTC.
+
 ## 31 December 2026
 
 ### Check which sights your guns include
