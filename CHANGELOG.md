@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### Try a lesson on a recorded pilot test
+
+The [pilot guide](profile/README.md#pilot-track-records) shows which turns
+let you test a new rule and why one lesson might only weaken the old one.
+It also explains which SOL fills you can use at the practice desk.
+
 ### [Release 143](profile/desk-2027-01-01-r143.json) · Replay a Metaplex pilot’s trading decisions
 
 Follow a [pilot’s trading record](https://perpimons.com/pilots) across training
