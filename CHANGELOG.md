@@ -7,6 +7,27 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 142](profile/desk-2027-01-01-r142.json) · Visit player-built plots in Phoenix City
+
+Open [City plots](https://perpimons.com/game#world-properties) at Nine Knot Sails
+to visit a published world, copy its address or check who holds its NFT.
+A winning Practice call at the beacon can help restore the landscape.
+
+When sales are open, a signed-in builder can buy a plot for $10 worth of
+PERPI plus SOL costs. **Review $10 plot** shows the burn and fees before
+signing. Transferring the NFT passes the public edition and city address
+to the next holder. Private drafts and crew access stay with the builder.
+
+At [Trading Mentors](https://perpimons.com/game#trading-mentors), **Teach & fly** saves the
+lesson only when the scout takes off. If the reply goes missing, the game checks for that
+flight. [Flight Report](https://perpimons.com/game#flight-report) also checks for an
+existing retry and only offers comparisons that still match your rules and the sample.
+
+[Harbor Lights](https://perpimons.com/game#harbor-lights) checks for an existing run
+before asking you to lock a strategy again. In [Scout Contracts](https://perpimons.com/game#scout-contracts),
+the courier sees the deadline before choosing an opening. **Retry delivery** uses the
+same code. Each pet gets credit once.
+
 ### [Release 141](profile/desk-2027-01-01-r141.json) · See how players try your pilots
 
 After listing a pilot, open the [Marketplace](https://perpimons.com/game#marketplace)

@@ -381,6 +381,17 @@ on Solana. **World → Open saved edition** opens a
 solo flight from the transaction. Unpublishing closes the atlas visit link.
 It cannot erase a signed edition. Building and visiting still cost nothing.
 
+Open [City plots](https://perpimons.com/game#world-properties) from **Player worlds**
+at Nine Knot Sails. Visit a plot, copy its address or verify the NFT holder.
+Try a Practice call at its beacon to help restore the world.
+
+When purchases are open, sign in before building. Publish with the same
+wallet and choose **World → Review $10 plot**. The game quotes $10 in
+PERPI, rounded up to a whole token. Check the burn and SOL costs before
+choosing **Burn & mint**. Use **Check plot status** after an interruption.
+The NFT transfers that published edition and its address. The builder keeps
+the draft and crew access. Future edits and deletions leave the plot intact.
+
 The [privacy guide](https://perpimons.com/privacy#player-worlds) explains what visitors see.
 
 Up to twelve pilots can fly together. Choose **Fly to beacon** and take a
@@ -468,7 +479,9 @@ A new pet went Long and lost $2.60. Reversal went Short and earned $2.20 after f
 Choose **Try a lesson → Test lesson** to see how going Short after a rise changes
 all ten practice turns and which items your pet recovers.
 
-**Keep & fly** uses your current rules. **Teach & fly** saves the lesson in Living Memory.
+**Keep & fly** uses your current rules. **Teach & fly** saves the lesson in Living Memory
+only when the flight starts. If you lose the connection, check **Scout Flights** before trying again.
+A preview lasts ten minutes. Testing another lesson replaces it.
 A conflicting lesson can weaken an existing rule first. Both flights last one minute,
 even if you leave. Stay in third person to watch your wingman collect the chart.
 A win earns two signal, Flat earns one and a loss earns none. Earn three signal
@@ -516,6 +529,8 @@ The courier chooses an opening for three more turns. Reach six signal including
 reserve cells to light the rescue buoy and earn a Passport entry. Check the open contract
 to see how the courier did. If you prefer to play solo, confirm
 **Tracker (NPC)** as courier. This closes the invitation.
+If delivery loses its connection, choose **Retry delivery** to check the same run.
+Each participating pet earns one Passport entry per successful delivery.
 
 ### Agent Watch
 
@@ -1165,7 +1180,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r141.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r142.json).
+
+[Release 141](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r141.json) · See how players try your pilots
 
 [Release 140](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r140.json) · Choose how long to list a pilot
 
