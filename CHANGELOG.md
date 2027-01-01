@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### See why a Night Shift skipped an entry
+
+In [Night Shift](profile/README.md#night-shift), **Live · SOL** can offer
+**Wait for evidence**. This experimental strategy can skip an entire shift.
+**What your pet learned** separates simulations from real fills. The December
+2026 replay lost money after estimated fees. Live orders use real funds.
+
 ### [Release 150](profile/desk-2027-01-01-r150.json) · See playable outfits in all seven homepage scenes
 
 The [homepage](https://perpimons.com/) now pairs each landscape with a pilot
