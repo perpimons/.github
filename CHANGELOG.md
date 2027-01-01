@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 145](profile/desk-2027-01-01-r145.json) · Launch across Verdant Rift and dodge meteors on Emberline
+
+[Sky Arena](profile/README.md#frontier) adds two six-pilot maps. Set a goal
+from 1 to 50 in a regular match or watch a live game from the terminal.
+Try the firing range and bot matches, save up to five classes with custom
+reticles and look for grapple and jet overclock pickups.
+
+This update also changes Sunfall’s blast, speeds up shots at range, fixes
+hit detection on weapon swaps and smooths movement during delayed updates.
+
 ### [Release 144](profile/desk-2027-01-01-r144.json) · Build and visit Phoenix City plots in 3D
 
 At Nine Knot Sails, open [Player worlds](https://perpimons.com/game#worlds).
