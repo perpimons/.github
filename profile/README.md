@@ -37,7 +37,9 @@ Practice orders carry no fees, earn no tokens and never reach the exchange.
 
 Your first practice fill each UTC day earns **8 points**. Top up oil and rest your pet
 on the same day for **2 more**. At **10 lifetime points**, open the wardrobe and
-try on **Fault Surveyor**.
+try on **Fault Surveyor**. Look for its paired vertical bars. Compare
+them with Glacier Lens’s three lines or Obsidian Scarab’s two in the
+[wardrobe preview](https://perpimons.com/#companions).
 
 Your guest pet and room stay in this browser. Online modes keep [separate records](https://perpimons.com/privacy#district-duels).
 To keep your pet across devices, sign in with a Solana wallet. If your profile has no pet,
@@ -1237,7 +1239,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r148.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r149.json).
+
+[Release 148](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r148.json) · Enter player worlds from the streets of Phoenix City
 
 [Release 147](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r147.json) · Keep Sky Arena equipment visible
 
