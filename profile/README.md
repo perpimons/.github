@@ -18,8 +18,9 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 ## Practice now
 
 On the [homepage](https://perpimons.com/), use the arrows or thumbnails to
-browse seven pilot scenes. Select **Canopy Exchange** to find Pilot School
-or **Cinder Hollow** to meet the world bosses.
+browse seven pilot scenes. Look for Fault Surveyor over **Canopy Exchange**
+or Ember Drake over **Cinder Hollow**. Select the place name to find Pilot
+School or meet the world bosses.
 
 On the [game title screen](https://perpimons.com/game), choose **Play as guest**
 if you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility).
@@ -1239,7 +1240,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r149.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r150.json).
+
+[Release 149](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r149.json) · Spot different visor lights on shells and evolutions
 
 [Release 148](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r148.json) · Enter player worlds from the streets of Phoenix City
 
