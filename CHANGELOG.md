@@ -9,10 +9,11 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ### [Release 141](profile/desk-2027-01-01-r141.json) · See how players try your pilots
 
-Open [My market](https://perpimons.com/game#marketplace) and check **Listing activity**.
-Compare listing views, first practice decisions, purchase requests and finalized
-sales for each pilot. A paired computer can alert you when a buyer is waiting.
-You still review each request and sign each sale.
+After listing a pilot, open the [Marketplace](https://perpimons.com/game#marketplace)
+and choose **My market**. Under **Listing activity**, compare views, first
+practice moves, purchase requests and finalized sales for each pilot.
+A paired computer can alert you when a buyer is waiting. You still review
+each request and sign each sale.
 
 ### Check a buyer’s deadline after a listing extension
 
