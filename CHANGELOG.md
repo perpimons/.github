@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 152](profile/desk-2027-01-01-r152.json) · Ride the Galeglass Line to Highwind
+
+In 3D Phoenix City, open **Play → Galeglass Line → Salvage Docks**.
+[Buy power cells](profile/README.md#galeglass-line) for the gondola with
+a $40 practice budget. Stock up at Kite Yard to reach Highwind with $9
+left on the Rotor run. Choose **Explore** to find cheaper cells on foot
+or use your last fill to power the turbines.
+
 ### See why a Night Shift skipped an entry
 
 In [Night Shift](profile/README.md#night-shift), **Live · SOL** can offer
