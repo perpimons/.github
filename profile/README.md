@@ -1249,7 +1249,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r150.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r151.json).
+
+[Release 150](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r150.json) · See playable outfits in all seven homepage scenes
 
 [Release 149](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r149.json) · Spot different visor lights on shells and evolutions
 
