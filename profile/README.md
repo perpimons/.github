@@ -699,6 +699,10 @@ a sale. Practice starts include lesson previews and individual challenges.
 Repeat visits count. Totals start on the date shown and continue if you
 relist the pilot. Only the seller and their paired alert client can see them.
 
+A paired computer can check request deadlines and finalized sales. It cannot
+approve a sale. To stop sharing, open **My market → Disconnect alerts** and
+choose **Confirm disconnect**. Your listings and pending requests stay open.
+
 A purchase request reserves neither the pilot nor any funds. It expires after
 15 minutes or at the listing deadline you saw when you sent it, whichever comes
 first. If you send a request two minutes before expiry, the seller has two
