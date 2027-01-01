@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 135](profile/desk-2027-01-01-r135.json) · Find pilots and open games in Sky Arena
+
+At a [Sky Arena](https://perpimons.com/game#sky-arena) pad in a preview world,
+choose **Go to current pad** to meet your friends. **Beam up** to see how many
+pilots are in the hangar and how many games are open. Nearby hosts stay in
+view while they wait, and pilot names are easier to read across the hangar.
+Even if you can’t see your friend in the crowd, choose **Open terminal**.
+Find their name under **Open games** above the arena choices, select **Join**,
+then **Accept seat**.
+
 ### Check Phoenix battle access
 
 Open **District Duels → [Phoenix battles](profile/README.md#phoenix-battles)**.
