@@ -7,6 +7,15 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 137](profile/desk-2027-01-01-r137.json) · Check a pilot’s Metaplex registration
+
+Open [Perpimon agents](https://perpimons.com/game#pet-agent) and expand
+**Metaplex Agent Registry** on a new pilot to check its identity and practice
+profile. You can still train an older pilot. An optional [migration](profile/README.md#perpimon-agents)
+moves its saved training, XP, medals and open weekly score to a new registered NFT.
+The original permanently retires as a collectible. Review both addresses and
+the real SOL cost before signing. Registration grants no live trading access.
+
 ### [Release 136](profile/desk-2027-01-01-r136.json) · Train a pilot on a Phoenix replay
 
 In [Pilot League](https://perpimons.com/game#pilot-league), pause a completed
