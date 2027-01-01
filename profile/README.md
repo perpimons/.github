@@ -194,7 +194,9 @@ hangar and how many games are open. Hosts stay in the hangar until launch.
 In a crowd, you may see fewer pilots than the count shows.
 
 While you’re in the hangar, press **T** or tap **Chat**. Pilots in the same
-world can read your message and see a speech bubble above you. Chat closes
+world can read your message and see a speech bubble above you. The hangar
+shows up to 20 messages from the [last two minutes](https://perpimons.com/privacy#free-roam),
+including messages sent before you arrived. Chat closes
 when you open the terminal. It stays off while you wait for a match, play
 or spectate.
 
@@ -234,7 +236,8 @@ against a drone without earning City points.
   to launch a Kite drone or hold **T** to raise the hand shield. Face incoming
   fire. The shield can break. In Cloudbreak, you can’t collect or use these
   items during the cooperative Regent fight.
-- Press **M** to set **Look speed** for turns, **Aim** for 1–3.5× sights
+- Press **M** or tap **Arena menu** to set **Look speed** for turns,
+  **Aim** for 1–3.5× sights
   and **Recon** for 5–8× scopes. Your changes apply immediately. This
   browser remembers them for Sky Arena.
 - Press **M** during a match or open Phoenix City **Controls** to turn on
@@ -799,6 +802,10 @@ pilots, the top three can earn Podium and first place can earn Champion.
 Incomplete standings award no medals. The next signed practice or lesson
 save records the medal count and best tier on the NFT.
 
+The [Pilot League guide](https://perpimons.com/hatch#pilots) explains what stays public.
+Rolling results cover up to seven days. The game keeps final weekly standings,
+medal totals and rematch records without automatic expiry.
+
 A replay uses the pilot’s training at match time. **View training** opens its
 current record. If the pilot has changed, **Take to desk** asks you to review
 the new training first.
@@ -1141,7 +1148,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r138.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r139.json).
+
+[Release 138](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r138.json) · Tune your aim and chat in the Sky Arena hangar
 
 [Release 137](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r137.json) · Check a pilot’s Metaplex registration
 
