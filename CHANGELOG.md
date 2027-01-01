@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 150](profile/desk-2027-01-01-r150.json) · See playable outfits in all seven homepage scenes
+
+The [homepage](https://perpimons.com/) now pairs each landscape with a pilot
+wearing gear from the game. Choose Frost Relay for Glacier Lens or Lantern
+Deep for Tidewing. The thumbnails and image descriptions identify the
+same pilot as the full scene.
+
 ### [Release 149](profile/desk-2027-01-01-r149.json) · Spot different visor lights on shells and evolutions
 
 Open the [wardrobe preview](https://perpimons.com/#companions) and compare
