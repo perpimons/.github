@@ -997,12 +997,19 @@ a separate trading signer for that shift. Its permission lasts until revocation 
 If the review shows an inherited pause, you must approve it for that shift. It can block one entry
 if your pet reaches that decision. It cannot open a trade or delay an exit.
 
-For an optional strategy, choose **Live · SOL → Learn from live trades**.
-Review the last eight completed learning trades for this wallet. A trade
-counts only after entry and exit are finalized, the position is flat and
-control has returned to you. Results after trading fees adjust how the
-pet ranks momentum, reversal and breakout. It can wait instead of trading.
-Practice shifts never count. Choosing another strategy skips this history.
+Under **Live · SOL**, two optional strategies can use this wallet’s last
+eight completed learning trades. **Learn from live trades** ranks momentum,
+reversal and breakout by results after trading fees. Practice shifts never
+count. For a future shift, a trade counts once entry and exit are final,
+the position is flat and control has returned to you. During **Overnight**,
+a completed round trip can also inform later decisions that night.
+
+Where available, **Wait for evidence** adds a check before an entry. It needs
+at least four simulations in similar conditions and a positive score after
+estimated fees. It can skip every entry. Open **What your pet learned** to
+see simulated outcomes for skipped signals. These tests reset each shift
+and stay separate from real fills. The [December 2026 replay](https://perpimons.com/terms#shift-trial)
+lost money after estimated fees. **Live** orders use real funds.
 
 Each live shift needs fresh approval. Learning cannot extend a grant.
 By default, stay through closing. **Stop & request exit** requests an exit.
@@ -1011,8 +1018,10 @@ sign separately to revoke access.
 
 To run a shift while away, choose **Let my pet trade while I’m away**.
 Review the rent and fees. Sign the grant, then sign a one-use revocation.
-Wait for **Automatic revocation is ready** before leaving. If you cancel
-the second step after granting access, stop and revoke manually.
+The second approval window closes when the shift expires or ten minutes
+after the grant, whichever comes first. Wait for **Automatic revocation is
+ready** before leaving. If you cancel or miss the second approval after
+granting access, stop and revoke manually.
 
 Keep SOL for fees and leave the nonce account untouched. The service tries
 to close your position and revoke access once the account is flat. Either
