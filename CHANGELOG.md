@@ -7,6 +7,14 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 143](profile/desk-2027-01-01-r143.json) · Replay a Metaplex pilot’s trading decisions
+
+Follow a [pilot’s trading record](https://perpimons.com/pilots) across training
+and ownership changes. Recalculate seven days of simulated Phoenix SOL trades
+from the signed rules and recorded prices. Try a different move on the same
+five turns. The trading desk lets a holder compare a lesson from a private fill
+before saving the new revision.
+
 ### Recover a scout flight and keep your finds
 
 The [Scout Flights guide](profile/README.md#scout-flights) shows how to retry an
