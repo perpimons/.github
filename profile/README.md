@@ -17,6 +17,10 @@ JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump
 
 ## Practice now
 
+On the [homepage](https://perpimons.com/), use the arrows or thumbnails to
+browse seven pilot scenes. Select **Canopy Exchange** to find Pilot School
+or **Cinder Hollow** to meet the world bosses.
+
 On the [game title screen](https://perpimons.com/game), choose **Play as guest**
 if you’re [eligible and 18 or older](https://perpimons.com/terms#eligibility).
 Tap the egg, then save or skip the name to enter Phoenix City. Other pilots can see
@@ -1217,7 +1221,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r145.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r146.json).
+
+[Release 145](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r145.json) · Launch across Verdant Rift and dodge meteors on Emberline
 
 [Release 144](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r144.json) · Build and visit Phoenix City plots in 3D
 
