@@ -7,6 +7,12 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 147](profile/desk-2027-01-01-r147.json) · Keep Sky Arena equipment visible
+
+[Sky Arena](profile/README.md#frontier) now shows eliminations below the
+equipment buttons and pickup label, so you can still see your grapple
+charges and jet overclock timer during a fight.
+
 ### Check the full PERPI amount for a City plot
 
 When sales are open, the [City plots](https://perpimons.com/game#world-properties)

@@ -1224,7 +1224,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r146.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r147.json).
+
+[Release 146](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r146.json) · Explore seven pilot scenes on the homepage
 
 [Release 145](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r145.json) · Launch across Verdant Rift and dodge meteors on Emberline
 
