@@ -193,6 +193,11 @@ in the current world. If you walk there in a preview world, choose
 hangar and how many games are open. Hosts stay in the hangar until launch.
 In a crowd, you may see fewer pilots than the count shows.
 
+While you’re in the hangar, press **T** or tap **Chat**. Pilots in the same
+world can read your message and see a speech bubble above you. Chat closes
+when you open the terminal. It stays off while you wait for a match, play
+or spectate.
+
 Choose **Open terminal**. You can find a friend’s game in the same world
 even if you can’t see their pilot. Look for the host’s name under
 **Open games**, select **Join**, then **Accept seat**.
@@ -229,6 +234,9 @@ against a drone without earning City points.
   to launch a Kite drone or hold **T** to raise the hand shield. Face incoming
   fire. The shield can break. In Cloudbreak, you can’t collect or use these
   items during the cooperative Regent fight.
+- Press **M** to set **Look speed** for turns, **Aim** for 1–3.5× sights
+  and **Recon** for 5–8× scopes. Your changes apply immediately. This
+  browser remembers them for Sky Arena.
 - Press **M** during a match or open Phoenix City **Controls** to turn on
   **Aim assist**. It starts off. It slows aim over visible opponents.
   On a Walker it also helps you track them as you move.
@@ -1133,7 +1141,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r137.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r138.json).
+
+[Release 137](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r137.json) · Check a pilot’s Metaplex registration
 
 [Release 136](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r136.json) · Train a pilot on a Phoenix replay
 

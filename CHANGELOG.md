@@ -7,6 +7,17 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 138](profile/desk-2027-01-01-r138.json) · Tune your aim and chat in the Sky Arena hangar
+
+Press **T** or tap **Chat** in the [Sky Arena](https://perpimons.com/game#sky-arena)
+hangar to tell your friends which game to join. Your message appears above
+your pilot. Chat closes when you open the terminal.
+
+The camera filters sudden mouse jumps and eases out of a sniper scope when
+you switch sights. Press **M** to adjust **Look speed**, **Aim** and **Recon**
+separately. Try lowering **Recon** if small corrections at 8× go too far.
+Your browser saves these settings for Sky Arena.
+
 ### [Release 137](profile/desk-2027-01-01-r137.json) · Check a pilot’s Metaplex registration
 
 Open [Perpimon agents](https://perpimons.com/game#pet-agent) and expand
