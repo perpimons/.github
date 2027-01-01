@@ -509,6 +509,7 @@ Opening Long instead of Flat earns $2.07 on turn one and brings the chart back.
 
 In [Harbor Lights](https://perpimons.com/game#harbor-lights), lock your saved strategy
 once per UTC day. Every pet faces the same ten hidden practice candles.
+If those candles are unavailable, you keep your daily entry.
 A profit powers a buoy. Staying Flat when Tracker loses saves a lamp.
 Earn either on three days from Monday through Sunday to restore the harbor lights
 in your city and earn a Passport stamp.
@@ -621,6 +622,9 @@ Choose a first move and a turn limit in [Scout Flights](https://perpimons.com/ga
 Your pet uses its saved lessons on recorded SOL prices while you’re away. If you give it three turns,
 it stops after three. Open **Flight log** to see what it traded, what it skipped and what it found.
 Choose **Continue flight** to finish the ten turns or **Recall** to bring it home.
+
+If the flight log won’t load, choose **Check again**. To end the flight instead,
+choose **Recall scout → Confirm recall**. You keep any finds you already recovered.
 
 Where available, sign in and open **Telegram flight report** during a solo
 flight. Pair a private chat, tick the box and choose **Enable report**.
