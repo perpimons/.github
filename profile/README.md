@@ -384,6 +384,26 @@ Contributors can save the group photo during the finale and for 24 hours afterwa
 Other players can [save and share the picture](https://perpimons.com/privacy#aurora-rally)
 with your pet in it, even if you leave. Names and wallet addresses stay out of the picture.
 
+### Galeglass Line
+
+In 3D [Phoenix City](https://perpimons.com/game), open **Play → Galeglass
+Line → Salvage Docks**. Follow the route and press **E** or tap **Board**.
+You can also use the gondola shortcut in City actions while on foot.
+
+Deliver cargo to Highwind with $40 in practice funds. Each of the four legs
+uses one cell. Use **−** and **+** to preview a purchase. Each price buys one
+cell, starting with the cheapest. There are no fees or live orders.
+
+For **Rotor**, buy two cells at Salvage Docks for $8 and $11, then two at
+Kite Yard for $6 each. Choose **Use stored cell** at Wind Farm and Spillway
+to finish with $9. Buying one aboard at every stop would cost $44.
+
+Dock and choose **Explore**. Each departure stop offers one discounted
+market cell per delivery if you still need power. Walk to a turbine hall
+and use your last practice fill to start its machinery at no extra cost.
+Earn a pennant for each cargo you deliver. This browser keeps your pet’s
+best remaining budget for each cargo.
+
 ### Player worlds
 
 Cross the bridge into Tidal Steps in Phoenix City and look for the numbered
@@ -1249,7 +1269,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r151.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r152.json).
+
+[Release 151](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r151.json) · Recover a practice run after a connection drops
 
 [Release 150](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r150.json) · See playable outfits in all seven homepage scenes
 
