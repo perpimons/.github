@@ -7,6 +7,13 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 144](profile/desk-2027-01-01-r144.json) · Build and visit Phoenix City plots in 3D
+
+At Nine Knot Sails, open [Player worlds](https://perpimons.com/game#worlds).
+Drag islands and landmarks into place, turn the camera and fly through your build.
+Set a viaduct repair goal and invite a visitor to light the beacon with a Practice
+call. Existing worlds, plot addresses and NFT deeds carry over.
+
 ### Try a lesson on a recorded pilot test
 
 The [pilot guide](profile/README.md#pilot-track-records) shows which turns
