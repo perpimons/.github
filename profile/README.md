@@ -602,6 +602,9 @@ five one-minute SOL prices from Phoenix. Each long or short uses $1,000 in pract
 funds and costs $0.20. Flat costs nothing. After two losses in a row, your pet takes
 a minute off. The same pause applies to a previous version of your pet.
 
+If the connection drops as you start, Agent Watch checks for the run again.
+Choose **Refresh** to check it yourself without starting a second watch.
+
 You can leave and return. Pick a minute to see both calls, the price change and the
 result after fees. A missing minute can leave the watch unscored. Only the latest
 watch is shown, for up to seven days. Each pet can start one at a time and up to 24
@@ -627,7 +630,9 @@ Choose **Back** to keep your training. **Review rule → Save rule** replaces th
 lesson for that situation in Living Memory. When a lesson would also change unrelated
 moves, the review shows the fixed style that will keep those moves the same.
 A new preview replaces any pending one for this pet. Confirm within ten minutes
-or before the recording expires. Trials never use a wallet or place live orders.
+or before the recording expires, whichever comes first. If the connection drops
+during a save, choose **Reload practice** to check which rule your pet kept.
+Trials never use a wallet or place live orders.
 
 ### Agent Replay
 
@@ -681,7 +686,8 @@ Your pet uses its saved lessons on recorded SOL prices while you’re away. If y
 it stops after three. Open **Flight log** to see what it traded, what it skipped and what it found.
 Choose **Continue flight** to finish the ten turns or **Recall** to bring it home.
 
-If the flight log won’t load, choose **Check again**. To end the flight instead,
+If the log won’t load or the Passport entry couldn’t be saved, choose **Check again**.
+The report waits for the entry to save. To end the flight instead,
 choose **Recall scout → Confirm recall**. You keep any finds you already recovered.
 
 Where available, sign in and open **Telegram flight report** during a solo
@@ -690,9 +696,10 @@ After turn ten, the report shows your number of finds and total signal.
 Each flight needs its own request. Pairing alone leaves Survival reminders
 off. See [what the game records](https://perpimons.com/privacy#reminder-data).
 
-For a two-pet run, choose **Flight squad** and share a single-use code privately.
-A guard sits out when the pets disagree. A navigator gets the final say.
-Both modes are practice only.
+Choose **Flight squad** to lock ten Sample SOL moves for both pets. Share the
+single-use code privately. It lasts 15 minutes. If either Passport can’t save
+the result, try the same code again before it expires. A guard sits out when the
+pets disagree. A navigator gets the final say. Both modes are practice only.
 
 ### Perpimon Passport
 
@@ -947,7 +954,8 @@ It doesn’t identify the agent or prove a fill.
 
 Choose **Shadow trade** to compare your call with your pet’s. Both moves lock before
 the next minute starts. Come back after it closes to see how each did on the same
-public prices. Your pet uses its saved lessons. Neither practice tool places orders.
+public prices. Your pet uses its saved lessons. If your pet already used that
+minute, refresh prices for the next one. Neither practice tool places orders.
 
 ### Live agent proposals
 
@@ -969,7 +977,9 @@ for your pet. Choose **After a rise → Flat** and test it. On the second sample
 new pet skips a losing long. Compare the other nine turns before deciding whether to save.
 
 Use **Exchange** to share a strategy for free or test another player’s rules on your pet.
-Each listing lasts seven days. You can also save a file to share directly. **History**
+Each listing lasts seven days. Choose **Test a copy** to compare the rules. Save
+within ten minutes, before the listing or the recording expires. Withdrawing a
+listing blocks new saves. You can also save a file to share directly. **History**
 lets you compare earlier versions and test a change the game suggests. Only the version
 you save changes how your pet trades in practice.
 
