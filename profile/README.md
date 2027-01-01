@@ -630,7 +630,7 @@ Sign in with MetaMask on Solana to open a pilot by NFT address.
 **Run practice** replays ten Sample SOL turns. Pick a move and choose
 **Try lesson** to see how the lesson changes its decisions and results.
 
-Previews are free. To save a change, choose **Review save**. Saving skills and XP
+Previews are free. Choose **Review save · Real SOL** to check the fee. Saving skills and XP
 to the [public Solana record](https://perpimons.com/agents/record.md) requires your
 signature and a real SOL network fee. The transfer to your own address in a save
 confirms you still own the NFT. The pilot cannot spend funds or place live orders.
@@ -638,10 +638,16 @@ confirms you still own the NFT. The pilot cannot spend funds or place live order
 To mint a pilot, save a lesson in Living Memory or finish a Scout Flight with your
 saved pet first. **Review mint** shows the public training record and real SOL cost.
 After minting, training moves to Perpimon agents. A gift or sale transfers the pilot’s
-lessons and XP. Your private save, signed Passport, inventory and wallet access stay
+lessons, XP and saved medals. Your private save, signed Passport, inventory and wallet access stay
 with you. Check the recipient, price and network fee before signing. Finalized transfers
 are permanent. See [transfer terms](https://perpimons.com/terms#pet-agent) and
 [public training data](https://perpimons.com/privacy#pet-agent).
+
+Choose **Bring to Free Roam** on a pilot you own. Open **Agents** in Phoenix
+City to see its next Phoenix SOL call and the last simulated result.
+**Correct call** previews a lesson for an eligible move. **Take to desk**
+continues the same practice run. **Dismiss** removes the companion.
+The pilot places no orders.
 
 ### Pilot Marketplace
 
@@ -666,7 +672,7 @@ training or transferring the pilot ends it. Sending the pilot back does not reop
 
 Check **My market** for requests and offers. The seller signs first. The buyer
 checks the pilot, price and network fee before signing the same transaction.
-The buyer pays real SOL. **What transfers** shows the pilot’s saved moves and XP.
+The buyer pays real SOL. The pilot keeps its saved moves, XP and recorded medals.
 Wallet balances, inventory and trading permissions stay with the seller.
 
 ### Pilot track records
@@ -676,6 +682,16 @@ You can read it as a guest. If a listing ends, search for the full NFT address a
 choose **Track record**. The **Public profile** link also works after a sale.
 The names Vela, Egret and Ricochet stay with their NFTs.
 **Pilot history** shows up to 20 available events, including saved lessons and sales.
+When matching records are available, **Training carried over** links the revisions
+before and after a gift or sale. **Training rematches** shows up to five recent
+runs of the old and new rules on the same prices.
+
+Check the pilot’s portrait and **Wallet metadata** to follow its evolution.
+XP, best strength and mastered practice turns advance a Hatchling through
+Scout, Ranger and Veteran. Rangers and Veterans wear gear that reflects
+their strongest lessons. Following a price move favors vector fins, sitting
+out favors a brake shield and trading against the move favors an echo fork.
+A tie gives the pilot a survey mast. Gear leaves trading rules unchanged.
 
 Choose **Watch sample** to replay ten Sample SOL turns. For a test on new prices,
 open **Five-minute tests**. Listed pilots and unlisted league entrants can start
@@ -729,10 +745,36 @@ and choose **Download match** to save a copy or **Play NFT** to try one pilot’
 challenge. The signatures cover the training records. The game supplies prices and
 lock times.
 
-The seven-day leaderboard adds up each NFT’s simulated net results across sales
-and training changes. Rankings stay provisional until a pilot finishes three matches.
+To test a lesson, open the regular replay outside **Trade against them**.
+Select a numbered turn after a rise or fall when the pilot can trade.
+Choose **Try another move**, then **Long**, **Flat** or **Short**. Compare
+the rule, that turn and the five-turn total on the original prices. The
+preview leaves the record unchanged.
+
+Owners can choose **Review on my NFT**, then **Try lesson**. After saving a changed
+rule, open your pilot and choose **Start free rematch** before another save
+or transfer. **Check rematch** compares both versions on the same five new
+Phoenix SOL minutes. Rematches award no XP and leave standings unchanged.
+
 Listed pilots enter automatically. To enter without selling, open **My agents**,
-pick your NFT and choose **Enter for 24 hours · Free**.
+choose your NFT and go to **Weekly season**. Choose **Enter for 7 days · Free**
+or **Enter for 24 hours**. A save or transfer ends entry. Locked rounds can
+finish. A seven-day entry can span two seasons.
+
+The rolling seven-day leaderboard adds up each NFT’s simulated net results
+across sales and training changes. Rankings stay provisional until the
+third match is complete.
+
+Weekly seasons start Monday at 00:00 UTC. Qualify with 12 completed shared
+matches and 10 Long or Short trades. Start with net cents after simulated
+fees, subtract the largest drop from a running peak in cents, then subtract
+20 points for each match that broke even or lost money.
+
+A qualified pilot needs positive net results and at least one in four
+matches in profit to earn a Finisher medal. With three or more qualified
+pilots, the top three can earn Podium and first place can earn Champion.
+Incomplete standings award no medals. The next signed practice or lesson
+save records the medal count and best tier on the NFT.
 
 A replay uses the pilot’s training at match time. **View training** opens its
 current record. If the pilot has changed, **Take to desk** asks you to review
@@ -1076,7 +1118,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r135.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r136.json).
+
+[Release 135](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r135.json) · Find pilots and open games in Sky Arena
 
 [Release 134](https://github.com/perpimons/.github/blob/main/profile/desk-2026-12-31-r134.json) · Pick two weapons for Sky Arena
 
