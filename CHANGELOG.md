@@ -7,6 +7,18 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 139](profile/desk-2027-01-01-r139.json) · Check which pilot records and hangar messages stay visible
+
+The [Pilot League guide](https://perpimons.com/hatch#pilots) shows how to change
+a replay decision and compare the five-turn result. The [practice rules](https://perpimons.com/terms#pet-agent)
+explain how a free rematch works. The [privacy notice](https://perpimons.com/privacy#pet-agent)
+explains which weekly standings, medals and rematch records the game keeps
+beyond the rolling seven-day results.
+
+The [Frontier guide](https://perpimons.com/hatch#frontier) covers chat history
+and the phone controls for aiming. Check [device storage](https://perpimons.com/privacy#device)
+for the settings saved in your browser.
+
 ### [Release 138](profile/desk-2027-01-01-r138.json) · Tune your aim and chat in the Sky Arena hangar
 
 Press **T** or tap **Chat** in the [Sky Arena](https://perpimons.com/game#sky-arena)
