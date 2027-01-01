@@ -739,17 +739,22 @@ Wallet balances, inventory and trading permissions stay with the seller.
 ### Pilot track records
 
 Open [Metaplex pilots](https://perpimons.com/pilots) and select a pilot or
-enter its NFT address. In the game choose **Track record → Verify and replay**.
-See up to seven days of Phoenix SOL practice tests, including solo runs.
-Choose a test and a turn, then try a different move on the same five prices.
-The chart shows simulated P&L after fees. **Download evidence** lets you
-check the signed rules and replay the arithmetic offline. Perpimons supplies
-the price history and timestamps.
+enter its NFT address. The chart shows up to seven days of Phoenix SOL practice
+results after simulated fees, including solo tests. Choose **Download evidence**
+and save both checkers to replay the signed rules offline. Perpimons supplies
+the prices and timestamps. **Load SOL prices** lets you compare your next
+move with the pilot’s response to the last two completed minutes.
 
-Choose **Load SOL prices** to compare your next practice move with the pilot.
-In the game, **Teach from a fill** previews how a practice or verified manual
-live trade would change the pilot’s rule, XP and ten-turn practice result.
-Only the holder can save a lesson. The fill and the player’s live P&L stay private.
+You can also replay a test in the game under **Track record → Verify and replay**.
+Pick a completed test and a turn with **Long**, **Flat** and **Short** buttons.
+Try a lesson to see how it changes the result over the same five turns.
+Two losses in a row force a one-minute pause. A single lesson may only
+weaken a strong rule.
+
+Sign in and choose **Teach from a fill** at the practice desk. Use a Practice
+SOL entry or, where available, a verified manual SOL-PERP fill from the last
+seven days. Compare the rule, XP and ten-turn practice result before saving.
+Only the holder can save a lesson. The fill and live P&L stay private.
 
 Choose **Track record** on a [Marketplace](https://perpimons.com/game#marketplace) listing.
 You can read it as a guest. If a listing ends, search for the full NFT address and
