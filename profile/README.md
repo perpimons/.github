@@ -383,7 +383,13 @@ with your pet in it, even if you leave. Names and wallet addresses stay out of t
 
 ### Player worlds
 
-In Phoenix City, go to **Tidal Steps → Nine Knot Sails → Worlds & city plots**.
+Cross the bridge into Tidal Steps in Phoenix City and look for the numbered
+doors before the fountain. Walk up, then press **E** or tap **Enter** to visit.
+**← City** takes you back to the same door. Each block has four plots.
+Follow the signs at the crossing to switch blocks. Until the first sale,
+the street has a **Verdant Haven** show home you can visit for free.
+
+To build, go to **Tidal Steps → Nine Knot Sails → Worlds & city plots**.
 You can also open the [world atlas](https://perpimons.com/game#worlds) as a guest. Shared visits, builder invitations and saved editions
 open directly from their links. A visit link doesn’t give you editing access.
 
@@ -391,6 +397,13 @@ Choose **Create world**, place up to 24 pieces and choose **Set beacon** on your
 Drag a piece to move it in 3D or drag the sky to look around. Scroll or pinch to zoom.
 **Recenter** resets the camera. In **Preview**, tap to fly or steer with WASD.
 Devices without WebGL 2 use the illustrated view.
+
+Try **Verdant Haven** under **Start from a scene**, or choose **Scenery →
+Verdant Rift** and place a treetop mansion and a blimp. Choose **Set beacon**
+on the blimp. Fly to it and make a correct Practice call to power the ride.
+Choose **Board blimp** to travel to the nearest mansion. Each pilot can
+ride once per visit.
+
 Save a draft or invite up to three friends through **Crew → Invite a friend**.
 Each invitation works once and expires in an hour. Only the host can publish.
 Where Solana publishing is enabled, choose **Publish → Review fee** and connect
@@ -1224,7 +1237,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r147.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r148.json).
+
+[Release 147](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r147.json) · Keep Sky Arena equipment visible
 
 [Release 146](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r146.json) · Explore seven pilot scenes on the homepage
 
