@@ -203,30 +203,42 @@ or spectate.
 Choose **Open terminal**. You can find a friend’s game in the same world
 even if you can’t see their pilot. Look for the host’s name under
 **Open games**, select **Join**, then **Accept seat**.
-To host, pick an arena below the list and choose **Walker** or **Hover**.
+To host, pick a map, choose **Walker** or **Hover**, then set the number of
+eliminations to win. Regular matches have no timer. Pick 1 to 50, with 30
+selected by default. Targets under 15 reduce the winner’s City points
+in proportion to the target. Select **Play flyover** to preview a route.
 
-- **Cloudbreak** takes 2 to 24 pilots. Select **Host Cloudbreak** to start a
-  room. When one pilot reaches 30 eliminations, scoring pauses. Team up
-  to defeat all three forms of the Regent and its escorts. After a
-  five-second countdown, the scores carry over and the first pilot to 50
-  wins. There’s no time limit.
-- **Twinfall** takes 2 to 4 pilots and follows the Pier 09 rules. Choose
-  **Host Twinfall** to play across the tram and gardens between Jade and Ember,
-  or **Practice Twinfall** to learn the map against a drone.
-- **Pier 09** takes 2 to 4 pilots. Select **Create game**. Reach 15
-  eliminations first or hold the lead when four minutes are up.
+- **Verdant Rift** takes 2 to 6 pilots. Launch between towers and fight
+  in the galleries below. Falling costs a life.
+- **Emberline** takes 2 to 6 pilots. When the meteor warning appears,
+  clear the marked impact zones. The fight continues as three strikes
+  tear through cover. Avoid burning rocks and fire in the craters.
+- **Twinfall** takes 2 to 4 pilots. Fight across the tram and gardens
+  between Jade and Ember.
+- **Pier 09** takes 2 to 4 pilots. Cross the dock or flank behind cover.
+- **Cloudbreak** takes 2 to 24 pilots. When one pilot reaches 30
+  eliminations, scoring pauses. Team up to defeat all three forms of
+  the Regent and its escorts. After a five-second countdown the scores
+  carry over and the first pilot to 50 wins.
 
-Once everyone is ready, the host selects **Start match**.
-If Cloudbreak is already underway, choose **Spectate event** to watch
-or **Join now** to take an open seat. **Solo practice** lets you train
-against a drone without earning City points.
+Once everyone is ready, the host selects **Start match**. In **Live matches**
+choose **Watch**, then use the wheel or arrow keys to change pilots.
+**Join now** takes an open seat during Cloudbreak. **Solo practice**
+lets you train against a stationary target, fight up to three bots on
+a regular map or run drills in the firing range. Practice pays no points.
 
-**Controls in all three arenas**
+**Controls in all five arenas**
 
-- Press **Enter** or tap **Class**, then **Build your class**. Pick two
-  different weapons from the 12 available and a sight for each. The slower
-  weapon sets your movement speed even when stowed. **Equip class** saves
-  the pair on this device. Arena gear is free. Switch with the wheel, **1** or **2**.
+- Press **Enter** or choose **Change class** to open your five saved slots.
+  Choose two different weapons from the 12 available. Right-click to see
+  a firing demo. Pick a sight and adjust the reticle on each gun, then
+  choose **Save & equip**. Your browser remembers your classes for this pilot.
+  The slower gun sets your speed even when stowed. Arena equipment is free.
+  Switch weapons with the wheel, **1** or **2**.
+- Press **V** to grapple toward a clear ledge. Each pickup gives you two
+  pulls. Press **J** to use an eight-second jet overclock.
+- Press **M** to show or hide pilot names. They fade while you aim.
+
 - On a Walker, hold **Q** or **E** to lean. Double-tap **Q** on the ground
   to dash forward. Tap **Q** or **E** in the air to dash left or right.
   Press **C** while moving to slide or hold **Z** to dive. On a touch screen,
@@ -1205,7 +1217,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r144.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r145.json).
+
+[Release 144](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r144.json) · Build and visit Phoenix City plots in 3D
 
 [Release 143](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r143.json) · Replay a Metaplex pilot’s trading decisions
 
