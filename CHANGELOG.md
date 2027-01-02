@@ -7,6 +7,16 @@ what changed at the time. For current availability, see the [player guide](profi
 
 ## 1 January 2027
 
+### [Release 153](profile/desk-2027-01-01-r153.json) · Use the 3D flight camera and find Sky Arena settings
+
+In [Player worlds](https://perpimons.com/game#worlds), the screen reader hint
+now explains that a tap flies and a drag turns the 3D camera. Press **E**
+to fly to a beacon or board a powered blimp.
+
+The [Sky Arena guide](profile/README.md#frontier) shows how to toggle pilot names
+and how Timed counts misses. The [privacy notice](https://perpimons.com/privacy#device)
+now covers the elimination target saved during solo practice.
+
 ### Recover a Scout Flight when a Passport save stalls
 
 In [Scout Flights](profile/README.md#scout-flights), use **Check again** if a

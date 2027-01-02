@@ -210,10 +210,12 @@ or spectate.
 Choose **Open terminal**. You can find a friend’s game in the same world
 even if you can’t see their pilot. Look for the host’s name under
 **Open games**, select **Join**, then **Accept seat**.
-To host, pick a map, choose **Walker** or **Hover**, then set the number of
-eliminations to win. Regular matches have no timer. Pick 1 to 50, with 30
-selected by default. Targets under 15 reduce the winner’s City points
-in proportion to the target. Select **Play flyover** to preview a route.
+To host, pick a map and choose **Walker** or **Hover**. Select **Play flyover**
+to preview a route. Regular matches have no timer. Set a target of 1 to 50
+eliminations, then choose **Host** for your map. Targets under 15 reduce
+the winner’s City points in proportion to the target. The target starts at 30.
+Your browser saves the last target you chose on a regular map, including in
+solo practice.
 
 - **Verdant Rift** takes 2 to 6 pilots. Launch between towers and fight
   in the galleries below. Falling costs a life.
@@ -230,22 +232,23 @@ in proportion to the target. Select **Play flyover** to preview a route.
 
 Once everyone is ready, the host selects **Start match**. In **Live matches**
 choose **Watch**, then use the wheel or arrow keys to change pilots.
-**Join now** takes an open seat during Cloudbreak. **Solo practice**
-lets you train against a stationary target, fight up to three bots on
-a regular map or run drills in the firing range. Practice pays no points.
+**Join now** takes an open seat during Cloudbreak. **Solo practice** is private.
+Train against a stationary target, fight up to three bots on a regular map
+or run drills in the firing range. In **Timed**, you get 30 targets. Score one
+point for a body hit, two for a headshot and zero for a miss. Practice pays
+no City points.
 
 **Controls in all five arenas**
 
-- Press **Enter** or choose **Change class** to open your five saved slots.
-  Choose two different weapons from the 12 available. Right-click to see
+- Press **Enter**, choose **Change class** at the terminal or tap **Class**
+  in a match to open your five saved slots. Pick two different weapons from
+  the 12 available. Right-click to see
   a firing demo. Pick a sight and adjust the reticle on each gun, then
   choose **Save & equip**. Your browser remembers your classes for this pilot.
   The slower gun sets your speed even when stowed. Arena equipment is free.
   Switch weapons with the wheel, **1** or **2**.
 - Press **V** to grapple toward a clear ledge. Each pickup gives you two
   pulls. Press **J** to use an eight-second jet overclock.
-- Press **M** to show or hide pilot names. They fade while you aim.
-
 - On a Walker, hold **Q** or **E** to lean. Double-tap **Q** on the ground
   to dash forward. Tap **Q** or **E** in the air to dash left or right.
   Press **C** while moving to slide or hold **Z** to dive. On a touch screen,
@@ -255,7 +258,8 @@ a regular map or run drills in the firing range. Practice pays no points.
   to launch a Kite drone or hold **T** to raise the hand shield. Face incoming
   fire. The shield can break. In Cloudbreak, you can’t collect or use these
   items during the cooperative Regent fight.
-- Press **M** or tap **Arena menu** to set **Look speed** for turns,
+- Press **M** or tap **Arena menu**, then switch **Pilot names** on or off.
+  Names fade while you aim. In the same menu, set **Look speed** for turns,
   **Aim** for 1–3.5× sights
   and **Recon** for 5–8× scopes. Your changes apply immediately. This
   browser remembers them for Sky Arena.
@@ -408,7 +412,7 @@ best remaining budget for each cargo.
 
 Cross the bridge into Tidal Steps in Phoenix City and look for the numbered
 doors before the fountain. Walk up, then press **E** or tap **Enter** to visit.
-**← City** takes you back to the same door. Each block has four plots.
+**← City** takes you back to the same door. Each block has up to four plots.
 Follow the signs at the crossing to switch blocks. Until the first sale,
 the street has a **Verdant Haven** show home you can visit for free.
 
@@ -419,12 +423,14 @@ open directly from their links. A visit link doesn’t give you editing access.
 Choose **Create world**, place up to 24 pieces and choose **Set beacon** on your landmark.
 Drag a piece to move it in 3D or drag the sky to look around. Scroll or pinch to zoom.
 **Recenter** resets the camera. In **Preview**, tap to fly or steer with WASD.
+In 3D, drag to turn the camera around your pilot.
 Devices without WebGL 2 use the illustrated view.
 
-Try **Verdant Haven** under **Start from a scene**, or choose **Scenery →
-Verdant Rift** and place a treetop mansion and a blimp. Choose **Set beacon**
-on the blimp. Fly to it and make a correct Practice call to power the ride.
-Choose **Board blimp** to travel to the nearest mansion. Each pilot can
+With a free world slot, choose **Start from a scene → Verdant Haven** on the
+first page of Player worlds. You can also place a treetop mansion and a blimp
+in any of the nine landscapes, including Verdant Rift. Choose **Set beacon**
+on the blimp. Fly to it and win a Practice call to power the ride. Press
+**E** or tap **Board blimp** to fly to the nearest mansion. Each pilot can
 ride once per visit.
 
 Save a draft or invite up to three friends through **Crew → Invite a friend**.
@@ -1279,7 +1285,9 @@ also apply.
 or [compare two versions and check the live files](https://github.com/perpimons/.github#compare-releases).
 
 The [game manifest](https://perpimons.com/release.json) lists the SHA-256 hash of each file in the browser release.
-Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r152.json).
+Compare it with the [current game release](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r153.json).
+
+[Release 152](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r152.json) · Ride the Galeglass Line to Highwind
 
 [Release 151](https://github.com/perpimons/.github/blob/main/profile/desk-2027-01-01-r151.json) · Recover a practice run after a connection drops
 
